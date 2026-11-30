@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-11-24T21:57:59.832Z",
+    "generated_at": "2026-11-30T14:18:04.392Z",
     "total_submissions": 281,
     "by_status": {
       "approved": 93,
@@ -13,13 +13,13 @@
     },
     "data_sources": {
       "osi_api": 126,
-      "mail_clusters": 3451,
+      "mail_clusters": 3452,
       "rejected_withdrawn": 72,
       "license_text_files": 556,
       "minutes_files": 226,
       "vote_blocks_extracted": 604
     },
-    "enriched_at": "2026-11-24T21:58:19.041Z",
+    "enriched_at": "2026-11-30T14:18:24.692Z",
     "coverage": {
       "submissions_with_license_text": 139,
       "submissions_with_board_vote": 90,
@@ -37,7 +37,7 @@
     },
     "status_adjudication": {
       "schema_version": 1,
-      "applied_at": "2026-11-24T21:58:19.449Z",
+      "applied_at": "2026-11-30T14:18:25.151Z",
       "applied": 222,
       "missing": 0,
       "invalid": 0,
