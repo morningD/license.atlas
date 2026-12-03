@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-03T00:32:10.694Z",
+    "generated_at": "2026-12-03T04:15:30.418Z",
     "total_submissions": 281,
     "by_status": {
       "approved": 93,
@@ -19,7 +19,7 @@
       "minutes_files": 226,
       "vote_blocks_extracted": 604
     },
-    "enriched_at": "2026-12-03T00:32:30.201Z",
+    "enriched_at": "2026-12-03T04:15:49.664Z",
     "coverage": {
       "submissions_with_license_text": 139,
       "submissions_with_board_vote": 90,
@@ -37,7 +37,7 @@
     },
     "status_adjudication": {
       "schema_version": 1,
-      "applied_at": "2026-12-03T00:32:30.644Z",
+      "applied_at": "2026-12-03T04:15:50.097Z",
       "applied": 222,
       "missing": 0,
       "invalid": 0,
