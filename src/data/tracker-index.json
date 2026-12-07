@@ -1,17 +1,65 @@
 {
   "_meta": {
-    "source_hash": "8aac7b3e379d90ee",
+    "source_hash": "d44fcff033276c82",
     "index_schema_version": 5,
-    "generated_at": "2026-12-03T04:15:49.664Z",
-    "total_submissions": 281,
+    "generated_at": "2026-12-07T12:46:23.131Z",
+    "total_submissions": 282,
     "by_status": {
       "approved": 93,
       "rejected": 45,
       "withdrawn": 15,
-      "pending": 31,
+      "pending": 32,
       "superseded": 3,
       "legacy": 35,
       "discussion": 59
+    }
+  },
+  "aidl-1-0-1-0": {
+    "id": "aidl-1-0-1-0",
+    "name": "AIDL-1.0 (AI-Assisted Development License), Version 1.0",
+    "spdx_id": "",
+    "aliases": [
+      "License submission: AIDL-1.0 (AI-Assisted Development License), Version 1.0"
+    ],
+    "status": "pending",
+    "submitter": "PlainFate",
+    "stats": {
+      "total_messages": 2,
+      "duration_days": 2,
+      "date_range": [
+        "2026-12-05",
+        "2026-12-07"
+      ]
+    },
+    "has_vote": false,
+    "has_timeline": true,
+    "review_dates": {
+      "first_submitted": "2026-12-05",
+      "decision": "",
+      "decision_status": ""
+    },
+    "text_meta": {
+      "count": 0,
+      "linked_count": 0,
+      "duplicate_count": 0,
+      "diff_count": 0,
+      "series": [],
+      "latest_text_date": ""
+    },
+    "timeline_meta": {
+      "count": 2,
+      "first": "2026-12-05",
+      "last": "2026-12-07"
+    },
+    "latest_event": {
+      "date": "2026-12-07",
+      "type": "feedback",
+      "source": "license-review",
+      "sender": "Kevin P. Fleming",
+      "subject": "[License-review] License submission: AIDL-1.0 (AI-Assisted Development License), Version 1.0",
+      "sentiment": "neutral",
+      "point": "Observes that the license submission appears to have been written by Claude, remarking that this had to happen eventually.",
+      "point_zh": "观察到该许可证提交似乎由 Claude 撰写，感叹这一天终究还是来了。"
     }
   },
   "psf-2-0": {
@@ -1926,9 +1974,9 @@
       "decision_status": "rejected"
     },
     "text_meta": {
-      "count": 7,
-      "linked_count": 7,
-      "duplicate_count": 4,
+      "count": 5,
+      "linked_count": 5,
+      "duplicate_count": 2,
       "diff_count": 2,
       "series": [],
       "latest_text_date": "2026-02-21"
@@ -1975,9 +2023,9 @@
       "decision_status": "rejected"
     },
     "text_meta": {
-      "count": 7,
-      "linked_count": 7,
-      "duplicate_count": 4,
+      "count": 5,
+      "linked_count": 5,
+      "duplicate_count": 2,
       "diff_count": 2,
       "series": [],
       "latest_text_date": "2026-02-21"
@@ -2024,9 +2072,9 @@
       "decision_status": "rejected"
     },
     "text_meta": {
-      "count": 7,
-      "linked_count": 7,
-      "duplicate_count": 4,
+      "count": 5,
+      "linked_count": 5,
+      "duplicate_count": 2,
       "diff_count": 2,
       "series": [],
       "latest_text_date": "2026-02-21"
@@ -2639,9 +2687,9 @@
       "decision_status": "rejected"
     },
     "text_meta": {
-      "count": 3,
-      "linked_count": 3,
-      "duplicate_count": 1,
+      "count": 2,
+      "linked_count": 2,
+      "duplicate_count": 0,
       "diff_count": 1,
       "series": [],
       "latest_text_date": "2019-01-08"
@@ -2731,9 +2779,9 @@
       "decision_status": "rejected"
     },
     "text_meta": {
-      "count": 5,
-      "linked_count": 5,
-      "duplicate_count": 1,
+      "count": 4,
+      "linked_count": 4,
+      "duplicate_count": 0,
       "diff_count": 3,
       "series": [],
       "latest_text_date": "2019-01-22"
@@ -4366,9 +4414,9 @@
       "decision_status": ""
     },
     "text_meta": {
-      "count": 9,
-      "linked_count": 9,
-      "duplicate_count": 5,
+      "count": 8,
+      "linked_count": 8,
+      "duplicate_count": 4,
       "diff_count": 3,
       "series": [],
       "latest_text_date": "2019-02-17"
@@ -4550,9 +4598,9 @@
       "decision_status": ""
     },
     "text_meta": {
-      "count": 3,
-      "linked_count": 3,
-      "duplicate_count": 2,
+      "count": 2,
+      "linked_count": 2,
+      "duplicate_count": 1,
       "diff_count": 0,
       "series": [],
       "latest_text_date": "2022-12-05"
@@ -5273,9 +5321,9 @@
       "decision_status": "approved"
     },
     "text_meta": {
-      "count": 8,
-      "linked_count": 4,
-      "duplicate_count": 6,
+      "count": 6,
+      "linked_count": 3,
+      "duplicate_count": 4,
       "diff_count": 1,
       "series": [],
       "latest_text_date": "2023-11-08"
@@ -5321,9 +5369,9 @@
       "decision_status": "approved"
     },
     "text_meta": {
-      "count": 8,
-      "linked_count": 4,
-      "duplicate_count": 6,
+      "count": 6,
+      "linked_count": 3,
+      "duplicate_count": 4,
       "diff_count": 1,
       "series": [],
       "latest_text_date": "2023-11-08"
@@ -5465,9 +5513,9 @@
       "decision_status": "approved"
     },
     "text_meta": {
-      "count": 6,
-      "linked_count": 6,
-      "duplicate_count": 4,
+      "count": 4,
+      "linked_count": 4,
+      "duplicate_count": 2,
       "diff_count": 1,
       "series": [],
       "latest_text_date": "2023-01-17"
@@ -5513,9 +5561,9 @@
       "decision_status": "approved"
     },
     "text_meta": {
-      "count": 6,
-      "linked_count": 6,
-      "duplicate_count": 4,
+      "count": 4,
+      "linked_count": 4,
+      "duplicate_count": 2,
       "diff_count": 1,
       "series": [],
       "latest_text_date": "2023-01-17"
@@ -6089,9 +6137,9 @@
       "decision_status": "approved"
     },
     "text_meta": {
-      "count": 4,
+      "count": 3,
       "linked_count": 1,
-      "duplicate_count": 2,
+      "duplicate_count": 1,
       "diff_count": 1,
       "series": [],
       "latest_text_date": "2020-05-08"
@@ -6137,9 +6185,9 @@
       "decision_status": "approved"
     },
     "text_meta": {
-      "count": 4,
+      "count": 3,
       "linked_count": 1,
-      "duplicate_count": 2,
+      "duplicate_count": 1,
       "diff_count": 1,
       "series": [],
       "latest_text_date": "2020-05-08"
@@ -6329,9 +6377,9 @@
       "decision_status": "approved"
     },
     "text_meta": {
-      "count": 11,
-      "linked_count": 4,
-      "duplicate_count": 2,
+      "count": 10,
+      "linked_count": 3,
+      "duplicate_count": 1,
       "diff_count": 8,
       "series": [],
       "latest_text_date": "2020-02-15"
@@ -6377,9 +6425,9 @@
       "decision_status": "approved"
     },
     "text_meta": {
-      "count": 11,
-      "linked_count": 4,
-      "duplicate_count": 2,
+      "count": 10,
+      "linked_count": 3,
+      "duplicate_count": 1,
       "diff_count": 8,
       "series": [],
       "latest_text_date": "2020-02-15"
@@ -11225,9 +11273,9 @@
       "decision_status": "approved"
     },
     "text_meta": {
-      "count": 4,
+      "count": 3,
       "linked_count": 0,
-      "duplicate_count": 2,
+      "duplicate_count": 1,
       "diff_count": 1,
       "series": [],
       "latest_text_date": "2020-05-08"
@@ -11273,9 +11321,9 @@
       "decision_status": "approved"
     },
     "text_meta": {
-      "count": 4,
+      "count": 3,
       "linked_count": 0,
-      "duplicate_count": 2,
+      "duplicate_count": 1,
       "diff_count": 1,
       "series": [],
       "latest_text_date": "2020-05-08"
