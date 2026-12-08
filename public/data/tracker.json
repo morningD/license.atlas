@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-08T12:56:34.380Z",
+    "generated_at": "2026-12-08T14:01:50.800Z",
     "total_submissions": 282,
     "by_status": {
       "approved": 93,
@@ -19,7 +19,7 @@
       "minutes_files": 226,
       "vote_blocks_extracted": 604
     },
-    "enriched_at": "2026-12-08T12:57:12.133Z",
+    "enriched_at": "2026-12-08T14:02:23.430Z",
     "coverage": {
       "submissions_with_license_text": 140,
       "submissions_with_board_vote": 90,
@@ -37,7 +37,7 @@
     },
     "status_adjudication": {
       "schema_version": 1,
-      "applied_at": "2026-12-08T12:57:16.083Z",
+      "applied_at": "2026-12-08T14:02:28.231Z",
       "applied": 223,
       "missing": 0,
       "invalid": 0,
@@ -96,7 +96,7 @@
         {
           "name": "Kevin P. Fleming",
           "role": "reviewer",
-          "message_count": 1
+          "message_count": 2
         },
         {
           "name": "M.samet Duman",
@@ -174,7 +174,7 @@
           "subject": "[License-review] License submission: AIDL-1.0 (AI-Assisted Development License), Version 1.0",
           "url": "https://lists.opensource.org/pipermail/license-review_lists.opensource.org/2026-December/006289.html",
           "sender": "PlainFate",
-          "snippet": "Not quite — it was DeepSeek, the Chinese open-source model, not Claude. The rest is fair: essentially all of it was AI-written. The model did the searching, the reading, the drafting; the ideas and th",
+          "snippet": "Clarifies the submission was written with DeepSeek, not Claude, and mostly AI-drafted, with the ideas the sender's own; argues that in the AI era AI-written licenses are legitimate and that transparency about AI authorship is the point. Admits approval wasn't expected — mainly a test of whether such a license could survive review.",
           "point_zh": "澄清提交的许可证由 DeepSeek（而非 Claude）撰写、思路出自本人；主张 AI 时代由 AI 撰写许可证是合理的，公开 AI 参与正是意义所在，本就未指望获批，只想检验能否经受评审。",
           "sentiment": "support",
           "source": "license-review",
@@ -187,7 +187,7 @@
           "subject": "[License-review] License submission: AIDL-1.0 (AI-Assisted Development License), Version 1.0",
           "url": "https://lists.opensource.org/pipermail/license-review_lists.opensource.org/2026-December/006290.html",
           "sender": "M.samet Duman",
-          "snippet": "I won’t even bother to read the license text. -- Samet",
+          "snippet": "Dismisses the license outright, stating refusal to even read its text.",
           "point_zh": "对许可证不予理会，表示根本不会去读其文本。",
           "sentiment": "oppose",
           "source": "license-review",
@@ -206,13 +206,26 @@
           "source": "license-review",
           "position": "oppose",
           "point": "Raises numerous pointed questions about the license's provenance, training-permission, and attribution provisions, notes the text bears little relation to Apache-2.0 as claimed, questions its drafting origin, and says OSI reviewers should not be expected to serve as legal editors."
+        },
+        {
+          "date": "2026-12-08",
+          "type": "feedback",
+          "subject": "[License-review] License submission: AIDL-1.0 (AI-Assisted Development License), Version 1.0",
+          "url": "https://lists.opensource.org/pipermail/license-review_lists.opensource.org/2026-December/006291.html",
+          "sender": "Kevin P. Fleming",
+          "snippet": "The participants on this list are all volunteering their time, so posting something \"just to see whether it could survive\" is disrespectful of their efforts. If your goal was to learn how the process",
+          "point_zh": "批评为“试试能否通过”而发帖是对志愿者付出的不尊重，认为应事先说明此类目的，以便成员自行决定是否参与讨论。",
+          "sentiment": "neutral",
+          "source": "license-review",
+          "position": "neutral",
+          "point": "Objects to posting a license 'just to see whether it could survive' as disrespectful of the list's volunteer reviewers, arguing such a goal should have been disclosed up front so members could decide whether to engage."
         }
       ],
       "board_vote": null,
       "rejection_reason": "",
       "osi_api_data": null,
       "stats": {
-        "total_messages": 5,
+        "total_messages": 6,
         "date_range": [
           "2026-12-05",
           "2026-12-08"
@@ -232,24 +245,29 @@
           "name": "osi-status-adjudicator"
         },
         "final_status": "pending",
-        "confidence": 0.9,
+        "confidence": 0.85,
         "requires_manual_review": false,
         "manual_review_reason": null,
-        "rationale": "The review thread shows only a submission (2026-12-05) followed by discussion and critical feedback; there is no board decision, vote, withdrawal, or superseding submission. The curated RWP status is pending, consistent with the timeline. The submitter's remark that they 'never expected approval' does not constitute a withdrawal. Pending is the faithful terminal-evidence-absent outcome.",
+        "rationale": "The evidence shows only a submission (2026-12-05) and subsequent list discussion; there is no board vote, board decision, withdrawal, or superseding submission. The curated review-process entry status is pending, and the timeline confirms no withdrawal or board decision. While some commenters were dismissive, no rejection by the OSI board is documented. Pending is the faithful status.",
         "evidence_refs": [
           {
             "evidence_id": "curated_rwp:aidl-1-0-1-0",
             "supports": "pending",
-            "quote": null
+            "quote": "status: pending"
           },
           {
             "evidence_id": "timeline:aidl-1-0-1-0#0",
             "supports": "pending",
             "quote": "Submits AIDL-1.0 (AI-Assisted Development License v1.0) ... for OSI approval"
+          },
+          {
+            "evidence_id": "timeline:aidl-1-0-1-0#4",
+            "supports": "pending",
+            "quote": "Raises numerous pointed questions about the license's provenance, training-permission, and attribution provisions"
           }
         ],
         "conflicts": [],
-        "input_hash": "sha256:4b6b810b23552b7d7ec2f1036b11f5bdf8ae10a3da4c14d39adb821e9ed092f7",
+        "input_hash": "sha256:e65acb89396fdea679b41b1c8e2e2efd06be85b332cf37478e8a886fabfa5311",
         "prompt_version": "osi-status-adjudicator-v2",
         "source_file": "batch-001.out.jsonl"
       }

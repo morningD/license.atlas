@@ -1,8 +1,8 @@
 {
   "_meta": {
-    "source_hash": "4f0ed339ee025a67",
+    "source_hash": "9dd0d4466b2f84a0",
     "index_schema_version": 5,
-    "generated_at": "2026-12-08T12:57:12.133Z",
+    "generated_at": "2026-12-08T14:02:23.430Z",
     "total_submissions": 282,
     "by_status": {
       "approved": 93,
@@ -24,7 +24,7 @@
     "status": "pending",
     "submitter": "PlainFate",
     "stats": {
-      "total_messages": 5,
+      "total_messages": 6,
       "duration_days": 3,
       "date_range": [
         "2026-12-05",
@@ -47,7 +47,7 @@
       "latest_text_date": "2026-12-05"
     },
     "timeline_meta": {
-      "count": 5,
+      "count": 6,
       "first": "2026-12-05",
       "last": "2026-12-08"
     },
@@ -55,11 +55,11 @@
       "date": "2026-12-08",
       "type": "feedback",
       "source": "license-review",
-      "sender": "McCoy Smith",
+      "sender": "Kevin P. Fleming",
       "subject": "[License-review] License submission: AIDL-1.0 (AI-Assisted Development License), Version 1.0",
-      "sentiment": "question",
-      "point": "Raises numerous pointed questions about the license's provenance, training-permission, and attribution provisions, notes the text bears little relation to Apache-2.0 as claimed, questions its drafting origin, and says OSI reviewers should not be expected to serve as legal editors.",
-      "point_zh": "就许可证的 provenance、training 许可与归属条款提出大量澄清问题,指出其文本与所称的 Apache-2.0 关系甚少,并称不应指望 OSI 审阅者充当法律编辑。"
+      "sentiment": "neutral",
+      "point": "Objects to posting a license 'just to see whether it could survive' as disrespectful of the list's volunteer reviewers, arguing such a goal should have been disclosed up front so members could decide whether to engage.",
+      "point_zh": "批评为“试试能否通过”而发帖是对志愿者付出的不尊重，认为应事先说明此类目的，以便成员自行决定是否参与讨论。"
     }
   },
   "psf-2-0": {
