@@ -201,6 +201,13 @@ if (!SKIP_MAIL) {
     KB_ROOT,
     "OSI API snapshot refresh"
   );
+  // License texts attached to license-review submissions. This step lived only
+  // inside `--source license-review` (a full mail re-crawl the automatic chain
+  // never runs), so nothing downloaded attachments after the last manual run on
+  // 2026-09-25: AIDL-1.0 (submitted 2026-12-05) reached the tracker with an
+  // empty license_texts. It reads the monthly archives fetched above, so it has
+  // to run after update-mail-archives.
+  runSoft("node crawlers/osi_crawl.js --source license-attachments", KB_ROOT, "license attachment extraction");
   run("node scripts/rebuild-mail-indexes.mjs", KB_ROOT);
   // Bodies extraction reads the monthly md files just fetched above. It used
   // to be a manual step and silently stalled on 2026-08-30 — the front-end
