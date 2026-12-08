@@ -1,8 +1,8 @@
 {
   "_meta": {
-    "source_hash": "d44fcff033276c82",
+    "source_hash": "42fd26eb891d524f",
     "index_schema_version": 5,
-    "generated_at": "2026-12-07T12:46:23.131Z",
+    "generated_at": "2026-12-08T00:43:40.136Z",
     "total_submissions": 282,
     "by_status": {
       "approved": 93,
@@ -24,11 +24,11 @@
     "status": "pending",
     "submitter": "PlainFate",
     "stats": {
-      "total_messages": 2,
-      "duration_days": 2,
+      "total_messages": 3,
+      "duration_days": 3,
       "date_range": [
         "2026-12-05",
-        "2026-12-07"
+        "2026-12-08"
       ]
     },
     "has_vote": false,
@@ -47,19 +47,19 @@
       "latest_text_date": ""
     },
     "timeline_meta": {
-      "count": 2,
+      "count": 3,
       "first": "2026-12-05",
-      "last": "2026-12-07"
+      "last": "2026-12-08"
     },
     "latest_event": {
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "type": "feedback",
       "source": "license-review",
-      "sender": "Kevin P. Fleming",
+      "sender": "McCoy Smith",
       "subject": "[License-review] License submission: AIDL-1.0 (AI-Assisted Development License), Version 1.0",
-      "sentiment": "neutral",
-      "point": "Observes that the license submission appears to have been written by Claude, remarking that this had to happen eventually.",
-      "point_zh": "观察到该许可证提交似乎由 Claude 撰写，感叹这一天终究还是来了。"
+      "sentiment": "question",
+      "point": "Raises numerous pointed questions about the license's provenance, training-permission, and attribution provisions, notes the text bears little relation to Apache-2.0 as claimed, questions its drafting origin, and says OSI reviewers should not be expected to serve as legal editors.",
+      "point_zh": "就许可证的 provenance、training 许可与归属条款提出大量澄清问题,指出其文本与所称的 Apache-2.0 关系甚少,并称不应指望 OSI 审阅者充当法律编辑。"
     }
   },
   "psf-2-0": {

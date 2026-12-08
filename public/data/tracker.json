@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-07T12:45:39.794Z",
+    "generated_at": "2026-12-08T00:42:36.958Z",
     "total_submissions": 282,
     "by_status": {
       "approved": 93,
@@ -19,7 +19,7 @@
       "minutes_files": 226,
       "vote_blocks_extracted": 604
     },
-    "enriched_at": "2026-12-07T12:46:23.131Z",
+    "enriched_at": "2026-12-08T00:43:40.136Z",
     "coverage": {
       "submissions_with_license_text": 139,
       "submissions_with_board_vote": 90,
@@ -37,7 +37,7 @@
     },
     "status_adjudication": {
       "schema_version": 1,
-      "applied_at": "2026-12-07T12:46:27.130Z",
+      "applied_at": "2026-12-08T00:43:43.860Z",
       "applied": 223,
       "missing": 0,
       "invalid": 0,
@@ -78,7 +78,7 @@
           "has_submission": true,
           "has_withdrawal": false,
           "has_board_decision": false,
-          "latest_event_date": "2026-12-07"
+          "latest_event_date": "2026-12-08"
         },
         "board_vote": {
           "present": false
@@ -97,6 +97,11 @@
           "name": "Kevin P. Fleming",
           "role": "reviewer",
           "message_count": 1
+        },
+        {
+          "name": "McCoy Smith",
+          "role": "board_member",
+          "message_count": 1
         }
       ],
       "license_texts": [],
@@ -108,7 +113,7 @@
           "subject": "[License-review] License submission: AIDL-1.0 (AI-Assisted Development License), Version 1.0",
           "url": "https://lists.opensource.org/pipermail/license-review_lists.opensource.org/2026-December/006286.html",
           "sender": "PlainFate",
-          "snippet": "To: OSI License Review Committee From: Wang Pu, plainfate at qq.com GitHub: github.com/plainfate Date: 2026-12-05 Subject: License submission: AIDL-1.0 (AI-Assisted Development License), Version 1.0",
+          "snippet": "Submits AIDL-1.0 (AI-Assisted Development License v1.0), a permissive license for AI-assisted development adding explicit training-use permission, provenance carry-forward, anti-false-attribution, and source-availability conditions, for OSI approval; affirms OSD compliance and offers to revise.",
           "point_zh": "提交 AIDL-1.0（AI-Assisted Development License v1.0），一款新增训练授权、来源声明携带、禁止虚假署名与源码可得性条款的宽松许可证，供 OSI 审批，申明符合 OSD 并愿继续修订。",
           "sentiment": "neutral",
           "source": "license-review",
@@ -121,27 +126,41 @@
           "subject": "[License-review] License submission: AIDL-1.0 (AI-Assisted Development License), Version 1.0",
           "url": "https://lists.opensource.org/pipermail/license-review_lists.opensource.org/2026-December/006287.html",
           "sender": "Kevin P. Fleming",
-          "snippet": "It had to happen eventually... a license submission written by Claude.",
+          "snippet": "Observes that the license submission appears to have been written by Claude, remarking that this had to happen eventually.",
           "point_zh": "观察到该许可证提交似乎由 Claude 撰写，感叹这一天终究还是来了。",
           "sentiment": "neutral",
           "source": "license-review",
           "position": "neutral",
           "point": "Observes that the license submission appears to have been written by Claude, remarking that this had to happen eventually."
+        },
+        {
+          "date": "2026-12-08",
+          "type": "feedback",
+          "subject": "[License-review] License submission: AIDL-1.0 (AI-Assisted Development License), Version 1.0",
+          "url": "https://lists.opensource.org/pipermail/license-review_lists.opensource.org/2026-December/006288.html",
+          "sender": "McCoy Smith",
+          "snippet": "Comments below. What lead you to this conclusion? Why wouldn't *every* OSI approved license not be applicable to any software or documentation developed with the assistance of Generative AI? What do",
+          "point_zh": "就许可证的 provenance、training 许可与归属条款提出大量澄清问题,指出其文本与所称的 Apache-2.0 关系甚少,并称不应指望 OSI 审阅者充当法律编辑。",
+          "sentiment": "question",
+          "source": "license-review",
+          "position": "oppose",
+          "point": "Raises numerous pointed questions about the license's provenance, training-permission, and attribution provisions, notes the text bears little relation to Apache-2.0 as claimed, questions its drafting origin, and says OSI reviewers should not be expected to serve as legal editors."
         }
       ],
       "board_vote": null,
       "rejection_reason": "",
       "osi_api_data": null,
       "stats": {
-        "total_messages": 2,
+        "total_messages": 3,
         "date_range": [
           "2026-12-05",
-          "2026-12-07"
+          "2026-12-08"
         ],
-        "duration_days": 2,
+        "duration_days": 3,
         "unique_participants": [
           "PlainFate",
-          "Kevin P. Fleming"
+          "Kevin P. Fleming",
+          "McCoy Smith"
         ]
       },
       "status_review": {
@@ -151,10 +170,10 @@
           "name": "osi-status-adjudicator"
         },
         "final_status": "pending",
-        "confidence": 0.9,
+        "confidence": 0.85,
         "requires_manual_review": false,
         "manual_review_reason": null,
-        "rationale": "Evidence shows only the submission (2026-12-05) and a neutral comment (2026-12-07). No board vote, approval, rejection, or withdrawal is recorded; the curated RWP entry also lists pending. Pending is the faithful terminal-unsafe state.",
+        "rationale": "Evidence shows only a submission (2026-12-05) followed by community feedback/questions; there is no board decision, vote, withdrawal, or supersession. Curated status is pending and timeline confirms no terminal event. Pending is the faithful status.",
         "evidence_refs": [
           {
             "evidence_id": "curated_rwp:aidl-1-0-1-0",
@@ -164,16 +183,16 @@
           {
             "evidence_id": "timeline:aidl-1-0-1-0#0",
             "supports": "pending",
-            "quote": "License submission: AIDL-1.0 (AI-Assisted Development License), Version 1.0"
+            "quote": "Submits AIDL-1.0 (AI-Assisted Development License v1.0) ... for OSI approval"
           },
           {
-            "evidence_id": "timeline:aidl-1-0-1-0#1",
+            "evidence_id": "timeline:aidl-1-0-1-0#2",
             "supports": "pending",
-            "quote": "It had to happen eventually... a license submission written by Claude."
+            "quote": "Comments below. What lead you to this conclusion? ..."
           }
         ],
         "conflicts": [],
-        "input_hash": "sha256:193c6f78cd3f9509aac53b50b4c086669838717e6ddf6664da2a28c9a9df0b0f",
+        "input_hash": "sha256:348a11b21f7eab9eed3ce4772432d2bc489eefa00abb2491a4e8ffd15c655f1c",
         "prompt_version": "osi-status-adjudicator-v2",
         "source_file": "batch-001.out.jsonl"
       }
