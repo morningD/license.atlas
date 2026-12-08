@@ -1,8 +1,8 @@
 {
   "_meta": {
-    "source_hash": "9dd0d4466b2f84a0",
+    "source_hash": "40753f72b404fa7f",
     "index_schema_version": 5,
-    "generated_at": "2026-12-08T14:02:23.430Z",
+    "generated_at": "2026-12-08T14:37:29.181Z",
     "total_submissions": 282,
     "by_status": {
       "approved": 93,
@@ -24,7 +24,7 @@
     "status": "pending",
     "submitter": "PlainFate",
     "stats": {
-      "total_messages": 6,
+      "total_messages": 7,
       "duration_days": 3,
       "date_range": [
         "2026-12-05",
@@ -47,7 +47,7 @@
       "latest_text_date": "2026-12-05"
     },
     "timeline_meta": {
-      "count": 6,
+      "count": 7,
       "first": "2026-12-05",
       "last": "2026-12-08"
     },
@@ -55,11 +55,11 @@
       "date": "2026-12-08",
       "type": "feedback",
       "source": "license-review",
-      "sender": "Kevin P. Fleming",
+      "sender": "PlainFate",
       "subject": "[License-review] License submission: AIDL-1.0 (AI-Assisted Development License), Version 1.0",
       "sentiment": "neutral",
-      "point": "Objects to posting a license 'just to see whether it could survive' as disrespectful of the list's volunteer reviewers, arguing such a goal should have been disclosed up front so members could decide whether to engage.",
-      "point_zh": "批评为“试试能否通过”而发帖是对志愿者付出的不尊重，认为应事先说明此类目的，以便成员自行决定是否参与讨论。"
+      "point": "Apologizes for submitting AIDL-1.0 without disclosing upfront that it was a learning exercise about the review process rather than a genuine adoption attempt, and states there is no standing to withdraw it, leaving its fate to the reviewers.",
+      "point_zh": "为提交 AIDL-1.0 却未事先说明这只是了解审查流程的练习而道歉，并表示自己无权撤回，提交的去向由审查者决定。"
     }
   },
   "psf-2-0": {

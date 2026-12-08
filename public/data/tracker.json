@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-08T14:01:50.800Z",
+    "generated_at": "2026-12-08T14:36:54.977Z",
     "total_submissions": 282,
     "by_status": {
       "approved": 93,
@@ -19,7 +19,7 @@
       "minutes_files": 226,
       "vote_blocks_extracted": 604
     },
-    "enriched_at": "2026-12-08T14:02:23.430Z",
+    "enriched_at": "2026-12-08T14:37:29.181Z",
     "coverage": {
       "submissions_with_license_text": 140,
       "submissions_with_board_vote": 90,
@@ -37,7 +37,7 @@
     },
     "status_adjudication": {
       "schema_version": 1,
-      "applied_at": "2026-12-08T14:02:28.231Z",
+      "applied_at": "2026-12-08T14:37:33.359Z",
       "applied": 223,
       "missing": 0,
       "invalid": 0,
@@ -91,7 +91,7 @@
         {
           "name": "PlainFate",
           "role": "submitter",
-          "message_count": 2
+          "message_count": 3
         },
         {
           "name": "Kevin P. Fleming",
@@ -213,19 +213,32 @@
           "subject": "[License-review] License submission: AIDL-1.0 (AI-Assisted Development License), Version 1.0",
           "url": "https://lists.opensource.org/pipermail/license-review_lists.opensource.org/2026-December/006291.html",
           "sender": "Kevin P. Fleming",
-          "snippet": "The participants on this list are all volunteering their time, so posting something \"just to see whether it could survive\" is disrespectful of their efforts. If your goal was to learn how the process",
+          "snippet": "Objects to posting a license 'just to see whether it could survive' as disrespectful of the list's volunteer reviewers, arguing such a goal should have been disclosed up front so members could decide whether to engage.",
           "point_zh": "批评为“试试能否通过”而发帖是对志愿者付出的不尊重，认为应事先说明此类目的，以便成员自行决定是否参与讨论。",
           "sentiment": "neutral",
           "source": "license-review",
           "position": "neutral",
           "point": "Objects to posting a license 'just to see whether it could survive' as disrespectful of the list's volunteer reviewers, arguing such a goal should have been disclosed up front so members could decide whether to engage."
+        },
+        {
+          "date": "2026-12-08",
+          "type": "feedback",
+          "subject": "[License-review] License submission: AIDL-1.0 (AI-Assisted Development License), Version 1.0",
+          "url": "https://lists.opensource.org/pipermail/license-review_lists.opensource.org/2026-December/006292.html",
+          "sender": "PlainFate",
+          "snippet": "You're right, and I'm very sorry. I should have said up front that I was submitting this to learn how the review process works and whether a license of this kind could be approved at all — not becaus",
+          "point_zh": "为提交 AIDL-1.0 却未事先说明这只是了解审查流程的练习而道歉，并表示自己无权撤回，提交的去向由审查者决定。",
+          "sentiment": "neutral",
+          "source": "license-review",
+          "position": "oppose",
+          "point": "Apologizes for submitting AIDL-1.0 without disclosing upfront that it was a learning exercise about the review process rather than a genuine adoption attempt, and states there is no standing to withdraw it, leaving its fate to the reviewers."
         }
       ],
       "board_vote": null,
       "rejection_reason": "",
       "osi_api_data": null,
       "stats": {
-        "total_messages": 6,
+        "total_messages": 7,
         "date_range": [
           "2026-12-05",
           "2026-12-08"
@@ -248,7 +261,7 @@
         "confidence": 0.85,
         "requires_manual_review": false,
         "manual_review_reason": null,
-        "rationale": "The evidence shows only a submission (2026-12-05) and subsequent list discussion; there is no board vote, board decision, withdrawal, or superseding submission. The curated review-process entry status is pending, and the timeline confirms no withdrawal or board decision. While some commenters were dismissive, no rejection by the OSI board is documented. Pending is the faithful status.",
+        "rationale": "The review thread shows a submission (2026-12-05) followed only by discussion and no board decision, vote, rejection, or withdrawal. The submitter apologized for the experimental nature and stated they had no authority to withdraw, leaving the decision to reviewers. Curated RWP status is pending. No terminal-status evidence exists, so pending is the faithful outcome.",
         "evidence_refs": [
           {
             "evidence_id": "curated_rwp:aidl-1-0-1-0",
@@ -258,16 +271,21 @@
           {
             "evidence_id": "timeline:aidl-1-0-1-0#0",
             "supports": "pending",
-            "quote": "Submits AIDL-1.0 (AI-Assisted Development License v1.0) ... for OSI approval"
+            "quote": "Submits AIDL-1.0 ... for OSI approval"
+          },
+          {
+            "evidence_id": "timeline:aidl-1-0-1-0#6",
+            "supports": "pending",
+            "quote": "I'm very sorry ... I have no right to withdraw; the submission's fate is up to the reviewers"
           },
           {
             "evidence_id": "timeline:aidl-1-0-1-0#4",
             "supports": "pending",
-            "quote": "Raises numerous pointed questions about the license's provenance, training-permission, and attribution provisions"
+            "quote": "Raises numerous pointed questions ... OSI reviewers should not be expected to serve as legal editors"
           }
         ],
         "conflicts": [],
-        "input_hash": "sha256:e65acb89396fdea679b41b1c8e2e2efd06be85b332cf37478e8a886fabfa5311",
+        "input_hash": "sha256:52a2e4814cefb12d5c0ff561929e081f8320095d5ef8f98b93bca58ec319ea9f",
         "prompt_version": "osi-status-adjudicator-v2",
         "source_file": "batch-001.out.jsonl"
       }
