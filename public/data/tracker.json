@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-08T06:41:36.362Z",
+    "generated_at": "2026-12-08T12:56:34.380Z",
     "total_submissions": 282,
     "by_status": {
       "approved": 93,
@@ -19,7 +19,7 @@
       "minutes_files": 226,
       "vote_blocks_extracted": 604
     },
-    "enriched_at": "2026-12-08T06:41:59.379Z",
+    "enriched_at": "2026-12-08T12:57:12.133Z",
     "coverage": {
       "submissions_with_license_text": 140,
       "submissions_with_board_vote": 90,
@@ -37,7 +37,7 @@
     },
     "status_adjudication": {
       "schema_version": 1,
-      "applied_at": "2026-12-08T06:41:59.850Z",
+      "applied_at": "2026-12-08T12:57:16.083Z",
       "applied": 223,
       "missing": 0,
       "invalid": 0,
@@ -91,10 +91,15 @@
         {
           "name": "PlainFate",
           "role": "submitter",
-          "message_count": 1
+          "message_count": 2
         },
         {
           "name": "Kevin P. Fleming",
+          "role": "reviewer",
+          "message_count": 1
+        },
+        {
+          "name": "M.samet Duman",
           "role": "reviewer",
           "message_count": 1
         },
@@ -164,6 +169,32 @@
           "point": "Observes that the license submission appears to have been written by Claude, remarking that this had to happen eventually."
         },
         {
+          "date": "2026-12-07",
+          "type": "feedback",
+          "subject": "[License-review] License submission: AIDL-1.0 (AI-Assisted Development License), Version 1.0",
+          "url": "https://lists.opensource.org/pipermail/license-review_lists.opensource.org/2026-December/006289.html",
+          "sender": "PlainFate",
+          "snippet": "Not quite — it was DeepSeek, the Chinese open-source model, not Claude. The rest is fair: essentially all of it was AI-written. The model did the searching, the reading, the drafting; the ideas and th",
+          "point_zh": "澄清提交的许可证由 DeepSeek（而非 Claude）撰写、思路出自本人；主张 AI 时代由 AI 撰写许可证是合理的，公开 AI 参与正是意义所在，本就未指望获批，只想检验能否经受评审。",
+          "sentiment": "support",
+          "source": "license-review",
+          "position": "oppose",
+          "point": "Clarifies the submission was written with DeepSeek, not Claude, and mostly AI-drafted, with the ideas the sender's own; argues that in the AI era AI-written licenses are legitimate and that transparency about AI authorship is the point. Admits approval wasn't expected — mainly a test of whether such a license could survive review."
+        },
+        {
+          "date": "2026-12-07",
+          "type": "feedback",
+          "subject": "[License-review] License submission: AIDL-1.0 (AI-Assisted Development License), Version 1.0",
+          "url": "https://lists.opensource.org/pipermail/license-review_lists.opensource.org/2026-December/006290.html",
+          "sender": "M.samet Duman",
+          "snippet": "I won’t even bother to read the license text. -- Samet",
+          "point_zh": "对许可证不予理会，表示根本不会去读其文本。",
+          "sentiment": "oppose",
+          "source": "license-review",
+          "position": "neutral",
+          "point": "Dismisses the license outright, stating refusal to even read its text."
+        },
+        {
           "date": "2026-12-08",
           "type": "feedback",
           "subject": "[License-review] License submission: AIDL-1.0 (AI-Assisted Development License), Version 1.0",
@@ -181,7 +212,7 @@
       "rejection_reason": "",
       "osi_api_data": null,
       "stats": {
-        "total_messages": 3,
+        "total_messages": 5,
         "date_range": [
           "2026-12-05",
           "2026-12-08"
@@ -190,6 +221,7 @@
         "unique_participants": [
           "PlainFate",
           "Kevin P. Fleming",
+          "M.samet Duman",
           "McCoy Smith"
         ]
       },
@@ -203,33 +235,23 @@
         "confidence": 0.9,
         "requires_manual_review": false,
         "manual_review_reason": null,
-        "rationale": "All evidence is consistent and no terminal event exists. The review thread shows an initial submission on 2026-12-05 followed only by discussion: a neutral remark on 2026-12-07 and substantive reviewer questions on 2026-12-08 (the latest event date). There is no OSI API record, no board vote, no board decision, no withdrawal, and no superseding submission. The curated review-workflow entry records the license as pending with no rejection reason. Ongoing reviewer questions indicate the review is active but undecided, which faithfully supports pending rather than any terminal status; no conflicts between sources were observed.",
+        "rationale": "The review thread shows only a submission (2026-12-05) followed by discussion and critical feedback; there is no board decision, vote, withdrawal, or superseding submission. The curated RWP status is pending, consistent with the timeline. The submitter's remark that they 'never expected approval' does not constitute a withdrawal. Pending is the faithful terminal-evidence-absent outcome.",
         "evidence_refs": [
           {
             "evidence_id": "curated_rwp:aidl-1-0-1-0",
             "supports": "pending",
-            "quote": "curated_rwp_entry with status pending and rejection_reason null"
+            "quote": null
           },
           {
             "evidence_id": "timeline:aidl-1-0-1-0#0",
             "supports": "pending",
-            "quote": "Submits AIDL-1.0 (AI-Assisted Development License v1.0) ... for OSI approval; affirms OSD compliance and offers to revise."
-          },
-          {
-            "evidence_id": "timeline:aidl-1-0-1-0#1",
-            "supports": "pending",
-            "quote": "Observes that the license submission appears to have been written by Claude, remarking that this had to happen eventually."
-          },
-          {
-            "evidence_id": "timeline:aidl-1-0-1-0#2",
-            "supports": "pending",
-            "quote": "Raises numerous pointed questions about the license's provenance, training-permission, and attribution provisions ... and says OSI reviewers should not be expected to serve as legal editors."
+            "quote": "Submits AIDL-1.0 (AI-Assisted Development License v1.0) ... for OSI approval"
           }
         ],
         "conflicts": [],
-        "input_hash": "sha256:efaa0b3924da7eeffa6a44b4e135f46d1b7373b134e782c9aff530427f61a417",
-        "prompt_version": "osi-status-adjudicator-v1",
-        "source_file": "batch-207-status-free-hash.out.jsonl"
+        "input_hash": "sha256:4b6b810b23552b7d7ec2f1036b11f5bdf8ae10a3da4c14d39adb821e9ed092f7",
+        "prompt_version": "osi-status-adjudicator-v2",
+        "source_file": "batch-001.out.jsonl"
       }
     },
     {
