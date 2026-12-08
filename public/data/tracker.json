@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-08T14:36:54.977Z",
+    "generated_at": "2026-12-08T18:13:00.244Z",
     "total_submissions": 282,
     "by_status": {
       "approved": 93,
@@ -19,7 +19,7 @@
       "minutes_files": 226,
       "vote_blocks_extracted": 604
     },
-    "enriched_at": "2026-12-08T14:37:29.181Z",
+    "enriched_at": "2026-12-08T18:13:25.757Z",
     "coverage": {
       "submissions_with_license_text": 140,
       "submissions_with_board_vote": 90,
@@ -37,7 +37,7 @@
     },
     "status_adjudication": {
       "schema_version": 1,
-      "applied_at": "2026-12-08T14:37:33.359Z",
+      "applied_at": "2026-12-08T18:13:29.990Z",
       "applied": 223,
       "missing": 0,
       "invalid": 0,
@@ -105,6 +105,11 @@
         },
         {
           "name": "McCoy Smith",
+          "role": "board_member",
+          "message_count": 1
+        },
+        {
+          "name": "Pamela Chestek",
           "role": "board_member",
           "message_count": 1
         }
@@ -226,19 +231,32 @@
           "subject": "[License-review] License submission: AIDL-1.0 (AI-Assisted Development License), Version 1.0",
           "url": "https://lists.opensource.org/pipermail/license-review_lists.opensource.org/2026-December/006292.html",
           "sender": "PlainFate",
-          "snippet": "You're right, and I'm very sorry. I should have said up front that I was submitting this to learn how the review process works and whether a license of this kind could be approved at all — not becaus",
+          "snippet": "Apologizes for submitting AIDL-1.0 without disclosing upfront that it was a learning exercise about the review process rather than a genuine adoption attempt, and states there is no standing to withdraw it, leaving its fate to the reviewers.",
           "point_zh": "为提交 AIDL-1.0 却未事先说明这只是了解审查流程的练习而道歉，并表示自己无权撤回，提交的去向由审查者决定。",
           "sentiment": "neutral",
           "source": "license-review",
           "position": "oppose",
           "point": "Apologizes for submitting AIDL-1.0 without disclosing upfront that it was a learning exercise about the review process rather than a genuine adoption attempt, and states there is no standing to withdraw it, leaving its fate to the reviewers."
+        },
+        {
+          "date": "2026-12-08",
+          "type": "feedback",
+          "subject": "[License-review] License submission: AIDL-1.0 (AI-Assisted Development License), Version 1.0",
+          "url": "https://lists.opensource.org/pipermail/license-review_lists.opensource.org/2026-December/006293.html",
+          "sender": "Pamela Chestek",
+          "snippet": "This AI-written correspondence is equally dissatisfying - this is a collaborative, human discipline, so it is dissatisfying to not even see the human reflected in the correspondence. I would much rath",
+          "point_zh": "认为 AI 撰写的往来信件令人失望——这是协作性的人类事业,宁看人写的邮件,并指出只需发邮件声明即可撤回该许可证。",
+          "sentiment": "neutral",
+          "source": "license-review",
+          "position": "neutral",
+          "point": "Finds the AI-written correspondence dissatisfying in a collaborative human discipline, preferring human-written email even with faults, and notes the license can be withdrawn simply by sending an email saying so."
         }
       ],
       "board_vote": null,
       "rejection_reason": "",
       "osi_api_data": null,
       "stats": {
-        "total_messages": 7,
+        "total_messages": 8,
         "date_range": [
           "2026-12-05",
           "2026-12-08"
@@ -248,7 +266,8 @@
           "PlainFate",
           "Kevin P. Fleming",
           "M.samet Duman",
-          "McCoy Smith"
+          "McCoy Smith",
+          "Pamela Chestek"
         ]
       },
       "status_review": {
@@ -258,34 +277,34 @@
           "name": "osi-status-adjudicator"
         },
         "final_status": "pending",
-        "confidence": 0.85,
+        "confidence": 0.9,
         "requires_manual_review": false,
         "manual_review_reason": null,
-        "rationale": "The review thread shows a submission (2026-12-05) followed only by discussion and no board decision, vote, rejection, or withdrawal. The submitter apologized for the experimental nature and stated they had no authority to withdraw, leaving the decision to reviewers. Curated RWP status is pending. No terminal-status evidence exists, so pending is the faithful outcome.",
+        "rationale": "The review thread shows a submission followed by critical discussion and an apology from the submitter, but no withdrawal was effected (the submitter explicitly stated there is no standing to withdraw), and there is no board decision, vote, approval, or rejection evidence. The curated status is pending and no terminal evidence exists, so the conservative faithful status is pending.",
         "evidence_refs": [
           {
             "evidence_id": "curated_rwp:aidl-1-0-1-0",
             "supports": "pending",
-            "quote": "status: pending"
+            "quote": null
           },
           {
             "evidence_id": "timeline:aidl-1-0-1-0#0",
             "supports": "pending",
-            "quote": "Submits AIDL-1.0 ... for OSI approval"
+            "quote": "Submits AIDL-1.0 (AI-Assisted Development License v1.0) ... for OSI approval"
           },
           {
             "evidence_id": "timeline:aidl-1-0-1-0#6",
             "supports": "pending",
-            "quote": "I'm very sorry ... I have no right to withdraw; the submission's fate is up to the reviewers"
+            "quote": "states there is no standing to withdraw it, leaving its fate to the reviewers"
           },
           {
             "evidence_id": "timeline:aidl-1-0-1-0#4",
             "supports": "pending",
-            "quote": "Raises numerous pointed questions ... OSI reviewers should not be expected to serve as legal editors"
+            "quote": "Raises numerous pointed questions ... says OSI reviewers should not be expected to serve as legal editors."
           }
         ],
         "conflicts": [],
-        "input_hash": "sha256:52a2e4814cefb12d5c0ff561929e081f8320095d5ef8f98b93bca58ec319ea9f",
+        "input_hash": "sha256:27a0e74d29b4d16c1bdd922782b6ca461396840cc48c1b04930f0859326a46d0",
         "prompt_version": "osi-status-adjudicator-v2",
         "source_file": "batch-001.out.jsonl"
       }

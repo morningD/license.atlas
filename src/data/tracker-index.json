@@ -1,8 +1,8 @@
 {
   "_meta": {
-    "source_hash": "40753f72b404fa7f",
+    "source_hash": "170cd5c889c2c695",
     "index_schema_version": 5,
-    "generated_at": "2026-12-08T14:37:29.181Z",
+    "generated_at": "2026-12-08T18:13:25.757Z",
     "total_submissions": 282,
     "by_status": {
       "approved": 93,
@@ -24,7 +24,7 @@
     "status": "pending",
     "submitter": "PlainFate",
     "stats": {
-      "total_messages": 7,
+      "total_messages": 8,
       "duration_days": 3,
       "date_range": [
         "2026-12-05",
@@ -47,7 +47,7 @@
       "latest_text_date": "2026-12-05"
     },
     "timeline_meta": {
-      "count": 7,
+      "count": 8,
       "first": "2026-12-05",
       "last": "2026-12-08"
     },
@@ -55,11 +55,11 @@
       "date": "2026-12-08",
       "type": "feedback",
       "source": "license-review",
-      "sender": "PlainFate",
+      "sender": "Pamela Chestek",
       "subject": "[License-review] License submission: AIDL-1.0 (AI-Assisted Development License), Version 1.0",
       "sentiment": "neutral",
-      "point": "Apologizes for submitting AIDL-1.0 without disclosing upfront that it was a learning exercise about the review process rather than a genuine adoption attempt, and states there is no standing to withdraw it, leaving its fate to the reviewers.",
-      "point_zh": "为提交 AIDL-1.0 却未事先说明这只是了解审查流程的练习而道歉，并表示自己无权撤回，提交的去向由审查者决定。"
+      "point": "Finds the AI-written correspondence dissatisfying in a collaborative human discipline, preferring human-written email even with faults, and notes the license can be withdrawn simply by sending an email saying so.",
+      "point_zh": "认为 AI 撰写的往来信件令人失望——这是协作性的人类事业,宁看人写的邮件,并指出只需发邮件声明即可撤回该许可证。"
     }
   },
   "psf-2-0": {
