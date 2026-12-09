@@ -1,8 +1,8 @@
 {
   "_meta": {
-    "source_hash": "170cd5c889c2c695",
+    "source_hash": "e3e3fb3eb81ba4eb",
     "index_schema_version": 5,
-    "generated_at": "2026-12-08T18:13:25.757Z",
+    "generated_at": "2026-12-09T09:14:36.269Z",
     "total_submissions": 282,
     "by_status": {
       "approved": 93,
@@ -24,11 +24,11 @@
     "status": "pending",
     "submitter": "PlainFate",
     "stats": {
-      "total_messages": 8,
-      "duration_days": 3,
+      "total_messages": 9,
+      "duration_days": 4,
       "date_range": [
         "2026-12-05",
-        "2026-12-08"
+        "2026-12-09"
       ]
     },
     "has_vote": false,
@@ -47,19 +47,19 @@
       "latest_text_date": "2026-12-05"
     },
     "timeline_meta": {
-      "count": 8,
+      "count": 9,
       "first": "2026-12-05",
-      "last": "2026-12-08"
+      "last": "2026-12-09"
     },
     "latest_event": {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "type": "feedback",
       "source": "license-review",
-      "sender": "Pamela Chestek",
+      "sender": "Carlo Piana",
       "subject": "[License-review] License submission: AIDL-1.0 (AI-Assisted Development License), Version 1.0",
       "sentiment": "neutral",
-      "point": "Finds the AI-written correspondence dissatisfying in a collaborative human discipline, preferring human-written email even with faults, and notes the license can be withdrawn simply by sending an email saying so.",
-      "point_zh": "认为 AI 撰写的往来信件令人失望——这是协作性的人类事业,宁看人写的邮件,并指出只需发邮件声明即可撤回该许可证。"
+      "point": "Argues the conversation has wasted enough of list members' time and should be closed, with the submitter moderated for a period; poking the list to test the process is not acceptable.",
+      "point_zh": "认为这场讨论已浪费列表成员太多时间，应当关闭，并对提交者实施一段时间的发言审核；以试探为目的打扰列表并非可接受的行为。"
     }
   },
   "psf-2-0": {

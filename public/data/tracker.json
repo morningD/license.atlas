@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-08T18:13:00.244Z",
+    "generated_at": "2026-12-09T09:13:57.141Z",
     "total_submissions": 282,
     "by_status": {
       "approved": 93,
@@ -19,7 +19,7 @@
       "minutes_files": 226,
       "vote_blocks_extracted": 604
     },
-    "enriched_at": "2026-12-08T18:13:25.757Z",
+    "enriched_at": "2026-12-09T09:14:36.269Z",
     "coverage": {
       "submissions_with_license_text": 140,
       "submissions_with_board_vote": 90,
@@ -37,7 +37,7 @@
     },
     "status_adjudication": {
       "schema_version": 1,
-      "applied_at": "2026-12-08T18:13:29.990Z",
+      "applied_at": "2026-12-09T09:14:41.851Z",
       "applied": 223,
       "missing": 0,
       "invalid": 0,
@@ -78,7 +78,7 @@
           "has_submission": true,
           "has_withdrawal": false,
           "has_board_decision": false,
-          "latest_event_date": "2026-12-08"
+          "latest_event_date": "2026-12-09"
         },
         "board_vote": {
           "present": false
@@ -110,6 +110,11 @@
         },
         {
           "name": "Pamela Chestek",
+          "role": "board_member",
+          "message_count": 1
+        },
+        {
+          "name": "Carlo Piana",
           "role": "board_member",
           "message_count": 1
         }
@@ -244,30 +249,44 @@
           "subject": "[License-review] License submission: AIDL-1.0 (AI-Assisted Development License), Version 1.0",
           "url": "https://lists.opensource.org/pipermail/license-review_lists.opensource.org/2026-December/006293.html",
           "sender": "Pamela Chestek",
-          "snippet": "This AI-written correspondence is equally dissatisfying - this is a collaborative, human discipline, so it is dissatisfying to not even see the human reflected in the correspondence. I would much rath",
+          "snippet": "Finds the AI-written correspondence dissatisfying in a collaborative human discipline, preferring human-written email even with faults, and notes the license can be withdrawn simply by sending an email saying so.",
           "point_zh": "认为 AI 撰写的往来信件令人失望——这是协作性的人类事业,宁看人写的邮件,并指出只需发邮件声明即可撤回该许可证。",
           "sentiment": "neutral",
           "source": "license-review",
           "position": "neutral",
           "point": "Finds the AI-written correspondence dissatisfying in a collaborative human discipline, preferring human-written email even with faults, and notes the license can be withdrawn simply by sending an email saying so."
+        },
+        {
+          "date": "2026-12-09",
+          "type": "feedback",
+          "subject": "[License-review] License submission: AIDL-1.0 (AI-Assisted Development License), Version 1.0",
+          "url": "https://lists.opensource.org/pipermail/license-review_lists.opensource.org/2026-December/006294.html",
+          "sender": "Carlo Piana",
+          "snippet": "I think this conversation has wasted enough of list members' time and shall be closed, the submitter moderated for a period of time. If one wants to learn how the process works, they can read many ye",
+          "point_zh": "认为这场讨论已浪费列表成员太多时间，应当关闭，并对提交者实施一段时间的发言审核；以试探为目的打扰列表并非可接受的行为。",
+          "sentiment": "neutral",
+          "source": "license-review",
+          "position": "neutral",
+          "point": "Argues the conversation has wasted enough of list members' time and should be closed, with the submitter moderated for a period; poking the list to test the process is not acceptable."
         }
       ],
       "board_vote": null,
       "rejection_reason": "",
       "osi_api_data": null,
       "stats": {
-        "total_messages": 8,
+        "total_messages": 9,
         "date_range": [
           "2026-12-05",
-          "2026-12-08"
+          "2026-12-09"
         ],
-        "duration_days": 3,
+        "duration_days": 4,
         "unique_participants": [
           "PlainFate",
           "Kevin P. Fleming",
           "M.samet Duman",
           "McCoy Smith",
-          "Pamela Chestek"
+          "Pamela Chestek",
+          "Carlo Piana"
         ]
       },
       "status_review": {
@@ -277,34 +296,34 @@
           "name": "osi-status-adjudicator"
         },
         "final_status": "pending",
-        "confidence": 0.9,
+        "confidence": 0.85,
         "requires_manual_review": false,
         "manual_review_reason": null,
-        "rationale": "The review thread shows a submission followed by critical discussion and an apology from the submitter, but no withdrawal was effected (the submitter explicitly stated there is no standing to withdraw), and there is no board decision, vote, approval, or rejection evidence. The curated status is pending and no terminal evidence exists, so the conservative faithful status is pending.",
+        "rationale": "The review thread shows a submission (2026-12-05) followed only by community feedback, criticism, an apology from the submitter, and closure of the discussion by a list moderator. There is no board vote, board decision, OSI list approval, rejection record, or withdrawal statement (the submitter explicitly stated no standing to withdraw and left the outcome to reviewers). The curated RWP source also records the status as pending. With no terminal decision evidence, the conservative and faithful status is pending.",
         "evidence_refs": [
           {
             "evidence_id": "curated_rwp:aidl-1-0-1-0",
             "supports": "pending",
-            "quote": null
+            "quote": "status: pending, rejection_reason: null"
           },
           {
             "evidence_id": "timeline:aidl-1-0-1-0#0",
             "supports": "pending",
-            "quote": "Submits AIDL-1.0 (AI-Assisted Development License v1.0) ... for OSI approval"
+            "quote": "Submits AIDL-1.0 ... for OSI approval; affirms OSD compliance and offers to revise."
           },
           {
             "evidence_id": "timeline:aidl-1-0-1-0#6",
             "supports": "pending",
-            "quote": "states there is no standing to withdraw it, leaving its fate to the reviewers"
+            "quote": "Apologizes for submitting AIDL-1.0 without disclosing upfront ... and states there is no standing to withdraw it, leaving its fate to the reviewers."
           },
           {
-            "evidence_id": "timeline:aidl-1-0-1-0#4",
+            "evidence_id": "timeline:aidl-1-0-1-0#8",
             "supports": "pending",
-            "quote": "Raises numerous pointed questions ... says OSI reviewers should not be expected to serve as legal editors."
+            "quote": "I think this conversation has wasted enough of list members' time and shall be closed, the submitter moderated for a period of time."
           }
         ],
         "conflicts": [],
-        "input_hash": "sha256:27a0e74d29b4d16c1bdd922782b6ca461396840cc48c1b04930f0859326a46d0",
+        "input_hash": "sha256:662cee227b03e7d57871dabc8a6927ee01b2c523eb3843a362a1d2871aa886b8",
         "prompt_version": "osi-status-adjudicator-v2",
         "source_file": "batch-001.out.jsonl"
       }
