@@ -1,14 +1,14 @@
 {
   "_meta": {
-    "source_hash": "e3e3fb3eb81ba4eb",
+    "source_hash": "972a3301c94be932",
     "index_schema_version": 5,
-    "generated_at": "2026-12-09T09:14:36.269Z",
+    "generated_at": "2026-12-10T14:01:35.141Z",
     "total_submissions": 282,
     "by_status": {
       "approved": 93,
       "rejected": 45,
-      "withdrawn": 15,
-      "pending": 32,
+      "withdrawn": 16,
+      "pending": 31,
       "superseded": 3,
       "legacy": 35,
       "discussion": 59
@@ -21,10 +21,10 @@
     "aliases": [
       "License submission: AIDL-1.0 (AI-Assisted Development License), Version 1.0"
     ],
-    "status": "pending",
+    "status": "withdrawn",
     "submitter": "PlainFate",
     "stats": {
-      "total_messages": 9,
+      "total_messages": 10,
       "duration_days": 4,
       "date_range": [
         "2026-12-05",
@@ -47,19 +47,19 @@
       "latest_text_date": "2026-12-05"
     },
     "timeline_meta": {
-      "count": 9,
+      "count": 10,
       "first": "2026-12-05",
       "last": "2026-12-09"
     },
     "latest_event": {
       "date": "2026-12-09",
-      "type": "feedback",
+      "type": "withdrawal",
       "source": "license-review",
-      "sender": "Carlo Piana",
-      "subject": "[License-review] License submission: AIDL-1.0 (AI-Assisted Development License), Version 1.0",
+      "sender": "PlainFate",
+      "subject": "[License-review] Withdrawal of License submission: AIDL-1.0 (AI-Assisted Development License), Version 1.0",
       "sentiment": "neutral",
-      "point": "Argues the conversation has wasted enough of list members' time and should be closed, with the submitter moderated for a period; poking the list to test the process is not acceptable.",
-      "point_zh": "认为这场讨论已浪费列表成员太多时间，应当关闭，并对提交者实施一段时间的发言审核；以试探为目的打扰列表并非可接受的行为。"
+      "point": "Withdraws the AIDL-1.0 (AI-Assisted Development License) Version 1.0 submission from formal review, planning to revise it and resubmit in the future if appropriate.",
+      "point_zh": "撤回 AIDL-1.0（AI-Assisted Development License）Version 1.0 的提交，计划修订后视情况重新提交。"
     }
   },
   "psf-2-0": {
@@ -2302,7 +2302,7 @@
     "status": "rejected",
     "submitter": "Righteousness",
     "stats": {
-      "total_messages": 8,
+      "total_messages": 14,
       "duration_days": 81,
       "date_range": [
         "2025-10-20",
@@ -2350,7 +2350,7 @@
     "status": "rejected",
     "submitter": "Righteousness",
     "stats": {
-      "total_messages": 8,
+      "total_messages": 14,
       "duration_days": 81,
       "date_range": [
         "2025-10-20",
@@ -2764,7 +2764,7 @@
     "status": "rejected",
     "submitter": "Elmar Stellnberger",
     "stats": {
-      "total_messages": 90,
+      "total_messages": 93,
       "duration_days": 169,
       "date_range": [
         "2018-09-26",
@@ -3132,7 +3132,7 @@
     "status": "rejected",
     "submitter": "Niklas Saers",
     "stats": {
-      "total_messages": 25,
+      "total_messages": 45,
       "duration_days": 134,
       "date_range": [
         "2012-09-23",
@@ -3273,7 +3273,7 @@
     "status": "rejected",
     "submitter": "Christian Solmecke",
     "stats": {
-      "total_messages": 27,
+      "total_messages": 29,
       "duration_days": 27,
       "date_range": [
         "2010-10-04",
@@ -5498,7 +5498,7 @@
     "status": "approved",
     "submitter": "Andreas Nettsträter",
     "stats": {
-      "total_messages": 7,
+      "total_messages": 32,
       "duration_days": 342,
       "date_range": [
         "2022-04-14",
@@ -5546,7 +5546,7 @@
     "status": "approved",
     "submitter": "Andreas Nettsträter",
     "stats": {
-      "total_messages": 7,
+      "total_messages": 32,
       "duration_days": 342,
       "date_range": [
         "2022-04-14",
@@ -5726,102 +5726,6 @@
       "sentiment": "neutral",
       "point": "Questions why the OSI site lists ZPL 2.1 under non-reusable licenses instead of the approved redundant-licenses category.",
       "point_zh": "询问为何 OSI 网站把 ZPL 2.1 列在“不可复用许可证”下，而不是已批准的“与更流行许可证重复”类别。"
-    }
-  },
-  "cern-ohl-s-2.0": {
-    "id": "cern-ohl-s-2-0",
-    "name": "CERN Open Hardware Licence Version 2 - Strongly Reciprocal",
-    "spdx_id": "CERN-OHL-S-2.0",
-    "aliases": [
-      "For Approval – CERN Open Hardware Licence Version 2– Strongly Reciprocal (SPDX: CERN-OHL-S-2.0); CERN Open Hardware Licence Version 2– Weakly Reciprocal (SPDX: CERN-OHL-W-2.0); CERN Open Hardware Licence Version 2– Permissive (SPDX: CERN-OHL-P-2.0)"
-    ],
-    "status": "approved",
-    "submitter": "Andrew Katz",
-    "stats": {
-      "total_messages": 6,
-      "duration_days": 4012,
-      "date_range": [
-        "2010-01-23",
-        "2021-01-17"
-      ]
-    },
-    "has_vote": true,
-    "has_timeline": true,
-    "review_dates": {
-      "first_submitted": "2020-06-29",
-      "decision": "2021-01-15",
-      "decision_status": "approved"
-    },
-    "text_meta": {
-      "count": 5,
-      "linked_count": 5,
-      "duplicate_count": 1,
-      "diff_count": 3,
-      "series": [],
-      "latest_text_date": "2021-01-09"
-    },
-    "timeline_meta": {
-      "count": 47,
-      "first": "2010-01-23",
-      "last": "2021-01-17"
-    },
-    "latest_event": {
-      "date": "2021-01-17",
-      "type": "feedback",
-      "source": "license-review",
-      "sender": "Andrew Katz",
-      "subject": "[License-review]  For Approval – CERN Open Hardware Licence Version 2– Strongly Reciprocal (SPDX: CERN-OHL-S-2.0); CERN Open Hardware Licence Version 2– Weakly Reciprocal (SPDX: CERN-OHL-W-2.0); CERN Open Hardware Licence Version 2– Permissive (SPDX: CERN-OHL-P-2.0)",
-      "sentiment": "neutral",
-      "point": "Welcomes the OSI Board's approval of the CERN-OHL family and thanks the committee, Board and reviewers for their constructive feedback.",
-      "point_zh": "欢迎 OSI 董事会批准 CERN-OHL 系列，并感谢委员会、董事会及各位评审者提供的建设性反馈。"
-    }
-  },
-  "cern-ohl-s-2-0": {
-    "id": "cern-ohl-s-2-0",
-    "name": "CERN Open Hardware Licence Version 2 - Strongly Reciprocal",
-    "spdx_id": "CERN-OHL-S-2.0",
-    "aliases": [
-      "For Approval – CERN Open Hardware Licence Version 2– Strongly Reciprocal (SPDX: CERN-OHL-S-2.0); CERN Open Hardware Licence Version 2– Weakly Reciprocal (SPDX: CERN-OHL-W-2.0); CERN Open Hardware Licence Version 2– Permissive (SPDX: CERN-OHL-P-2.0)"
-    ],
-    "status": "approved",
-    "submitter": "Andrew Katz",
-    "stats": {
-      "total_messages": 6,
-      "duration_days": 4012,
-      "date_range": [
-        "2010-01-23",
-        "2021-01-17"
-      ]
-    },
-    "has_vote": true,
-    "has_timeline": true,
-    "review_dates": {
-      "first_submitted": "2020-06-29",
-      "decision": "2021-01-15",
-      "decision_status": "approved"
-    },
-    "text_meta": {
-      "count": 5,
-      "linked_count": 5,
-      "duplicate_count": 1,
-      "diff_count": 3,
-      "series": [],
-      "latest_text_date": "2021-01-09"
-    },
-    "timeline_meta": {
-      "count": 47,
-      "first": "2010-01-23",
-      "last": "2021-01-17"
-    },
-    "latest_event": {
-      "date": "2021-01-17",
-      "type": "feedback",
-      "source": "license-review",
-      "sender": "Andrew Katz",
-      "subject": "[License-review]  For Approval – CERN Open Hardware Licence Version 2– Strongly Reciprocal (SPDX: CERN-OHL-S-2.0); CERN Open Hardware Licence Version 2– Weakly Reciprocal (SPDX: CERN-OHL-W-2.0); CERN Open Hardware Licence Version 2– Permissive (SPDX: CERN-OHL-P-2.0)",
-      "sentiment": "neutral",
-      "point": "Welcomes the OSI Board's approval of the CERN-OHL family and thanks the committee, Board and reviewers for their constructive feedback.",
-      "point_zh": "欢迎 OSI 董事会批准 CERN-OHL 系列，并感谢委员会、董事会及各位评审者提供的建设性反馈。"
     }
   },
   "cern-ohl-w-2.0": {
@@ -6256,102 +6160,6 @@
       "point_zh": "更正遗漏信息，说明 BSD-1-Clause 许可证已于 2020 年 3 月 13 日董事会会议上获得批准。"
     }
   },
-  "cal-1.0": {
-    "id": "cal-1-0",
-    "name": "Cryptographic Autonomy License",
-    "spdx_id": "CAL-1.0",
-    "aliases": [
-      "For approval: The Cryptographic Autonomy License (Beta 4)"
-    ],
-    "status": "approved",
-    "submitter": "Van Lindberg",
-    "stats": {
-      "total_messages": 7,
-      "duration_days": 207,
-      "date_range": [
-        "2019-08-19",
-        "2020-03-13"
-      ]
-    },
-    "has_vote": true,
-    "has_timeline": true,
-    "review_dates": {
-      "first_submitted": "2019-12-04",
-      "decision": "2019-02-14",
-      "decision_status": "approved"
-    },
-    "text_meta": {
-      "count": 4,
-      "linked_count": 3,
-      "duplicate_count": 0,
-      "diff_count": 3,
-      "series": [],
-      "latest_text_date": "2020-02-09"
-    },
-    "timeline_meta": {
-      "count": 204,
-      "first": "2019-08-19",
-      "last": "2020-03-13"
-    },
-    "latest_event": {
-      "date": "2020-03-13",
-      "type": "feedback",
-      "source": "license-discuss",
-      "sender": "Nigel T",
-      "subject": "[License-discuss] For approval: The Cryptographic Autonomy License (Beta 4)",
-      "sentiment": "oppose",
-      "point": "Expresses frustration that CAL compliance concerns were overlooked by the board, noting that these concerns had been raised earlier but not taken seriously.",
-      "point_zh": "表达对CAL合规性问题被董事会忽视的不满，指出自己曾提出过相关担忧但未获重视。"
-    }
-  },
-  "cal-1-0": {
-    "id": "cal-1-0",
-    "name": "Cryptographic Autonomy License",
-    "spdx_id": "CAL-1.0",
-    "aliases": [
-      "For approval: The Cryptographic Autonomy License (Beta 4)"
-    ],
-    "status": "approved",
-    "submitter": "Van Lindberg",
-    "stats": {
-      "total_messages": 7,
-      "duration_days": 207,
-      "date_range": [
-        "2019-08-19",
-        "2020-03-13"
-      ]
-    },
-    "has_vote": true,
-    "has_timeline": true,
-    "review_dates": {
-      "first_submitted": "2019-12-04",
-      "decision": "2019-02-14",
-      "decision_status": "approved"
-    },
-    "text_meta": {
-      "count": 4,
-      "linked_count": 3,
-      "duplicate_count": 0,
-      "diff_count": 3,
-      "series": [],
-      "latest_text_date": "2020-02-09"
-    },
-    "timeline_meta": {
-      "count": 204,
-      "first": "2019-08-19",
-      "last": "2020-03-13"
-    },
-    "latest_event": {
-      "date": "2020-03-13",
-      "type": "feedback",
-      "source": "license-discuss",
-      "sender": "Nigel T",
-      "subject": "[License-discuss] For approval: The Cryptographic Autonomy License (Beta 4)",
-      "sentiment": "oppose",
-      "point": "Expresses frustration that CAL compliance concerns were overlooked by the board, noting that these concerns had been raised earlier but not taken seriously.",
-      "point_zh": "表达对CAL合规性问题被董事会忽视的不满，指出自己曾提出过相关担忧但未获重视。"
-    }
-  },
   "mulanpsl-2.0": {
     "id": "mulanpsl-2-0",
     "name": "Mulan Permissive Software License v2",
@@ -6446,6 +6254,102 @@
       "sentiment": "support",
       "point": "Thanks much for the input.",
       "point_zh": "非常感谢这些意见。"
+    }
+  },
+  "cal-1.0": {
+    "id": "cal-1-0",
+    "name": "Cryptographic Autonomy License",
+    "spdx_id": "CAL-1.0",
+    "aliases": [
+      "For approval: The Cryptographic Autonomy License (Beta 4)"
+    ],
+    "status": "approved",
+    "submitter": "Van Lindberg",
+    "stats": {
+      "total_messages": 203,
+      "duration_days": 207,
+      "date_range": [
+        "2019-08-19",
+        "2020-03-13"
+      ]
+    },
+    "has_vote": true,
+    "has_timeline": true,
+    "review_dates": {
+      "first_submitted": "2019-12-04",
+      "decision": "2019-02-14",
+      "decision_status": "approved"
+    },
+    "text_meta": {
+      "count": 4,
+      "linked_count": 3,
+      "duplicate_count": 0,
+      "diff_count": 3,
+      "series": [],
+      "latest_text_date": "2020-02-09"
+    },
+    "timeline_meta": {
+      "count": 204,
+      "first": "2019-08-19",
+      "last": "2020-03-13"
+    },
+    "latest_event": {
+      "date": "2020-03-13",
+      "type": "feedback",
+      "source": "license-discuss",
+      "sender": "Nigel T",
+      "subject": "[License-discuss] For approval: The Cryptographic Autonomy License (Beta 4)",
+      "sentiment": "oppose",
+      "point": "Expresses frustration that CAL compliance concerns were overlooked by the board, noting that these concerns had been raised earlier but not taken seriously.",
+      "point_zh": "表达对CAL合规性问题被董事会忽视的不满，指出自己曾提出过相关担忧但未获重视。"
+    }
+  },
+  "cal-1-0": {
+    "id": "cal-1-0",
+    "name": "Cryptographic Autonomy License",
+    "spdx_id": "CAL-1.0",
+    "aliases": [
+      "For approval: The Cryptographic Autonomy License (Beta 4)"
+    ],
+    "status": "approved",
+    "submitter": "Van Lindberg",
+    "stats": {
+      "total_messages": 203,
+      "duration_days": 207,
+      "date_range": [
+        "2019-08-19",
+        "2020-03-13"
+      ]
+    },
+    "has_vote": true,
+    "has_timeline": true,
+    "review_dates": {
+      "first_submitted": "2019-12-04",
+      "decision": "2019-02-14",
+      "decision_status": "approved"
+    },
+    "text_meta": {
+      "count": 4,
+      "linked_count": 3,
+      "duplicate_count": 0,
+      "diff_count": 3,
+      "series": [],
+      "latest_text_date": "2020-02-09"
+    },
+    "timeline_meta": {
+      "count": 204,
+      "first": "2019-08-19",
+      "last": "2020-03-13"
+    },
+    "latest_event": {
+      "date": "2020-03-13",
+      "type": "feedback",
+      "source": "license-discuss",
+      "sender": "Nigel T",
+      "subject": "[License-discuss] For approval: The Cryptographic Autonomy License (Beta 4)",
+      "sentiment": "oppose",
+      "point": "Expresses frustration that CAL compliance concerns were overlooked by the board, noting that these concerns had been raised earlier but not taken seriously.",
+      "point_zh": "表达对CAL合规性问题被董事会忽视的不满，指出自己曾提出过相关担忧但未获重视。"
     }
   },
   "oldap-2.8": {
@@ -6746,7 +6650,7 @@
     "status": "approved",
     "submitter": "Wendy Seltzer",
     "stats": {
-      "total_messages": 6,
+      "total_messages": 11,
       "duration_days": 7,
       "date_range": [
         "2017-08-09",
@@ -6986,7 +6890,7 @@
     "status": "approved",
     "submitter": "Nigel T",
     "stats": {
-      "total_messages": 7,
+      "total_messages": 61,
       "duration_days": 161,
       "date_range": [
         "2016-10-24",
@@ -7034,7 +6938,7 @@
     "status": "approved",
     "submitter": "Nigel T",
     "stats": {
-      "total_messages": 7,
+      "total_messages": 61,
       "duration_days": 161,
       "date_range": [
         "2016-10-24",
@@ -7130,7 +7034,7 @@
     "status": "approved",
     "submitter": "Simon Johnson-Bégin",
     "stats": {
-      "total_messages": 6,
+      "total_messages": 11,
       "duration_days": 3318,
       "date_range": [
         "2015-09-15",
@@ -7178,7 +7082,7 @@
     "status": "approved",
     "submitter": "Simon Johnson-Bégin",
     "stats": {
-      "total_messages": 6,
+      "total_messages": 11,
       "duration_days": 3318,
       "date_range": [
         "2015-09-15",
@@ -7312,102 +7216,6 @@
       "point_zh": "通报 LiLiQ 许可证已在 opensource.org 发布，英文翻译附在许可证文本下方。"
     }
   },
-  "liliq-p-1.1": {
-    "id": "liliq-p-1-1",
-    "name": "Licence Libre du Québec – Permissive  version 1.1",
-    "spdx_id": "LiLiQ-P-1.1",
-    "aliases": [
-      "International Licenses: Québec Free and Open-Source Licence (LiLiQ)"
-    ],
-    "status": "approved",
-    "submitter": "Simon Johnson-Bégin",
-    "stats": {
-      "total_messages": 6,
-      "duration_days": 673,
-      "date_range": [
-        "2014-03-16",
-        "2016-01-18"
-      ]
-    },
-    "has_vote": true,
-    "has_timeline": true,
-    "review_dates": {
-      "first_submitted": "2015-09-15",
-      "decision": "2016-01-13",
-      "decision_status": "approved"
-    },
-    "text_meta": {
-      "count": 5,
-      "linked_count": 1,
-      "duplicate_count": 0,
-      "diff_count": 4,
-      "series": [],
-      "latest_text_date": "2015-10-12"
-    },
-    "timeline_meta": {
-      "count": 18,
-      "first": "2014-03-16",
-      "last": "2016-01-18"
-    },
-    "latest_event": {
-      "date": "2016-01-18",
-      "type": "feedback",
-      "source": "license-review",
-      "sender": "Richard Fontana",
-      "subject": "[License-review] International Licenses: Québec Free and Open-Source Licence (LiLiQ)",
-      "sentiment": "neutral",
-      "point": "Reports that the LiLiQ licenses are now published on opensource.org, with English translations included below the license texts.",
-      "point_zh": "通报 LiLiQ 许可证已在 opensource.org 发布，英文翻译附在许可证文本下方。"
-    }
-  },
-  "liliq-p-1-1": {
-    "id": "liliq-p-1-1",
-    "name": "Licence Libre du Québec – Permissive  version 1.1",
-    "spdx_id": "LiLiQ-P-1.1",
-    "aliases": [
-      "International Licenses: Québec Free and Open-Source Licence (LiLiQ)"
-    ],
-    "status": "approved",
-    "submitter": "Simon Johnson-Bégin",
-    "stats": {
-      "total_messages": 6,
-      "duration_days": 673,
-      "date_range": [
-        "2014-03-16",
-        "2016-01-18"
-      ]
-    },
-    "has_vote": true,
-    "has_timeline": true,
-    "review_dates": {
-      "first_submitted": "2015-09-15",
-      "decision": "2016-01-13",
-      "decision_status": "approved"
-    },
-    "text_meta": {
-      "count": 5,
-      "linked_count": 1,
-      "duplicate_count": 0,
-      "diff_count": 4,
-      "series": [],
-      "latest_text_date": "2015-10-12"
-    },
-    "timeline_meta": {
-      "count": 18,
-      "first": "2014-03-16",
-      "last": "2016-01-18"
-    },
-    "latest_event": {
-      "date": "2016-01-18",
-      "type": "feedback",
-      "source": "license-review",
-      "sender": "Richard Fontana",
-      "subject": "[License-review] International Licenses: Québec Free and Open-Source Licence (LiLiQ)",
-      "sentiment": "neutral",
-      "point": "Reports that the LiLiQ licenses are now published on opensource.org, with English translations included below the license texts.",
-      "point_zh": "通报 LiLiQ 许可证已在 opensource.org 发布，英文翻译附在许可证文本下方。"
-    }
-  },
   "oset-pl-2.1": {
     "id": "oset-pl-2-1",
     "name": "OSET Public License version 2.1",
@@ -7418,7 +7226,7 @@
     "status": "approved",
     "submitter": "Heather Meeker",
     "stats": {
-      "total_messages": 6,
+      "total_messages": 52,
       "duration_days": 11,
       "date_range": [
         "2015-09-01",
@@ -7466,7 +7274,7 @@
     "status": "approved",
     "submitter": "Heather Meeker",
     "stats": {
-      "total_messages": 6,
+      "total_messages": 52,
       "duration_days": 11,
       "date_range": [
         "2015-09-01",
@@ -7658,7 +7466,7 @@
     "status": "approved",
     "submitter": "Jim Wright",
     "stats": {
-      "total_messages": 7,
+      "total_messages": 148,
       "duration_days": 315,
       "date_range": [
         "2014-04-11",
@@ -7706,7 +7514,7 @@
     "status": "approved",
     "submitter": "Jim Wright",
     "stats": {
-      "total_messages": 7,
+      "total_messages": 148,
       "duration_days": 315,
       "date_range": [
         "2014-04-11",
@@ -7742,6 +7550,102 @@
       "sentiment": "neutral",
       "point": "Announces that approval has been decreed and the license will be added to the website, thanking all contributors to the review.",
       "point_zh": "宣布已颁令批准,该许可证将被添加到网站上,并感谢所有参与评审的人。"
+    }
+  },
+  "liliq-p-1.1": {
+    "id": "liliq-p-1-1",
+    "name": "Licence Libre du Québec – Permissive  version 1.1",
+    "spdx_id": "LiLiQ-P-1.1",
+    "aliases": [
+      "International Licenses: Québec Free and Open-Source Licence (LiLiQ)"
+    ],
+    "status": "approved",
+    "submitter": "Simon Johnson-Bégin",
+    "stats": {
+      "total_messages": 17,
+      "duration_days": 673,
+      "date_range": [
+        "2014-03-16",
+        "2016-01-18"
+      ]
+    },
+    "has_vote": true,
+    "has_timeline": true,
+    "review_dates": {
+      "first_submitted": "2015-09-15",
+      "decision": "2016-01-13",
+      "decision_status": "approved"
+    },
+    "text_meta": {
+      "count": 5,
+      "linked_count": 1,
+      "duplicate_count": 0,
+      "diff_count": 4,
+      "series": [],
+      "latest_text_date": "2015-10-12"
+    },
+    "timeline_meta": {
+      "count": 18,
+      "first": "2014-03-16",
+      "last": "2016-01-18"
+    },
+    "latest_event": {
+      "date": "2016-01-18",
+      "type": "feedback",
+      "source": "license-review",
+      "sender": "Richard Fontana",
+      "subject": "[License-review] International Licenses: Québec Free and Open-Source Licence (LiLiQ)",
+      "sentiment": "neutral",
+      "point": "Reports that the LiLiQ licenses are now published on opensource.org, with English translations included below the license texts.",
+      "point_zh": "通报 LiLiQ 许可证已在 opensource.org 发布，英文翻译附在许可证文本下方。"
+    }
+  },
+  "liliq-p-1-1": {
+    "id": "liliq-p-1-1",
+    "name": "Licence Libre du Québec – Permissive  version 1.1",
+    "spdx_id": "LiLiQ-P-1.1",
+    "aliases": [
+      "International Licenses: Québec Free and Open-Source Licence (LiLiQ)"
+    ],
+    "status": "approved",
+    "submitter": "Simon Johnson-Bégin",
+    "stats": {
+      "total_messages": 17,
+      "duration_days": 673,
+      "date_range": [
+        "2014-03-16",
+        "2016-01-18"
+      ]
+    },
+    "has_vote": true,
+    "has_timeline": true,
+    "review_dates": {
+      "first_submitted": "2015-09-15",
+      "decision": "2016-01-13",
+      "decision_status": "approved"
+    },
+    "text_meta": {
+      "count": 5,
+      "linked_count": 1,
+      "duplicate_count": 0,
+      "diff_count": 4,
+      "series": [],
+      "latest_text_date": "2015-10-12"
+    },
+    "timeline_meta": {
+      "count": 18,
+      "first": "2014-03-16",
+      "last": "2016-01-18"
+    },
+    "latest_event": {
+      "date": "2016-01-18",
+      "type": "feedback",
+      "source": "license-review",
+      "sender": "Richard Fontana",
+      "subject": "[License-review] International Licenses: Québec Free and Open-Source Licence (LiLiQ)",
+      "sentiment": "neutral",
+      "point": "Reports that the LiLiQ licenses are now published on opensource.org, with English translations included below the license texts.",
+      "point_zh": "通报 LiLiQ 许可证已在 opensource.org 发布，英文翻译附在许可证文本下方。"
     }
   },
   "cecill-2.1": {
@@ -8128,6 +8032,102 @@
       "point_zh": "解释了为何许可证问题很少在公开论坛中被讨论，并建议 OSI 提供一张许可证兼容性表来填补这一空白。"
     }
   },
+  "cern-ohl-s-2.0": {
+    "id": "cern-ohl-s-2-0",
+    "name": "CERN Open Hardware Licence Version 2 - Strongly Reciprocal",
+    "spdx_id": "CERN-OHL-S-2.0",
+    "aliases": [
+      "For Approval – CERN Open Hardware Licence Version 2– Strongly Reciprocal (SPDX: CERN-OHL-S-2.0); CERN Open Hardware Licence Version 2– Weakly Reciprocal (SPDX: CERN-OHL-W-2.0); CERN Open Hardware Licence Version 2– Permissive (SPDX: CERN-OHL-P-2.0)"
+    ],
+    "status": "approved",
+    "submitter": "Andrew Katz",
+    "stats": {
+      "total_messages": 47,
+      "duration_days": 4012,
+      "date_range": [
+        "2010-01-23",
+        "2021-01-17"
+      ]
+    },
+    "has_vote": true,
+    "has_timeline": true,
+    "review_dates": {
+      "first_submitted": "2020-06-29",
+      "decision": "2021-01-15",
+      "decision_status": "approved"
+    },
+    "text_meta": {
+      "count": 5,
+      "linked_count": 5,
+      "duplicate_count": 1,
+      "diff_count": 3,
+      "series": [],
+      "latest_text_date": "2021-01-09"
+    },
+    "timeline_meta": {
+      "count": 47,
+      "first": "2010-01-23",
+      "last": "2021-01-17"
+    },
+    "latest_event": {
+      "date": "2021-01-17",
+      "type": "feedback",
+      "source": "license-review",
+      "sender": "Andrew Katz",
+      "subject": "[License-review]  For Approval – CERN Open Hardware Licence Version 2– Strongly Reciprocal (SPDX: CERN-OHL-S-2.0); CERN Open Hardware Licence Version 2– Weakly Reciprocal (SPDX: CERN-OHL-W-2.0); CERN Open Hardware Licence Version 2– Permissive (SPDX: CERN-OHL-P-2.0)",
+      "sentiment": "neutral",
+      "point": "Welcomes the OSI Board's approval of the CERN-OHL family and thanks the committee, Board and reviewers for their constructive feedback.",
+      "point_zh": "欢迎 OSI 董事会批准 CERN-OHL 系列，并感谢委员会、董事会及各位评审者提供的建设性反馈。"
+    }
+  },
+  "cern-ohl-s-2-0": {
+    "id": "cern-ohl-s-2-0",
+    "name": "CERN Open Hardware Licence Version 2 - Strongly Reciprocal",
+    "spdx_id": "CERN-OHL-S-2.0",
+    "aliases": [
+      "For Approval – CERN Open Hardware Licence Version 2– Strongly Reciprocal (SPDX: CERN-OHL-S-2.0); CERN Open Hardware Licence Version 2– Weakly Reciprocal (SPDX: CERN-OHL-W-2.0); CERN Open Hardware Licence Version 2– Permissive (SPDX: CERN-OHL-P-2.0)"
+    ],
+    "status": "approved",
+    "submitter": "Andrew Katz",
+    "stats": {
+      "total_messages": 47,
+      "duration_days": 4012,
+      "date_range": [
+        "2010-01-23",
+        "2021-01-17"
+      ]
+    },
+    "has_vote": true,
+    "has_timeline": true,
+    "review_dates": {
+      "first_submitted": "2020-06-29",
+      "decision": "2021-01-15",
+      "decision_status": "approved"
+    },
+    "text_meta": {
+      "count": 5,
+      "linked_count": 5,
+      "duplicate_count": 1,
+      "diff_count": 3,
+      "series": [],
+      "latest_text_date": "2021-01-09"
+    },
+    "timeline_meta": {
+      "count": 47,
+      "first": "2010-01-23",
+      "last": "2021-01-17"
+    },
+    "latest_event": {
+      "date": "2021-01-17",
+      "type": "feedback",
+      "source": "license-review",
+      "sender": "Andrew Katz",
+      "subject": "[License-review]  For Approval – CERN Open Hardware Licence Version 2– Strongly Reciprocal (SPDX: CERN-OHL-S-2.0); CERN Open Hardware Licence Version 2– Weakly Reciprocal (SPDX: CERN-OHL-W-2.0); CERN Open Hardware Licence Version 2– Permissive (SPDX: CERN-OHL-P-2.0)",
+      "sentiment": "neutral",
+      "point": "Welcomes the OSI Board's approval of the CERN-OHL family and thanks the committee, Board and reviewers for their constructive feedback.",
+      "point_zh": "欢迎 OSI 董事会批准 CERN-OHL 系列，并感谢委员会、董事会及各位评审者提供的建设性反馈。"
+    }
+  },
   "postgresql": {
     "id": "postgresql",
     "name": "The PostgreSQL License",
@@ -8378,7 +8378,7 @@
     "status": "approved",
     "submitter": "Yuko Noguchi",
     "stats": {
-      "total_messages": 6,
+      "total_messages": 81,
       "duration_days": 145,
       "date_range": [
         "2008-11-05",
@@ -8666,7 +8666,7 @@
     "status": "approved",
     "submitter": "Patrice-Emmanuel Schmitz",
     "stats": {
-      "total_messages": 7,
+      "total_messages": 65,
       "duration_days": 329,
       "date_range": [
         "2008-03-14",
@@ -8714,7 +8714,7 @@
     "status": "approved",
     "submitter": "Patrice-Emmanuel Schmitz",
     "stats": {
-      "total_messages": 7,
+      "total_messages": 65,
       "duration_days": 329,
       "date_range": [
         "2008-03-14",
@@ -10586,7 +10586,7 @@
     "status": "approved",
     "submitter": "Robert Padilla",
     "stats": {
-      "total_messages": 2,
+      "total_messages": 20,
       "duration_days": 3977,
       "date_range": [
         "2004-03-23",
@@ -10634,7 +10634,7 @@
     "status": "approved",
     "submitter": "Robert Padilla",
     "stats": {
-      "total_messages": 2,
+      "total_messages": 20,
       "duration_days": 3977,
       "date_range": [
         "2004-03-23",
