@@ -1,8 +1,8 @@
 {
   "_meta": {
-    "source_hash": "1b49b7dc921a3c77",
+    "source_hash": "dcce0d425e445947",
     "index_schema_version": 5,
-    "generated_at": "2026-12-15T20:20:25.754Z",
+    "generated_at": "2026-12-15T20:54:02.081Z",
     "total_submissions": 283,
     "by_status": {
       "approved": 93,
@@ -22,7 +22,7 @@
     "status": "pending",
     "submitter": "Progmasoft Support",
     "stats": {
-      "total_messages": 6,
+      "total_messages": 7,
       "duration_days": 0,
       "date_range": [
         "2026-12-15",
@@ -45,7 +45,7 @@
       "latest_text_date": "2026-12-15"
     },
     "timeline_meta": {
-      "count": 6,
+      "count": 7,
       "first": "2026-12-15",
       "last": "2026-12-15"
     },
@@ -53,11 +53,11 @@
       "date": "2026-12-15",
       "type": "feedback",
       "source": "license-review",
-      "sender": "Rob Landley",
+      "sender": "Pamela Chestek",
       "subject": "[License-review] Request for approval: PMP-SBsSL 1.1",
-      "sentiment": "support",
-      "point": "Reports asking Kirk McKusick for permission to use the 0BSD name back in 2013, before adopting it, and receiving it in writing later, citing links as evidence.",
-      "point_zh": "称早在 2013 年使用 0BSD 名称之前就已征询 Kirk McKusick,并事后获得书面许可,附链接为证。"
+      "sentiment": "oppose",
+      "point": "Questions the purpose of distinguishing Source and Object forms when neither must be provided, arguing the definitions leave gaps for obfuscated and intermediate forms with inconsistent grant scope. Also recommends replacing the Progmasoft reference with \"license steward\" in the future-versions section.",
+      "point_zh": "质疑在无提供义务的情况下区分源代码与目标代码的意义，认为定义给混淆及中间形式留下漏洞、授权范围不一致。另建议未来版本条款中以 \"license steward\" 取代 Progmasoft。"
     }
   },
   "aidl-1-0-1-0": {

@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-15T20:19:59.990Z",
+    "generated_at": "2026-12-15T20:53:23.077Z",
     "total_submissions": 283,
     "by_status": {
       "approved": 93,
@@ -19,7 +19,7 @@
       "minutes_files": 227,
       "vote_blocks_extracted": 609
     },
-    "enriched_at": "2026-12-15T20:20:25.754Z",
+    "enriched_at": "2026-12-15T20:54:02.081Z",
     "coverage": {
       "submissions_with_license_text": 141,
       "submissions_with_board_vote": 90,
@@ -37,7 +37,7 @@
     },
     "status_adjudication": {
       "schema_version": 1,
-      "applied_at": "2026-12-15T20:20:29.902Z",
+      "applied_at": "2026-12-15T20:54:05.737Z",
       "applied": 224,
       "missing": 0,
       "invalid": 0,
@@ -83,6 +83,11 @@
       },
       "participants": [
         {
+          "name": "Pamela Chestek",
+          "role": "board_member",
+          "message_count": 2
+        },
+        {
           "name": "Progmasoft Support",
           "role": "submitter",
           "message_count": 1
@@ -94,11 +99,6 @@
         },
         {
           "name": "Richard Fontana",
-          "role": "board_member",
-          "message_count": 1
-        },
-        {
-          "name": "Pamela Chestek",
           "role": "board_member",
           "message_count": 1
         },
@@ -223,13 +223,26 @@
           "source": "license-review",
           "position": "neutral",
           "point": "Reports asking Kirk McKusick for permission to use the 0BSD name back in 2013, before adopting it, and receiving it in writing later, citing links as evidence."
+        },
+        {
+          "date": "2026-12-15",
+          "type": "feedback",
+          "subject": "[License-review] Request for approval: PMP-SBsSL 1.1",
+          "url": "https://lists.opensource.org/pipermail/license-review_lists.opensource.org/2026-December/006302.html",
+          "sender": "Pamela Chestek",
+          "snippet": "What is the purpose of distinguishing source code and object code? There is no obligation to provide either, so how does it matter? By defining it you may be leaving inadvertent gaps, or you already h",
+          "point_zh": "质疑在无提供义务的情况下区分源代码与目标代码的意义，认为定义给混淆及中间形式留下漏洞、授权范围不一致。另建议未来版本条款中以 \"license steward\" 取代 Progmasoft。",
+          "sentiment": "oppose",
+          "source": "license-review",
+          "position": "oppose",
+          "point": "Questions the purpose of distinguishing Source and Object forms when neither must be provided, arguing the definitions leave gaps for obfuscated and intermediate forms with inconsistent grant scope. Also recommends replacing the Progmasoft reference with \"license steward\" in the future-versions section."
         }
       ],
       "board_vote": null,
       "rejection_reason": "",
       "osi_api_data": null,
       "stats": {
-        "total_messages": 6,
+        "total_messages": 7,
         "date_range": [
           "2026-12-15",
           "2026-12-15"
@@ -254,7 +267,7 @@
         "confidence": 0.9,
         "requires_manual_review": false,
         "manual_review_reason": null,
-        "rationale": "The evidence shows only a submission (2026-12-15) and initial discussion/feedback with no board decision, vote, withdrawal, or supersession. No OSI API or curated RWP data is present. With no terminal decision evidence, the faithful status is pending.",
+        "rationale": "The evidence shows only a submission and discussion thread from 2026-12-15 (requests for comparisons, naming concerns, and questions about moral-rights language). No board decision, vote, approval, rejection, or withdrawal is recorded, and no later version supersedes this review. Pending is the faithful terminal-safe status.",
         "evidence_refs": [
           {
             "evidence_id": "timeline:pmp-sbssl-1-1#0",
@@ -267,13 +280,13 @@
             "quote": "I believe also that the OSI no longer approves licenses that are named for an entity. Do you have an alternative proposal for the name?"
           },
           {
-            "evidence_id": "timeline:pmp-sbssl-1-1#4",
+            "evidence_id": "timeline:pmp-sbssl-1-1#6",
             "supports": "pending",
-            "quote": "Not commenting the substance, just flagging that moral rights, where they exist, are AFAICT all non-waivable, can't be assigned."
+            "quote": "What is the purpose of distinguishing source code and object code? There is no obligation to provide either, so how does it matter?"
           }
         ],
         "conflicts": [],
-        "input_hash": "sha256:d54b09af63e695958c814e32ec1180cf9053fd6782334123e2502b86e5d2b549",
+        "input_hash": "sha256:b1d65f552fccd24016a4deb750ce39c42e89001091d62bf0b05b924c2e549e92",
         "prompt_version": "osi-status-adjudicator-v2",
         "source_file": "batch-001.out.jsonl"
       }
