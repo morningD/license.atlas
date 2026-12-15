@@ -1,8 +1,8 @@
 {
   "_meta": {
-    "source_hash": "58f9be6fbcc05b39",
+    "source_hash": "fc076d79d84fe1fd",
     "index_schema_version": 5,
-    "generated_at": "2026-12-15T12:36:35.360Z",
+    "generated_at": "2026-12-15T13:11:47.094Z",
     "total_submissions": 283,
     "by_status": {
       "approved": 93,
@@ -22,7 +22,7 @@
     "status": "pending",
     "submitter": "Progmasoft Support",
     "stats": {
-      "total_messages": 1,
+      "total_messages": 2,
       "duration_days": 0,
       "date_range": [
         "2026-12-15",
@@ -45,19 +45,19 @@
       "latest_text_date": "2026-12-15"
     },
     "timeline_meta": {
-      "count": 1,
+      "count": 2,
       "first": "2026-12-15",
       "last": "2026-12-15"
     },
     "latest_event": {
       "date": "2026-12-15",
-      "type": "submission",
+      "type": "feedback",
       "source": "license-review",
-      "sender": "Progmasoft Support",
+      "sender": "Kevin P. Fleming",
       "subject": "[License-review] Request for approval: PMP-SBsSL 1.1",
-      "sentiment": "neutral",
-      "point": "I am submitting the Progmasoft Public Simplified BSD-style Source\nLicense, Version 1.1 (PMP-SBsSL 1.1), for review as a new license.\n\nSubmitter and license steward: Maximilian Wolff, Lead Developer of",
-      "point_zh": ""
+      "sentiment": "question",
+      "point": "Asks the submitter to also provide a comparison against CC-0, which is intended to fill the same need.",
+      "point_zh": "请提交者补充与 CC-0 的对比，因为 CC-0 旨在满足同样的需求。"
     }
   },
   "aidl-1-0-1-0": {
