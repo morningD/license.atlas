@@ -1,27 +1,27 @@
 {
   "meta": {
-    "generated_at": "2026-12-10T14:01:13.664Z",
-    "total_submissions": 282,
+    "generated_at": "2026-12-15T12:36:15.791Z",
+    "total_submissions": 283,
     "by_status": {
       "approved": 93,
       "rejected": 45,
       "withdrawn": 16,
-      "pending": 31,
+      "pending": 32,
       "superseded": 3,
       "legacy": 35,
       "discussion": 59
     },
     "data_sources": {
       "osi_api": 126,
-      "mail_clusters": 3456,
+      "mail_clusters": 3457,
       "rejected_withdrawn": 73,
-      "license_text_files": 536,
-      "minutes_files": 226,
-      "vote_blocks_extracted": 604
+      "license_text_files": 537,
+      "minutes_files": 227,
+      "vote_blocks_extracted": 609
     },
-    "enriched_at": "2026-12-10T14:01:35.141Z",
+    "enriched_at": "2026-12-15T12:36:35.360Z",
     "coverage": {
-      "submissions_with_license_text": 140,
+      "submissions_with_license_text": 141,
       "submissions_with_board_vote": 90,
       "board_vote_by_source": {
         "minutes": 59,
@@ -37,14 +37,142 @@
     },
     "status_adjudication": {
       "schema_version": 1,
-      "applied_at": "2026-12-10T14:01:35.627Z",
-      "applied": 223,
+      "applied_at": "2026-12-15T12:36:39.211Z",
+      "applied": 224,
       "missing": 0,
       "invalid": 0,
       "manual_review_blocking": 0
     }
   },
   "submissions": [
+    {
+      "id": "pmp-sbssl-1-1",
+      "name": "Pmp-Sbssl 1.1",
+      "aliases": [],
+      "spdx_id": "",
+      "status": "pending",
+      "source_status": "pending",
+      "rule_status": "pending",
+      "status_candidates": [
+        {
+          "status": "pending",
+          "source": "source-status",
+          "confidence": 0.6,
+          "evidence_ids": []
+        }
+      ],
+      "status_evidence": {
+        "osi_api": {
+          "present": false
+        },
+        "curated_rwp": {
+          "present": false
+        },
+        "timeline_summary": {
+          "has_submission": true,
+          "has_withdrawal": false,
+          "has_board_decision": false,
+          "latest_event_date": "2026-12-15"
+        },
+        "board_vote": {
+          "present": false
+        }
+      },
+      "submitter": {
+        "name": "Progmasoft Support"
+      },
+      "participants": [
+        {
+          "name": "Progmasoft Support",
+          "role": "submitter",
+          "message_count": 1
+        }
+      ],
+      "license_texts": [
+        {
+          "id": "pmp-sbssl-1-1--license-review-request-for-approval-pmp-sbssl-11-part-2-eb33--eb33b92da5",
+          "filename": "license-review-request-for-approval-pmp-sbssl-11--part-2-eb33b92d.txt",
+          "title": "Progmasoft Public Simplified BSD-style Source License, Version 1.1 (PMP-SBsSL 1.1)",
+          "version": "1.1",
+          "version_label": "1.1",
+          "revision_label": "",
+          "series": "",
+          "date": "2026-12-15",
+          "source_url": "https://lists.opensource.org/pipermail/license-review_lists.opensource.org/2026-December/006296.html",
+          "message_url": "https://lists.opensource.org/pipermail/license-review_lists.opensource.org/2026-December/006296.html",
+          "message_subject": "[License-review] Request for approval: PMP-SBsSL 1.1",
+          "type": "license-mime-part",
+          "downloaded_at": "",
+          "sha256": "eb33b92da54d2341df78d868681e414b43b3376d21b94fc2389ba65fc5b2a925",
+          "duplicate_of": "",
+          "extraction_confidence": "high",
+          "text": "Progmasoft Public Simplified BSD-style Source License, Version 1.1 (PMP-SBsSL 1.1)\nCanonical URL: https://license.progmasoft.com/pmp-sbssl/1.1\n\nCopyright (c) <YEAR> <COPYRIGHT HOLDER>\n\n1. Definitions\n\n\"Source form\" means the preferred form for making modifications to the Software, including but not limited to human-readable software source code, documentation source, build scripts, and configuration files. Deliberately obfuscated code or intermediate forms such as the output of a preprocessor or translator do not constitute Source form.\n\n\"Object form\" means any form resulting from mechanical transformation or translation of a Source form, including but not limited to compiled object code, executable binaries, generated documentation, and conversions to other media types.\n\n\"Software\" means the work of authorship, whether in Source form or Object form, made available under this License.\n\n2. Grant of Rights\n\nPermission is hereby granted, free of charge, to any individual or legal entity obtaining a copy of the Software (\"You\"), to use, copy, reproduce, modify, merge, publish, distribute in Source form or Object form, sell, and sublicense copies of the Software and derivative works, for any purpose, including commercial and proprietary (closed-source) purposes, without any requirement to retain copyright notices, reproduce this license text, or state modifications.\n\nTo the greatest extent permitted by, but not in contravention of, applicable law, the copyright holder waives, or where waiver is not legally effective under applicable law, grants a limited, non-exclusive, royalty-free authorization to exercise and agrees not to assert, any moral rights (including rights of attribution and integrity) solely to the limited extent strictly necessary to enable You to exercise the rights granted under this Section 2 without attribution or notice requirements. Nothing in this License limits any non-waivable moral right that cannot lawfully be waived, authorized, or restricted under applicable law.\n\n3. Non-Endorsement\n\nNothing in this License grants any right to use the names, trademarks, service marks, or logos of the copyright holder or contributors to endorse or promote products derived from this Software without specific prior written permission.\n\n4. Disclaimer of Warranty and Limitation of Liability\n\nTO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, AND NON-INFRINGEMENT.\n\nTO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.\n\n5. Future Versions, Severability, and Canonical Language\n\nIf the copyright holder designates the Software under LicenseRef-PMP-SBsSL-1.1-or-later, You may, at Your option, follow the terms and conditions either of this Version 1.1 or of any later version published by Progmasoft.\n\nIf any provision of this License is held invalid or unenforceable under applicable law, that provision shall be limited or reformed to the minimum extent necessary to make it enforceable, and the remaining provisions shall remain in full force and effect.\n\nThe English (en-US) version of this License is the sole canonical and legally binding text. Any translation is provided for convenience only and has no legal effect in the event of a discrepancy.\n\n---\nLicense of this license text: CC-BY-ND-4.0 (https://creativecommons.org/licenses/by-nd/4.0/).\nYou may replace <YEAR> and <COPYRIGHT HOLDER> when adopting this License for a work; no other modifications to the license text are permitted.",
+          "display_text": "Progmasoft Public Simplified BSD-style Source License, Version 1.1 (PMP-SBsSL 1.1)\nCanonical URL: https://license.progmasoft.com/pmp-sbssl/1.1\n\nCopyright (c) <YEAR> <COPYRIGHT HOLDER>\n\n1. Definitions\n\n\"Source form\" means the preferred form for making modifications to the Software, including but not limited to human-readable software source code, documentation source, build scripts, and configuration files. Deliberately obfuscated code or intermediate forms such as the output of a preprocessor or translator do not constitute Source form.\n\n\"Object form\" means any form resulting from mechanical transformation or translation of a Source form, including but not limited to compiled object code, executable binaries, generated documentation, and conversions to other media types.\n\n\"Software\" means the work of authorship, whether in Source form or Object form, made available under this License.\n\n2. Grant of Rights\n\nPermission is hereby granted, free of charge, to any individual or legal entity obtaining a copy of the Software (\"You\"), to use, copy, reproduce, modify, merge, publish, distribute in Source form or Object form, sell, and sublicense copies of the Software and derivative works, for any purpose, including commercial and proprietary (closed-source) purposes, without any requirement to retain copyright notices, reproduce this license text, or state modifications.\n\nTo the greatest extent permitted by, but not in contravention of, applicable law, the copyright holder waives, or where waiver is not legally effective under applicable law, grants a limited, non-exclusive, royalty-free authorization to exercise and agrees not to assert, any moral rights (including rights of attribution and integrity) solely to the limited extent strictly necessary to enable You to exercise the rights granted under this Section 2 without attribution or notice requirements. Nothing in this License limits any non-waivable moral right that cannot lawfully be waived, authorized, or restricted under applicable law.\n\n3. Non-Endorsement\n\nNothing in this License grants any right to use the names, trademarks, service marks, or logos of the copyright holder or contributors to endorse or promote products derived from this Software without specific prior written permission.\n\n4. Disclaimer of Warranty and Limitation of Liability\n\nTO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, AND NON-INFRINGEMENT.\n\nTO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.\n\n5. Future Versions, Severability, and Canonical Language\n\nIf the copyright holder designates the Software under LicenseRef-PMP-SBsSL-1.1-or-later, You may, at Your option, follow the terms and conditions either of this Version 1.1 or of any later version published by Progmasoft.\n\nIf any provision of this License is held invalid or unenforceable under applicable law, that provision shall be limited or reformed to the minimum extent necessary to make it enforceable, and the remaining provisions shall remain in full force and effect.\n\nThe English (en-US) version of this License is the sole canonical and legally binding text. Any translation is provided for convenience only and has no legal effect in the event of a discrepancy.\n\n---\nLicense of this license text: CC-BY-ND-4.0 (https://creativecommons.org/licenses/by-nd/4.0/).\nYou may replace <YEAR> and <COPYRIGHT HOLDER> when adopting this License for a work; no other modifications to the license text are permitted.",
+          "normalized_text": "Progmasoft Public Simplified BSD-style Source License, Version 1.1 (PMP-SBsSL 1.1)\nCanonical URL: https://license.progmasoft.com/pmp-sbssl/1.1\n\nCopyright (c) <YEAR> <COPYRIGHT HOLDER>\n\n1. Definitions\n\n\"Source form\" means the preferred form for making modifications to the Software, including but not limited to human-readable software source code, documentation source, build scripts, and configuration files. Deliberately obfuscated code or intermediate forms such as the output of a preprocessor or translator do not constitute Source form.\n\n\"Object form\" means any form resulting from mechanical transformation or translation of a Source form, including but not limited to compiled object code, executable binaries, generated documentation, and conversions to other media types.\n\n\"Software\" means the work of authorship, whether in Source form or Object form, made available under this License.\n\n2. Grant of Rights\n\nPermission is hereby granted, free of charge, to any individual or legal entity obtaining a copy of the Software (\"You\"), to use, copy, reproduce, modify, merge, publish, distribute in Source form or Object form, sell, and sublicense copies of the Software and derivative works, for any purpose, including commercial and proprietary (closed-source) purposes, without any requirement to retain copyright notices, reproduce this license text, or state modifications.\n\nTo the greatest extent permitted by, but not in contravention of, applicable law, the copyright holder waives, or where waiver is not legally effective under applicable law, grants a limited, non-exclusive, royalty-free authorization to exercise and agrees not to assert, any moral rights (including rights of attribution and integrity) solely to the limited extent strictly necessary to enable You to exercise the rights granted under this Section 2 without attribution or notice requirements. Nothing in this License limits any non-waivable moral right that cannot lawfully be waived, authorized, or restricted under applicable law.\n\n3. Non-Endorsement\n\nNothing in this License grants any right to use the names, trademarks, service marks, or logos of the copyright holder or contributors to endorse or promote products derived from this Software without specific prior written permission.\n\n4. Disclaimer of Warranty and Limitation of Liability\n\nTO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, AND NON-INFRINGEMENT.\n\nTO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.\n\n5. Future Versions, Severability, and Canonical Language\n\nIf the copyright holder designates the Software under LicenseRef-PMP-SBsSL-1.1-or-later, You may, at Your option, follow the terms and conditions either of this Version 1.1 or of any later version published by Progmasoft.\n\nIf any provision of this License is held invalid or unenforceable under applicable law, that provision shall be limited or reformed to the minimum extent necessary to make it enforceable, and the remaining provisions shall remain in full force and effect.\n\nThe English (en-US) version of this License is the sole canonical and legally binding text. Any translation is provided for convenience only and has no legal effect in the event of a discrepancy.\n\n---\nLicense of this license text: CC-BY-ND-4.0 (https://creativecommons.org/licenses/by-nd/4.0/).\nYou may replace <YEAR> and <COPYRIGHT HOLDER> when adopting this License for a work; no other modifications to the license text are permitted.",
+          "content_preview": "Progmasoft Public Simplified BSD-style Source License, Version 1.1 (PMP-SBsSL 1.1)\nCanonical URL: https://license.progmasoft.com/pmp-sbssl/1.1\n\nCopyright (c) <YEAR> <COPYRIGHT HOLDER>\n\n1. Definitions\n\n\"Source form\" means the preferred form",
+          "size": 4606,
+          "match_score": 80,
+          "event_index": 0,
+          "event_type": "submission"
+        }
+      ],
+      "license_text_diffs": [],
+      "timeline": [
+        {
+          "date": "2026-12-15",
+          "type": "submission",
+          "subject": "[License-review] Request for approval: PMP-SBsSL 1.1",
+          "url": "https://lists.opensource.org/pipermail/license-review_lists.opensource.org/2026-December/006296.html",
+          "sender": "Progmasoft Support",
+          "snippet": "I am submitting the Progmasoft Public Simplified BSD-style Source License, Version 1.1 (PMP-SBsSL 1.1), for review as a new license. Submitter and license steward: Maximilian Wolff, Lead Developer of",
+          "point_zh": null,
+          "sentiment": "neutral",
+          "source": "license-review",
+          "position": "oppose",
+          "point": "I am submitting the Progmasoft Public Simplified BSD-style Source\nLicense, Version 1.1 (PMP-SBsSL 1.1), for review as a new license.\n\nSubmitter and license steward: Maximilian Wolff, Lead Developer of",
+          "text_ids": [
+            "pmp-sbssl-1-1--license-review-request-for-approval-pmp-sbssl-11-part-2-eb33--eb33b92da5"
+          ]
+        }
+      ],
+      "board_vote": null,
+      "rejection_reason": "",
+      "osi_api_data": null,
+      "stats": {
+        "total_messages": 1,
+        "date_range": [
+          "2026-12-15",
+          "2026-12-15"
+        ],
+        "duration_days": 0,
+        "unique_participants": [
+          "Progmasoft Support"
+        ]
+      },
+      "status_review": {
+        "schema_version": 1,
+        "reviewer": {
+          "type": "agent",
+          "name": "osi-status-adjudicator"
+        },
+        "final_status": "pending",
+        "confidence": 0.9,
+        "requires_manual_review": false,
+        "manual_review_reason": null,
+        "rationale": "The only evidence is the initial submission request for review dated 2026-12-15. There is no board decision, vote, rejection, withdrawal, or superseding submission in the record, so no terminal status is supported. The faithful status is pending.",
+        "evidence_refs": [
+          {
+            "evidence_id": "timeline:pmp-sbssl-1-1#0",
+            "supports": "pending",
+            "quote": "I am submitting the Progmasoft Public Simplified BSD-style Source License, Version 1.1 (PMP-SBsSL 1.1), for review as a new license."
+          }
+        ],
+        "conflicts": [],
+        "input_hash": "sha256:248acbe59e57560272129ee4d85d3f937fda63ce12d2fd287a105ed7795b7636",
+        "prompt_version": "osi-status-adjudicator-v2",
+        "source_file": "batch-001.out.jsonl"
+      }
+    },
     {
       "id": "aidl-1-0-1-0",
       "name": "AIDL-1.0 (AI-Assisted Development License), Version 1.0",

@@ -1,17 +1,63 @@
 {
   "_meta": {
-    "source_hash": "972a3301c94be932",
+    "source_hash": "58f9be6fbcc05b39",
     "index_schema_version": 5,
-    "generated_at": "2026-12-10T14:01:35.141Z",
-    "total_submissions": 282,
+    "generated_at": "2026-12-15T12:36:35.360Z",
+    "total_submissions": 283,
     "by_status": {
       "approved": 93,
       "rejected": 45,
       "withdrawn": 16,
-      "pending": 31,
+      "pending": 32,
       "superseded": 3,
       "legacy": 35,
       "discussion": 59
+    }
+  },
+  "pmp-sbssl-1-1": {
+    "id": "pmp-sbssl-1-1",
+    "name": "Pmp-Sbssl 1.1",
+    "spdx_id": "",
+    "aliases": [],
+    "status": "pending",
+    "submitter": "Progmasoft Support",
+    "stats": {
+      "total_messages": 1,
+      "duration_days": 0,
+      "date_range": [
+        "2026-12-15",
+        "2026-12-15"
+      ]
+    },
+    "has_vote": false,
+    "has_timeline": true,
+    "review_dates": {
+      "first_submitted": "2026-12-15",
+      "decision": "",
+      "decision_status": ""
+    },
+    "text_meta": {
+      "count": 1,
+      "linked_count": 1,
+      "duplicate_count": 0,
+      "diff_count": 0,
+      "series": [],
+      "latest_text_date": "2026-12-15"
+    },
+    "timeline_meta": {
+      "count": 1,
+      "first": "2026-12-15",
+      "last": "2026-12-15"
+    },
+    "latest_event": {
+      "date": "2026-12-15",
+      "type": "submission",
+      "source": "license-review",
+      "sender": "Progmasoft Support",
+      "subject": "[License-review] Request for approval: PMP-SBsSL 1.1",
+      "sentiment": "neutral",
+      "point": "I am submitting the Progmasoft Public Simplified BSD-style Source\nLicense, Version 1.1 (PMP-SBsSL 1.1), for review as a new license.\n\nSubmitter and license steward: Maximilian Wolff, Lead Developer of",
+      "point_zh": ""
     }
   },
   "aidl-1-0-1-0": {
