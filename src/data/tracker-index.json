@@ -1,8 +1,8 @@
 {
   "_meta": {
-    "source_hash": "4749498a8e46dd38",
+    "source_hash": "37974735c676fa75",
     "index_schema_version": 5,
-    "generated_at": "2026-12-15T16:12:16.670Z",
+    "generated_at": "2026-12-15T18:46:08.463Z",
     "total_submissions": 283,
     "by_status": {
       "approved": 93,
@@ -22,7 +22,7 @@
     "status": "pending",
     "submitter": "Progmasoft Support",
     "stats": {
-      "total_messages": 3,
+      "total_messages": 5,
       "duration_days": 0,
       "date_range": [
         "2026-12-15",
@@ -45,7 +45,7 @@
       "latest_text_date": "2026-12-15"
     },
     "timeline_meta": {
-      "count": 3,
+      "count": 5,
       "first": "2026-12-15",
       "last": "2026-12-15"
     },
@@ -53,11 +53,11 @@
       "date": "2026-12-15",
       "type": "feedback",
       "source": "license-review",
-      "sender": "Richard Fontana",
+      "sender": "Carlo Piana",
       "subject": "[License-review] Request for approval: PMP-SBsSL 1.1",
-      "sentiment": "question",
-      "point": "Observes that calling the license \"BSD-style\" seems odd, since it has essentially no textual similarity to the historical BSD licenses; notes the only precedent is 0BSD, which is based on the ISC license used by OpenBSD.",
-      "point_zh": "指出将该许可证称为 BSD-style 有点奇怪，因其与历史上的 BSD 许可证几乎没有文本相似性；唯一先例 0BSD 基于被 OpenBSD 使用的 ISC 许可证。"
+      "sentiment": "oppose",
+      "point": "Flags that moral rights, where they exist, are non-waivable and cannot be assigned, and argues attribution in licenses must be a condition of the copyright grant rather than a reinforcement of moral rights.",
+      "point_zh": "指出道德权利(凡存在处)不可放弃、不可转让,并主张许可证中的署名应视为著作权授予的条件,而非对道德权利的强化。"
     }
   },
   "aidl-1-0-1-0": {
