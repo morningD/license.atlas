@@ -1,8 +1,8 @@
 {
   "_meta": {
-    "source_hash": "cd194483a406dfa5",
+    "source_hash": "8f82ceeab6c545a4",
     "index_schema_version": 5,
-    "generated_at": "2026-12-17T22:46:55.781Z",
+    "generated_at": "2026-12-17T23:22:17.322Z",
     "total_submissions": 283,
     "by_status": {
       "approved": 93,
@@ -22,7 +22,7 @@
     "status": "pending",
     "submitter": "Progmasoft Support",
     "stats": {
-      "total_messages": 12,
+      "total_messages": 14,
       "duration_days": 2,
       "date_range": [
         "2026-12-15",
@@ -45,7 +45,7 @@
       "latest_text_date": "2026-12-15"
     },
     "timeline_meta": {
-      "count": 12,
+      "count": 14,
       "first": "2026-12-15",
       "last": "2026-12-17"
     },
@@ -56,7 +56,7 @@
       "sender": "McCoy Smith",
       "subject": "[License-review] Request for approval: PMP-SBsSL 1.1",
       "sentiment": "neutral",
-      "point": "TBH I think there is one purpose for the distinguishing, as it allows\ndistribution in either form (a feature also in BSD), but there is a\nproblem with the drafting here that might (or likely does) mak",
+      "point": "It's a bit of a subtle difference.\n\nBSD, by it's terms, doesn't specify that you may use it for\nobject/binary distribution (clause 2 imposes other conditions on binary\ndistribution, but does not say t",
       "point_zh": ""
     }
   },

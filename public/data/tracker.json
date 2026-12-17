@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-17T22:45:27.061Z",
+    "generated_at": "2026-12-17T23:20:56.538Z",
     "total_submissions": 283,
     "by_status": {
       "approved": 93,
@@ -19,7 +19,7 @@
       "minutes_files": 227,
       "vote_blocks_extracted": 609
     },
-    "enriched_at": "2026-12-17T22:46:55.781Z",
+    "enriched_at": "2026-12-17T23:22:17.322Z",
     "coverage": {
       "submissions_with_license_text": 141,
       "submissions_with_board_vote": 90,
@@ -37,7 +37,7 @@
     },
     "status_adjudication": {
       "schema_version": 1,
-      "applied_at": "2026-12-17T22:46:59.889Z",
+      "applied_at": "2026-12-17T23:22:21.590Z",
       "applied": 224,
       "missing": 0,
       "invalid": 0,
@@ -88,13 +88,18 @@
           "message_count": 3
         },
         {
-          "name": "Rob Landley",
-          "role": "reviewer",
+          "name": "McCoy Smith",
+          "role": "board_member",
+          "message_count": 3
+        },
+        {
+          "name": "Richard Fontana",
+          "role": "board_member",
           "message_count": 2
         },
         {
-          "name": "McCoy Smith",
-          "role": "board_member",
+          "name": "Rob Landley",
+          "role": "reviewer",
           "message_count": 2
         },
         {
@@ -105,11 +110,6 @@
         {
           "name": "Kevin P. Fleming",
           "role": "reviewer",
-          "message_count": 1
-        },
-        {
-          "name": "Richard Fontana",
-          "role": "board_member",
           "message_count": 1
         },
         {
@@ -311,13 +311,39 @@
           "source": "license-review",
           "position": "oppose",
           "point": "TBH I think there is one purpose for the distinguishing, as it allows\ndistribution in either form (a feature also in BSD), but there is a\nproblem with the drafting here that might (or likely does) mak"
+        },
+        {
+          "date": "2026-12-17",
+          "type": "feedback",
+          "subject": "[License-review] Request for approval: PMP-SBsSL 1.1",
+          "url": "https://lists.opensource.org/pipermail/license-review_lists.opensource.org/2026-December/006308.html",
+          "sender": "Richard Fontana",
+          "snippet": "I think I may be misunderstanding your point, but I would not read any of the classical BSD licenses as not \"allow[ing] for the software to be licensed in Object code form under their terms\". I believ",
+          "point_zh": null,
+          "sentiment": "neutral",
+          "source": "license-review",
+          "position": "neutral",
+          "point": "I think I may be misunderstanding your point, but I would not read any\nof the classical BSD licenses as not \"allow[ing] for the software to\nbe licensed in Object code form under their terms\". I believ"
+        },
+        {
+          "date": "2026-12-17",
+          "type": "feedback",
+          "subject": "[License-review] Request for approval: PMP-SBsSL 1.1",
+          "url": "https://lists.opensource.org/pipermail/license-review_lists.opensource.org/2026-December/006309.html",
+          "sender": "McCoy Smith",
+          "snippet": "It's a bit of a subtle difference. BSD, by it's terms, doesn't specify that you may use it for object/binary distribution (clause 2 imposes other conditions on binary distribution, but does not say t",
+          "point_zh": null,
+          "sentiment": "neutral",
+          "source": "license-review",
+          "position": "oppose",
+          "point": "It's a bit of a subtle difference.\n\nBSD, by it's terms, doesn't specify that you may use it for\nobject/binary distribution (clause 2 imposes other conditions on binary\ndistribution, but does not say t"
         }
       ],
       "board_vote": null,
       "rejection_reason": "",
       "osi_api_data": null,
       "stats": {
-        "total_messages": 12,
+        "total_messages": 14,
         "date_range": [
           "2026-12-15",
           "2026-12-17"
@@ -344,7 +370,7 @@
         "confidence": 0.9,
         "requires_manual_review": false,
         "manual_review_reason": null,
-        "rationale": "The evidence shows only the submission on 2026-12-15 and ongoing discussion/feedback through 2026-12-17. There is no board vote, board decision, approval, rejection, withdrawal, or superseding submission. The timeline summary confirms has_submission=true with has_withdrawal=false and has_board_decision=false. Per the conservative fallback, an undecided review remains pending.",
+        "rationale": "The evidence shows only the initial submission and subsequent discussion/feedback on the license-review list. There is no board decision, vote, withdrawal, or supersession evidence; OSI API and curated RWP data are absent. Ongoing critical discussion further indicates no final decision has been reached, so pending is the faithful status.",
         "evidence_refs": [
           {
             "evidence_id": "timeline:pmp-sbssl-1-1#0",
@@ -357,13 +383,13 @@
             "quote": "What is the purpose of distinguishing source code and object code? There is no obligation to provide either, so how does it matter?"
           },
           {
-            "evidence_id": "timeline:pmp-sbssl-1-1#11",
+            "evidence_id": "timeline:pmp-sbssl-1-1#13",
             "supports": "pending",
-            "quote": "TBH I think there is one purpose for the distinguishing, as it allows distribution in either form (a feature also in BSD), but there is a problem with the drafting here that might (or likely does) mak"
+            "quote": "It's a bit of a subtle difference. BSD, by it's terms, doesn't specify that you may use it for object/binary distribution..."
           }
         ],
         "conflicts": [],
-        "input_hash": "sha256:14e2b7bccf593fdb5635fbc0d05f26912a0e103417b8f953c2961f2b78e4f9ad",
+        "input_hash": "sha256:5993cff9a54944522a3f858927c828d4272c86ee8f4de3f6caa2e9a6557bc0b7",
         "prompt_version": "osi-status-adjudicator-v2",
         "source_file": "batch-001.out.jsonl"
       }
