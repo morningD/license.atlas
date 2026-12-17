@@ -1,8 +1,8 @@
 {
   "_meta": {
-    "source_hash": "e5709ff998a9783e",
+    "source_hash": "f49e71b74a5f2e56",
     "index_schema_version": 5,
-    "generated_at": "2026-12-17T17:04:04.266Z",
+    "generated_at": "2026-12-17T21:40:24.943Z",
     "total_submissions": 283,
     "by_status": {
       "approved": 93,
@@ -22,7 +22,7 @@
     "status": "pending",
     "submitter": "Progmasoft Support",
     "stats": {
-      "total_messages": 9,
+      "total_messages": 10,
       "duration_days": 2,
       "date_range": [
         "2026-12-15",
@@ -45,7 +45,7 @@
       "latest_text_date": "2026-12-15"
     },
     "timeline_meta": {
-      "count": 9,
+      "count": 10,
       "first": "2026-12-15",
       "last": "2026-12-17"
     },
@@ -53,10 +53,10 @@
       "date": "2026-12-17",
       "type": "feedback",
       "source": "license-review",
-      "sender": "Pamela Chestek",
+      "sender": "Rob Landley",
       "subject": "[License-review] Request for approval: PMP-SBsSL 1.1",
       "sentiment": "neutral",
-      "point": "While in some countries they are not assignable or waivable, are the\nlicensable, as this license does? Is there any reason that there\nshouldn't be a license provision that waives them where possible? ",
+      "point": "I suspect the analogous concept in the USA is plagiarism, which is not a\nquestion of copyright. You can plagiarize public domain material, and\nget expelled from university for it. Presenting someone e",
       "point_zh": ""
     }
   },

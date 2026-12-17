@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-17T17:03:21.408Z",
+    "generated_at": "2026-12-17T21:39:46.447Z",
     "total_submissions": 283,
     "by_status": {
       "approved": 93,
@@ -19,7 +19,7 @@
       "minutes_files": 227,
       "vote_blocks_extracted": 609
     },
-    "enriched_at": "2026-12-17T17:04:04.266Z",
+    "enriched_at": "2026-12-17T21:40:24.943Z",
     "coverage": {
       "submissions_with_license_text": 141,
       "submissions_with_board_vote": 90,
@@ -37,7 +37,7 @@
     },
     "status_adjudication": {
       "schema_version": 1,
-      "applied_at": "2026-12-17T17:04:09.072Z",
+      "applied_at": "2026-12-17T21:40:29.028Z",
       "applied": 224,
       "missing": 0,
       "invalid": 0,
@@ -88,6 +88,11 @@
           "message_count": 3
         },
         {
+          "name": "Rob Landley",
+          "role": "reviewer",
+          "message_count": 2
+        },
+        {
           "name": "Progmasoft Support",
           "role": "submitter",
           "message_count": 1
@@ -105,11 +110,6 @@
         {
           "name": "Carlo Piana",
           "role": "board_member",
-          "message_count": 1
-        },
-        {
-          "name": "Rob Landley",
-          "role": "reviewer",
           "message_count": 1
         },
         {
@@ -267,13 +267,26 @@
           "source": "license-review",
           "position": "neutral",
           "point": "While in some countries they are not assignable or waivable, are the\nlicensable, as this license does? Is there any reason that there\nshouldn't be a license provision that waives them where possible? "
+        },
+        {
+          "date": "2026-12-17",
+          "type": "feedback",
+          "subject": "[License-review] Request for approval: PMP-SBsSL 1.1",
+          "url": "https://lists.opensource.org/pipermail/license-review_lists.opensource.org/2026-December/006305.html",
+          "sender": "Rob Landley",
+          "snippet": "I suspect the analogous concept in the USA is plagiarism, which is not a question of copyright. You can plagiarize public domain material, and get expelled from university for it. Presenting someone e",
+          "point_zh": null,
+          "sentiment": "neutral",
+          "source": "license-review",
+          "position": "question",
+          "point": "I suspect the analogous concept in the USA is plagiarism, which is not a\nquestion of copyright. You can plagiarize public domain material, and\nget expelled from university for it. Presenting someone e"
         }
       ],
       "board_vote": null,
       "rejection_reason": "",
       "osi_api_data": null,
       "stats": {
-        "total_messages": 9,
+        "total_messages": 10,
         "date_range": [
           "2026-12-15",
           "2026-12-17"
@@ -296,10 +309,10 @@
           "name": "osi-status-adjudicator"
         },
         "final_status": "pending",
-        "confidence": 0.85,
+        "confidence": 0.9,
         "requires_manual_review": false,
         "manual_review_reason": null,
-        "rationale": "The review thread shows only a submission (2026-12-15) followed by discussion and substantive feedback (questions about naming, moral rights, source/object distinctions). No board vote, board decision, approval, rejection, or withdrawal evidence exists, and no later submission supersedes this one. The latest event is 2026-12-17, with the review clearly still in discussion. Pending is the faithful terminal-free state.",
+        "rationale": "The evidence shows only the initial submission and ongoing discussion of the PMP-SBsSL 1.1 license on the license-review list (naming concerns, moral-rights discussion, source/object code questions). There is no board vote, board decision, withdrawal, or supersession evidence. The latest event is discussion feedback from 2026-12-17, so no terminal decision is supported and the conservative fallback is pending.",
         "evidence_refs": [
           {
             "evidence_id": "timeline:pmp-sbssl-1-1#0",
@@ -314,11 +327,11 @@
           {
             "evidence_id": "timeline:pmp-sbssl-1-1#8",
             "supports": "pending",
-            "quote": "While in some countries they are not assignable or waivable, are the licensable, as this license does? Is there any reason that there shouldn't be a license provision that waives them where possible?"
+            "quote": "While in some countries they are not assignable or waivable, are the licensable, as this license does?"
           }
         ],
         "conflicts": [],
-        "input_hash": "sha256:b58c0866d8fd92db89ad1cafb95b281488fae8cd497af3ad10081c848cc63f3a",
+        "input_hash": "sha256:9b303f7d677edf95fd7f43c04a008f9cd39297bb382d214219bb40f5429b2b20",
         "prompt_version": "osi-status-adjudicator-v2",
         "source_file": "batch-001.out.jsonl"
       }
