@@ -1,8 +1,8 @@
 {
   "_meta": {
-    "source_hash": "f49e71b74a5f2e56",
+    "source_hash": "cd194483a406dfa5",
     "index_schema_version": 5,
-    "generated_at": "2026-12-17T21:40:24.943Z",
+    "generated_at": "2026-12-17T22:46:55.781Z",
     "total_submissions": 283,
     "by_status": {
       "approved": 93,
@@ -22,7 +22,7 @@
     "status": "pending",
     "submitter": "Progmasoft Support",
     "stats": {
-      "total_messages": 10,
+      "total_messages": 12,
       "duration_days": 2,
       "date_range": [
         "2026-12-15",
@@ -45,7 +45,7 @@
       "latest_text_date": "2026-12-15"
     },
     "timeline_meta": {
-      "count": 10,
+      "count": 12,
       "first": "2026-12-15",
       "last": "2026-12-17"
     },
@@ -53,10 +53,10 @@
       "date": "2026-12-17",
       "type": "feedback",
       "source": "license-review",
-      "sender": "Rob Landley",
+      "sender": "McCoy Smith",
       "subject": "[License-review] Request for approval: PMP-SBsSL 1.1",
       "sentiment": "neutral",
-      "point": "I suspect the analogous concept in the USA is plagiarism, which is not a\nquestion of copyright. You can plagiarize public domain material, and\nget expelled from university for it. Presenting someone e",
+      "point": "TBH I think there is one purpose for the distinguishing, as it allows\ndistribution in either form (a feature also in BSD), but there is a\nproblem with the drafting here that might (or likely does) mak",
       "point_zh": ""
     }
   },
