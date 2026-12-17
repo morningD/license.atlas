@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-17T13:56:53.535Z",
+    "generated_at": "2026-12-17T17:03:21.408Z",
     "total_submissions": 283,
     "by_status": {
       "approved": 93,
@@ -19,7 +19,7 @@
       "minutes_files": 227,
       "vote_blocks_extracted": 609
     },
-    "enriched_at": "2026-12-17T13:57:40.213Z",
+    "enriched_at": "2026-12-17T17:04:04.266Z",
     "coverage": {
       "submissions_with_license_text": 141,
       "submissions_with_board_vote": 90,
@@ -37,7 +37,7 @@
     },
     "status_adjudication": {
       "schema_version": 1,
-      "applied_at": "2026-12-17T13:57:44.466Z",
+      "applied_at": "2026-12-17T17:04:09.072Z",
       "applied": 224,
       "missing": 0,
       "invalid": 0,
@@ -85,7 +85,7 @@
         {
           "name": "Pamela Chestek",
           "role": "board_member",
-          "message_count": 2
+          "message_count": 3
         },
         {
           "name": "Progmasoft Support",
@@ -254,13 +254,26 @@
           "source": "license-review",
           "position": "neutral",
           "point": "Since moral rights have come up, let me briefly add an Asian perspective.\n\nAs I have often pointed out, my position is that under Japanese copyright\nlaw, moral rights can neither be waived nor assigne"
+        },
+        {
+          "date": "2026-12-17",
+          "type": "feedback",
+          "subject": "[License-review] Request for approval: PMP-SBsSL 1.1",
+          "url": "https://lists.opensource.org/pipermail/license-review_lists.opensource.org/2026-December/006304.html",
+          "sender": "Pamela Chestek",
+          "snippet": "While in some countries they are not assignable or waivable, are the licensable, as this license does? Is there any reason that there shouldn't be a license provision that waives them where possible?",
+          "point_zh": null,
+          "sentiment": "neutral",
+          "source": "license-review",
+          "position": "neutral",
+          "point": "While in some countries they are not assignable or waivable, are the\nlicensable, as this license does? Is there any reason that there\nshouldn't be a license provision that waives them where possible? "
         }
       ],
       "board_vote": null,
       "rejection_reason": "",
       "osi_api_data": null,
       "stats": {
-        "total_messages": 8,
+        "total_messages": 9,
         "date_range": [
           "2026-12-15",
           "2026-12-17"
@@ -283,10 +296,10 @@
           "name": "osi-status-adjudicator"
         },
         "final_status": "pending",
-        "confidence": 0.9,
+        "confidence": 0.85,
         "requires_manual_review": false,
         "manual_review_reason": null,
-        "rationale": "The evidence shows only the initial submission (2026-12-15) and discussion feedback; no board decision, vote, rejection, or withdrawal is present. Timeline summary confirms no withdrawal or board decision. The review is still open, so the faithful terminal-free status is pending.",
+        "rationale": "The review thread shows only a submission (2026-12-15) followed by discussion and substantive feedback (questions about naming, moral rights, source/object distinctions). No board vote, board decision, approval, rejection, or withdrawal evidence exists, and no later submission supersedes this one. The latest event is 2026-12-17, with the review clearly still in discussion. Pending is the faithful terminal-free state.",
         "evidence_refs": [
           {
             "evidence_id": "timeline:pmp-sbssl-1-1#0",
@@ -299,13 +312,13 @@
             "quote": "I believe also that the OSI no longer approves licenses that are named for an entity. Do you have an alternative proposal for the name?"
           },
           {
-            "evidence_id": "timeline:pmp-sbssl-1-1#7",
+            "evidence_id": "timeline:pmp-sbssl-1-1#8",
             "supports": "pending",
-            "quote": "Since moral rights have come up, let me briefly add an Asian perspective."
+            "quote": "While in some countries they are not assignable or waivable, are the licensable, as this license does? Is there any reason that there shouldn't be a license provision that waives them where possible?"
           }
         ],
         "conflicts": [],
-        "input_hash": "sha256:c571ca88d2f96cacd8bf0b4a05fb311050b002d10f9713b3429fd3b76f8114f4",
+        "input_hash": "sha256:b58c0866d8fd92db89ad1cafb95b281488fae8cd497af3ad10081c848cc63f3a",
         "prompt_version": "osi-status-adjudicator-v2",
         "source_file": "batch-001.out.jsonl"
       }
