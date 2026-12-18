@@ -1,8 +1,8 @@
 {
   "_meta": {
-    "source_hash": "8f82ceeab6c545a4",
+    "source_hash": "9ccc939bfcdb78d4",
     "index_schema_version": 5,
-    "generated_at": "2026-12-17T23:22:17.322Z",
+    "generated_at": "2026-12-18T14:41:41.881Z",
     "total_submissions": 283,
     "by_status": {
       "approved": 93,
@@ -22,11 +22,11 @@
     "status": "pending",
     "submitter": "Progmasoft Support",
     "stats": {
-      "total_messages": 14,
-      "duration_days": 2,
+      "total_messages": 15,
+      "duration_days": 3,
       "date_range": [
         "2026-12-15",
-        "2026-12-17"
+        "2026-12-18"
       ]
     },
     "has_vote": false,
@@ -45,18 +45,18 @@
       "latest_text_date": "2026-12-15"
     },
     "timeline_meta": {
-      "count": 14,
+      "count": 15,
       "first": "2026-12-15",
-      "last": "2026-12-17"
+      "last": "2026-12-18"
     },
     "latest_event": {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "type": "feedback",
       "source": "license-review",
-      "sender": "McCoy Smith",
+      "sender": "Shuji Sado",
       "subject": "[License-review] Request for approval: PMP-SBsSL 1.1",
       "sentiment": "neutral",
-      "point": "It's a bit of a subtle difference.\n\nBSD, by it's terms, doesn't specify that you may use it for\nobject/binary distribution (clause 2 imposes other conditions on binary\ndistribution, but does not say t",
+      "point": "Under Japanese law, my understanding is that moral rights themselves cannot\nbe licensed, but an author can consent to particular uses of a work or\nagree not to exercise their moral rights.\n\nTake the M",
       "point_zh": ""
     }
   },
