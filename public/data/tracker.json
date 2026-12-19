@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-18T14:40:27.078Z",
+    "generated_at": "2026-12-19T12:44:53.423Z",
     "total_submissions": 283,
     "by_status": {
       "approved": 93,
@@ -19,7 +19,7 @@
       "minutes_files": 227,
       "vote_blocks_extracted": 609
     },
-    "enriched_at": "2026-12-18T14:41:41.881Z",
+    "enriched_at": "2026-12-19T12:46:14.804Z",
     "coverage": {
       "submissions_with_license_text": 141,
       "submissions_with_board_vote": 90,
@@ -37,7 +37,7 @@
     },
     "status_adjudication": {
       "schema_version": 1,
-      "applied_at": "2026-12-18T14:41:45.550Z",
+      "applied_at": "2026-12-19T12:46:18.829Z",
       "applied": 224,
       "missing": 0,
       "invalid": 0,
@@ -72,7 +72,7 @@
           "has_submission": true,
           "has_withdrawal": false,
           "has_board_decision": false,
-          "latest_event_date": "2026-12-18"
+          "latest_event_date": "2026-12-19"
         },
         "board_vote": {
           "present": false
@@ -85,6 +85,11 @@
         {
           "name": "Pamela Chestek",
           "role": "board_member",
+          "message_count": 4
+        },
+        {
+          "name": "Shuji Sado",
+          "role": "reviewer",
           "message_count": 3
         },
         {
@@ -99,11 +104,6 @@
         },
         {
           "name": "Rob Landley",
-          "role": "reviewer",
-          "message_count": 2
-        },
-        {
-          "name": "Shuji Sado",
           "role": "reviewer",
           "message_count": 2
         },
@@ -350,18 +350,44 @@
           "source": "license-review",
           "position": "support",
           "point": "Under Japanese law, my understanding is that moral rights themselves cannot\nbe licensed, but an author can consent to particular uses of a work or\nagree not to exercise their moral rights.\n\nTake the M"
+        },
+        {
+          "date": "2026-12-18",
+          "type": "feedback",
+          "subject": "[License-review] Request for approval: PMP-SBsSL 1.1",
+          "url": "https://lists.opensource.org/pipermail/license-review_lists.opensource.org/2026-December/006311.html",
+          "sender": "Pamela Chestek",
+          "snippet": "Why do you say the BSD doesn't contemplate being used for binary form? \"Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following condi",
+          "point_zh": null,
+          "sentiment": "neutral",
+          "source": "license-review",
+          "position": "neutral",
+          "point": "Why do you say the BSD doesn't contemplate being used for binary form?\n\"Redistribution and use in source and binary forms, with or without\nmodification, are permitted provided that the following condi"
+        },
+        {
+          "date": "2026-12-19",
+          "type": "feedback",
+          "subject": "[License-review] Request for approval: PMP-SBsSL 1.1",
+          "url": "https://lists.opensource.org/pipermail/license-review_lists.opensource.org/2026-December/006312.html",
+          "sender": "Shuji Sado",
+          "snippet": "Looking more closely at this license, despite its name, the non-endorsement clause appears to be its only distinctly BSD-like element. I can certainly understand Richard-san's concern about the name.",
+          "point_zh": null,
+          "sentiment": "neutral",
+          "source": "license-review",
+          "position": "oppose",
+          "point": "Looking more closely at this license, despite its name, the non-endorsement\nclause appears to be its only distinctly BSD-like element. I can certainly\nunderstand Richard-san's concern about the name.\n"
         }
       ],
       "board_vote": null,
       "rejection_reason": "",
       "osi_api_data": null,
       "stats": {
-        "total_messages": 15,
+        "total_messages": 17,
         "date_range": [
           "2026-12-15",
-          "2026-12-18"
+          "2026-12-19"
         ],
-        "duration_days": 3,
+        "duration_days": 4,
         "unique_participants": [
           "Progmasoft Support",
           "Kevin P. Fleming",
@@ -383,7 +409,7 @@
         "confidence": 0.9,
         "requires_manual_review": false,
         "manual_review_reason": null,
-        "rationale": "The review thread shows only the submission (2026-12-15) and subsequent discussion feedback; there is no board decision, vote, withdrawal, or superseding submission. No OSI API or curated RWP data is present. With no terminal-decision evidence, the conservative fallback is pending.",
+        "rationale": "The record shows only the December 2025 submission and subsequent discussion on the license-review list; there is no board decision, vote, withdrawal, or supersession evidence. Discussion continues through the latest event (2026-12-19), so the review is undecided and pending is the faithful terminal-safe state.",
         "evidence_refs": [
           {
             "evidence_id": "timeline:pmp-sbssl-1-1#0",
@@ -391,13 +417,13 @@
             "quote": "I am submitting the Progmasoft Public Simplified BSD-style Source License, Version 1.1 (PMP-SBsSL 1.1), for review as a new license."
           },
           {
-            "evidence_id": "timeline:pmp-sbssl-1-1#14",
+            "evidence_id": "timeline:pmp-sbssl-1-1#16",
             "supports": "pending",
-            "quote": "Under Japanese law, my understanding is that moral rights themselves cannot be licensed, but an author can consent to particular uses of a work or agree not to exercise their moral rights."
+            "quote": "Looking more closely at this license, despite its name, the non-endorsement clause appears to be its only distinctly BSD-like element."
           }
         ],
         "conflicts": [],
-        "input_hash": "sha256:24fff6880e246ffa32e1730db818b8e3e84b17549eb24c800046e331082a2c85",
+        "input_hash": "sha256:1ac7af0c683368dec58ea55790850e709a190756e2b8ceca1c483d9b86872e4c",
         "prompt_version": "osi-status-adjudicator-v2",
         "source_file": "batch-001.out.jsonl"
       }

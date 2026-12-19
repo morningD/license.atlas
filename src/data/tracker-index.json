@@ -1,8 +1,8 @@
 {
   "_meta": {
-    "source_hash": "9ccc939bfcdb78d4",
+    "source_hash": "26b7a822d868340f",
     "index_schema_version": 5,
-    "generated_at": "2026-12-18T14:41:41.881Z",
+    "generated_at": "2026-12-19T12:46:14.804Z",
     "total_submissions": 283,
     "by_status": {
       "approved": 93,
@@ -22,11 +22,11 @@
     "status": "pending",
     "submitter": "Progmasoft Support",
     "stats": {
-      "total_messages": 15,
-      "duration_days": 3,
+      "total_messages": 17,
+      "duration_days": 4,
       "date_range": [
         "2026-12-15",
-        "2026-12-18"
+        "2026-12-19"
       ]
     },
     "has_vote": false,
@@ -45,18 +45,18 @@
       "latest_text_date": "2026-12-15"
     },
     "timeline_meta": {
-      "count": 15,
+      "count": 17,
       "first": "2026-12-15",
-      "last": "2026-12-18"
+      "last": "2026-12-19"
     },
     "latest_event": {
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "type": "feedback",
       "source": "license-review",
       "sender": "Shuji Sado",
       "subject": "[License-review] Request for approval: PMP-SBsSL 1.1",
       "sentiment": "neutral",
-      "point": "Under Japanese law, my understanding is that moral rights themselves cannot\nbe licensed, but an author can consent to particular uses of a work or\nagree not to exercise their moral rights.\n\nTake the M",
+      "point": "Looking more closely at this license, despite its name, the non-endorsement\nclause appears to be its only distinctly BSD-like element. I can certainly\nunderstand Richard-san's concern about the name.\n",
       "point_zh": ""
     }
   },
