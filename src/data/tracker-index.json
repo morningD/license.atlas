@@ -1,17 +1,111 @@
 {
   "_meta": {
-    "source_hash": "26b7a822d868340f",
+    "source_hash": "6f3544246dbca669",
     "index_schema_version": 5,
-    "generated_at": "2026-12-19T12:46:14.804Z",
-    "total_submissions": 283,
+    "generated_at": "2026-12-21T13:18:37.729Z",
+    "total_submissions": 285,
     "by_status": {
       "approved": 93,
       "rejected": 45,
       "withdrawn": 16,
-      "pending": 32,
+      "pending": 34,
       "superseded": 3,
       "legacy": 35,
       "discussion": 59
+    }
+  },
+  "mitncr-1-0": {
+    "id": "mitncr-1-0",
+    "name": "MITNCR 1.0",
+    "spdx_id": "",
+    "aliases": [
+      "For Approval: MITNCR 1.0 (MIT No Claude - Reciprocity Edition)"
+    ],
+    "status": "pending",
+    "submitter": "朱义和",
+    "stats": {
+      "total_messages": 2,
+      "duration_days": 0,
+      "date_range": [
+        "2026-12-21",
+        "2026-12-21"
+      ]
+    },
+    "has_vote": false,
+    "has_timeline": true,
+    "review_dates": {
+      "first_submitted": "2026-12-21",
+      "decision": "",
+      "decision_status": ""
+    },
+    "text_meta": {
+      "count": 1,
+      "linked_count": 1,
+      "duplicate_count": 0,
+      "diff_count": 0,
+      "series": [],
+      "latest_text_date": "2026-12-21"
+    },
+    "timeline_meta": {
+      "count": 2,
+      "first": "2026-12-21",
+      "last": "2026-12-21"
+    },
+    "latest_event": {
+      "date": "2026-12-21",
+      "type": "feedback",
+      "source": "license-review",
+      "sender": "Shuji Sado",
+      "subject": "[License-review] For Approval: MITNCR 1.0 (MIT No Claude - Reciprocity Edition)",
+      "sentiment": "neutral",
+      "point": "This past summer, we had a discussion about the GNU Affero General Public\nLicense v3.0 with NonCommercial Exception. It seems to me that this\nsubmission brings back essentially the same issue.\n\nThere ",
+      "point_zh": ""
+    }
+  },
+  "ef-nitrogen-1-0": {
+    "id": "ef-nitrogen-1-0",
+    "name": "Ef-Nitrogen 1.0",
+    "spdx_id": "",
+    "aliases": [],
+    "status": "pending",
+    "submitter": "Canonique Licensing",
+    "stats": {
+      "total_messages": 1,
+      "duration_days": 0,
+      "date_range": [
+        "2026-12-20",
+        "2026-12-20"
+      ]
+    },
+    "has_vote": false,
+    "has_timeline": true,
+    "review_dates": {
+      "first_submitted": "2026-12-20",
+      "decision": "",
+      "decision_status": ""
+    },
+    "text_meta": {
+      "count": 2,
+      "linked_count": 2,
+      "duplicate_count": 0,
+      "diff_count": 1,
+      "series": [],
+      "latest_text_date": "2026-12-20"
+    },
+    "timeline_meta": {
+      "count": 1,
+      "first": "2026-12-20",
+      "last": "2026-12-20"
+    },
+    "latest_event": {
+      "date": "2026-12-20",
+      "type": "submission",
+      "source": "license-review",
+      "sender": "Canonique Licensing",
+      "subject": "[License-review] Request for approval: EF-Nitrogen 1.0",
+      "sentiment": "neutral",
+      "point": "I am submitting the Elemental Formation Nitrogen License, Version 1.0\n(EF-Nitrogen 1.0), for review as a new license.\n\nSubmitter: Maximilian Wolff, for Canonique, the license steward of the\nElemental ",
+      "point_zh": ""
     }
   },
   "pmp-sbssl-1-1": {
