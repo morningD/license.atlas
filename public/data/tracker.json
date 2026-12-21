@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-21T13:16:48.952Z",
+    "generated_at": "2026-12-21T17:53:10.545Z",
     "total_submissions": 285,
     "by_status": {
       "approved": 93,
@@ -19,7 +19,7 @@
       "minutes_files": 227,
       "vote_blocks_extracted": 609
     },
-    "enriched_at": "2026-12-21T13:18:37.729Z",
+    "enriched_at": "2026-12-21T17:55:17.974Z",
     "coverage": {
       "submissions_with_license_text": 143,
       "submissions_with_board_vote": 90,
@@ -37,7 +37,7 @@
     },
     "status_adjudication": {
       "schema_version": 1,
-      "applied_at": "2026-12-21T13:18:41.570Z",
+      "applied_at": "2026-12-21T17:55:22.368Z",
       "applied": 226,
       "missing": 0,
       "invalid": 0,
@@ -96,6 +96,11 @@
         {
           "name": "Shuji Sado",
           "role": "reviewer",
+          "message_count": 1
+        },
+        {
+          "name": "Pamela Chestek",
+          "role": "board_member",
           "message_count": 1
         }
       ],
@@ -157,13 +162,26 @@
           "source": "license-review",
           "position": "oppose",
           "point": "This past summer, we had a discussion about the GNU Affero General Public\nLicense v3.0 with NonCommercial Exception. It seems to me that this\nsubmission brings back essentially the same issue.\n\nThere "
+        },
+        {
+          "date": "2026-12-21",
+          "type": "feedback",
+          "subject": "[License-review] For Approval: MITNCR 1.0 (MIT No Claude - Reciprocity Edition)",
+          "url": "https://lists.opensource.org/pipermail/license-review_lists.opensource.org/2026-December/006316.html",
+          "sender": "Pamela Chestek",
+          "snippet": "Cannot be approved because it violates OSD 5, no discrimination against any person or groups of persons. Pam Pamela S. Chestek Chestek Legal 4641 Post St. Unit 4316 El Dorado Hills, CA 95762 +1 919-",
+          "point_zh": null,
+          "sentiment": "neutral",
+          "source": "license-review",
+          "position": "oppose",
+          "point": "Cannot be approved because it violates OSD 5, no discrimination against\nany person or groups of persons.\n\nPam\n\nPamela S. Chestek\nChestek Legal\n4641 Post St.\nUnit 4316\nEl Dorado Hills, CA 95762\n+1 919-"
         }
       ],
       "board_vote": null,
       "rejection_reason": "",
       "osi_api_data": null,
       "stats": {
-        "total_messages": 2,
+        "total_messages": 3,
         "date_range": [
           "2026-12-21",
           "2026-12-21"
@@ -171,7 +189,8 @@
         "duration_days": 0,
         "unique_participants": [
           "朱义和",
-          "Shuji Sado"
+          "Shuji Sado",
+          "Pamela Chestek"
         ]
       },
       "status_review": {
@@ -184,12 +203,12 @@
         "confidence": 0.85,
         "requires_manual_review": false,
         "manual_review_reason": null,
-        "rationale": "The only timeline events are the submission and one feedback message; no withdrawal, board decision, vote, or supersession evidence exists. The curated status is pending. Pending is the faithful terminal-free state.",
+        "rationale": "The submission was proposed for approval on 2026-12-21, with discussion feedback including an individual opinion that it 'cannot be approved' under OSD 5. However, no board vote, board decision, rejection minutes, or withdrawal evidence exists. An individual reviewer's objection is not authoritative rejection. The curated status is pending. Therefore the safe, faithful status is pending.",
         "evidence_refs": [
           {
             "evidence_id": "curated_rwp:mitncr-1-0",
             "supports": "pending",
-            "quote": "status: pending"
+            "quote": null
           },
           {
             "evidence_id": "timeline:mitncr-1-0#0",
@@ -197,13 +216,19 @@
             "quote": "I submit MITNCR 1.0 (MIT No Claude - Reciprocity Edition) for approval as a new license."
           },
           {
-            "evidence_id": "timeline:mitncr-1-0#1",
+            "evidence_id": "timeline:mitncr-1-0#2",
             "supports": "pending",
-            "quote": "This past summer, we had a discussion about the GNU Affero General Public License v3.0 with NonCommercial Exception. It seems to me that this submission brings back essentially the same issue."
+            "quote": "Cannot be approved because it violates OSD 5, no discrimination against any person or groups of persons."
           }
         ],
-        "conflicts": [],
-        "input_hash": "sha256:0479ecc50b000031343c6621e5d800cb1dd5906ddd78a5febd00dce89cb517aa",
+        "conflicts": [
+          {
+            "source": "timeline:mitncr-1-0#2",
+            "observed_status": "rejected (informal)",
+            "explanation": "An individual list participant stated the license cannot be approved under OSD 5, but this is not a board decision or formal rejection; no authoritative rejection evidence exists."
+          }
+        ],
+        "input_hash": "sha256:a06a6b5e9045971a7e2c2e9fecc7fe5606be80cd6675595f06cdf6326ce4673e",
         "prompt_version": "osi-status-adjudicator-v2",
         "source_file": "batch-001.out.jsonl"
       }

@@ -1,8 +1,8 @@
 {
   "_meta": {
-    "source_hash": "6f3544246dbca669",
+    "source_hash": "449d8a2f646b3b83",
     "index_schema_version": 5,
-    "generated_at": "2026-12-21T13:18:37.729Z",
+    "generated_at": "2026-12-21T17:55:17.974Z",
     "total_submissions": 285,
     "by_status": {
       "approved": 93,
@@ -24,7 +24,7 @@
     "status": "pending",
     "submitter": "朱义和",
     "stats": {
-      "total_messages": 2,
+      "total_messages": 3,
       "duration_days": 0,
       "date_range": [
         "2026-12-21",
@@ -47,7 +47,7 @@
       "latest_text_date": "2026-12-21"
     },
     "timeline_meta": {
-      "count": 2,
+      "count": 3,
       "first": "2026-12-21",
       "last": "2026-12-21"
     },
@@ -55,10 +55,10 @@
       "date": "2026-12-21",
       "type": "feedback",
       "source": "license-review",
-      "sender": "Shuji Sado",
+      "sender": "Pamela Chestek",
       "subject": "[License-review] For Approval: MITNCR 1.0 (MIT No Claude - Reciprocity Edition)",
       "sentiment": "neutral",
-      "point": "This past summer, we had a discussion about the GNU Affero General Public\nLicense v3.0 with NonCommercial Exception. It seems to me that this\nsubmission brings back essentially the same issue.\n\nThere ",
+      "point": "Cannot be approved because it violates OSD 5, no discrimination against\nany person or groups of persons.\n\nPam\n\nPamela S. Chestek\nChestek Legal\n4641 Post St.\nUnit 4316\nEl Dorado Hills, CA 95762\n+1 919-",
       "point_zh": ""
     }
   },
