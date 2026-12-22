@@ -1,13 +1,13 @@
 {
-  "source_hash": "449d8a2f646b3b83",
+  "source_hash": "d5ee90351bd81cd5",
   "index_schema_version": 5,
-  "generated_at": "2026-12-21T17:55:17.974Z",
+  "generated_at": "2026-12-22T00:05:08.786Z",
   "total_submissions": 285,
   "by_status": {
-    "approved": 93,
-    "rejected": 45,
-    "withdrawn": 16,
-    "pending": 34,
+    "approved": 91,
+    "rejected": 43,
+    "withdrawn": 17,
+    "pending": 37,
     "superseded": 3,
     "legacy": 35,
     "discussion": 59

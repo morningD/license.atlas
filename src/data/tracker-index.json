@@ -1,65 +1,17 @@
 {
   "_meta": {
-    "source_hash": "449d8a2f646b3b83",
+    "source_hash": "d5ee90351bd81cd5",
     "index_schema_version": 5,
-    "generated_at": "2026-12-21T17:55:17.974Z",
+    "generated_at": "2026-12-22T00:05:08.786Z",
     "total_submissions": 285,
     "by_status": {
-      "approved": 93,
-      "rejected": 45,
-      "withdrawn": 16,
-      "pending": 34,
+      "approved": 91,
+      "rejected": 43,
+      "withdrawn": 17,
+      "pending": 37,
       "superseded": 3,
       "legacy": 35,
       "discussion": 59
-    }
-  },
-  "mitncr-1-0": {
-    "id": "mitncr-1-0",
-    "name": "MITNCR 1.0",
-    "spdx_id": "",
-    "aliases": [
-      "For Approval: MITNCR 1.0 (MIT No Claude - Reciprocity Edition)"
-    ],
-    "status": "pending",
-    "submitter": "朱义和",
-    "stats": {
-      "total_messages": 3,
-      "duration_days": 0,
-      "date_range": [
-        "2026-12-21",
-        "2026-12-21"
-      ]
-    },
-    "has_vote": false,
-    "has_timeline": true,
-    "review_dates": {
-      "first_submitted": "2026-12-21",
-      "decision": "",
-      "decision_status": ""
-    },
-    "text_meta": {
-      "count": 1,
-      "linked_count": 1,
-      "duplicate_count": 0,
-      "diff_count": 0,
-      "series": [],
-      "latest_text_date": "2026-12-21"
-    },
-    "timeline_meta": {
-      "count": 3,
-      "first": "2026-12-21",
-      "last": "2026-12-21"
-    },
-    "latest_event": {
-      "date": "2026-12-21",
-      "type": "feedback",
-      "source": "license-review",
-      "sender": "Pamela Chestek",
-      "subject": "[License-review] For Approval: MITNCR 1.0 (MIT No Claude - Reciprocity Edition)",
-      "sentiment": "neutral",
-      "point": "Cannot be approved because it violates OSD 5, no discrimination against\nany person or groups of persons.\n\nPam\n\nPamela S. Chestek\nChestek Legal\n4641 Post St.\nUnit 4316\nEl Dorado Hills, CA 95762\n+1 919-",
-      "point_zh": ""
     }
   },
   "ef-nitrogen-1-0": {
@@ -70,11 +22,11 @@
     "status": "pending",
     "submitter": "Canonique Licensing",
     "stats": {
-      "total_messages": 1,
-      "duration_days": 0,
+      "total_messages": 2,
+      "duration_days": 1,
       "date_range": [
         "2026-12-20",
-        "2026-12-20"
+        "2026-12-21"
       ]
     },
     "has_vote": false,
@@ -93,18 +45,18 @@
       "latest_text_date": "2026-12-20"
     },
     "timeline_meta": {
-      "count": 1,
+      "count": 2,
       "first": "2026-12-20",
-      "last": "2026-12-20"
+      "last": "2026-12-21"
     },
     "latest_event": {
-      "date": "2026-12-20",
-      "type": "submission",
+      "date": "2026-12-21",
+      "type": "feedback",
       "source": "license-review",
-      "sender": "Canonique Licensing",
+      "sender": "Pamela Chestek",
       "subject": "[License-review] Request for approval: EF-Nitrogen 1.0",
       "sentiment": "neutral",
-      "point": "I am submitting the Elemental Formation Nitrogen License, Version 1.0\n(EF-Nitrogen 1.0), for review as a new license.\n\nSubmitter: Maximilian Wolff, for Canonique, the license steward of the\nElemental ",
+      "point": "I don't see a submission of EF-Carbon 1.0 or EF-Helium 1.0 in the\narchives - can anyone confirm whether they were received by the list?\n\nPam\n\nPamela S. Chestek\nChestek Legal\n4641 Post St.\nUnit 4316\nEl",
       "point_zh": ""
     }
   },
@@ -981,7 +933,7 @@
     "name": "And Approval Of The Open Source Protection License (Ospl)",
     "spdx_id": "",
     "aliases": [],
-    "status": "approved",
+    "status": "rejected",
     "submitter": "Harvey Washington",
     "stats": {
       "total_messages": 8,
@@ -995,8 +947,8 @@
     "has_timeline": true,
     "review_dates": {
       "first_submitted": "2024-06-03",
-      "decision": "2024-10-05",
-      "decision_status": "approved"
+      "decision": "2024-09-14",
+      "decision_status": "rejected"
     },
     "text_meta": {
       "count": 2,
@@ -1027,7 +979,7 @@
     "name": "Of The Updated W3c Software License",
     "spdx_id": "",
     "aliases": [],
-    "status": "approved",
+    "status": "pending",
     "submitter": "Rigo Wenning",
     "stats": {
       "total_messages": 9,
@@ -1041,8 +993,8 @@
     "has_timeline": true,
     "review_dates": {
       "first_submitted": "2024-04-18",
-      "decision": "2024-09-08",
-      "decision_status": "approved"
+      "decision": "",
+      "decision_status": ""
     },
     "text_meta": {
       "count": 2,
@@ -1119,7 +1071,7 @@
     "name": "Mulanowl By V1; Mulanowl By-Sa V1; Mulanowl By-Pl V1; Mulanowl By-Pl-Sa V1",
     "spdx_id": "",
     "aliases": [],
-    "status": "rejected",
+    "status": "pending",
     "submitter": "卢遥",
     "stats": {
       "total_messages": 9,
@@ -1134,7 +1086,7 @@
     "review_dates": {
       "first_submitted": "2023-02-10",
       "decision": "",
-      "decision_status": "rejected"
+      "decision_status": ""
     },
     "text_meta": {
       "count": 2,
@@ -1211,7 +1163,7 @@
     "name": "Yateam Public License Version 1",
     "spdx_id": "",
     "aliases": [],
-    "status": "rejected",
+    "status": "pending",
     "submitter": "Forever☆七夜草°",
     "stats": {
       "total_messages": 9,
@@ -1226,7 +1178,7 @@
     "review_dates": {
       "first_submitted": "2022-03-21",
       "decision": "",
-      "decision_status": "rejected"
+      "decision_status": ""
     },
     "text_meta": {
       "count": 1,
@@ -1257,7 +1209,7 @@
     "name": "Of 'Casperlabs Open Source License (Cosl)",
     "spdx_id": "",
     "aliases": [],
-    "status": "withdrawn",
+    "status": "pending",
     "submitter": "Ashok Ranadive",
     "stats": {
       "total_messages": 15,
@@ -1949,7 +1901,7 @@
     "name": "Anonymous Hero Public License",
     "spdx_id": "",
     "aliases": [],
-    "status": "pending",
+    "status": "withdrawn",
     "submitter": "Julien Cayzac",
     "stats": {
       "total_messages": 6,
@@ -3269,7 +3221,7 @@
     "name": "Modular Open-source Software License (MOSL)",
     "spdx_id": "",
     "aliases": [],
-    "status": "rejected",
+    "status": "pending",
     "submitter": "Niklas Saers",
     "stats": {
       "total_messages": 45,
@@ -3284,7 +3236,7 @@
     "review_dates": {
       "first_submitted": "2012-09-23",
       "decision": "",
-      "decision_status": "rejected"
+      "decision_status": ""
     },
     "text_meta": {
       "count": 1,
@@ -4340,6 +4292,54 @@
       "last": null
     },
     "latest_event": null
+  },
+  "mitncr-1-0": {
+    "id": "mitncr-1-0",
+    "name": "MITNCR 1.0",
+    "spdx_id": "",
+    "aliases": [
+      "For Approval: MITNCR 1.0 (MIT No Claude - Reciprocity Edition)"
+    ],
+    "status": "withdrawn",
+    "submitter": "朱义和",
+    "stats": {
+      "total_messages": 4,
+      "duration_days": 0,
+      "date_range": [
+        "2026-12-21",
+        "2026-12-21"
+      ]
+    },
+    "has_vote": false,
+    "has_timeline": true,
+    "review_dates": {
+      "first_submitted": "2026-12-21",
+      "decision": "",
+      "decision_status": ""
+    },
+    "text_meta": {
+      "count": 1,
+      "linked_count": 1,
+      "duplicate_count": 0,
+      "diff_count": 0,
+      "series": [],
+      "latest_text_date": "2026-12-21"
+    },
+    "timeline_meta": {
+      "count": 4,
+      "first": "2026-12-21",
+      "last": "2026-12-21"
+    },
+    "latest_event": {
+      "date": "2026-12-21",
+      "type": "withdrawal",
+      "source": "license-review",
+      "sender": "Hunluanzhizhu",
+      "subject": "[License-review] For Approval: MITNCR 1.0 (MIT No Claude - Reciprocity Edition)",
+      "sentiment": "neutral",
+      "point": "Withdraws MITNCR 1.0 from OSI review, conceding that its objectives can be achieved through ordinary dual licensing with a customized permissive license, so a separate OSI-approved license is unnecessary; suggests possibly exploring a revision allowing redistribution under standard MIT.",
+      "point_zh": "撤回 MITNCR 1.0 的 OSI 审核，承认其目标可通过普通双重许可实现，无需单独的 OSI 批准许可证；并考虑未来修订允许按标准 MIT 再分发。"
+    }
   },
   "ai-mit-license": {
     "id": "ai-mit-license",
