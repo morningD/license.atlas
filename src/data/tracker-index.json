@@ -1,17 +1,63 @@
 {
   "_meta": {
-    "source_hash": "d5ee90351bd81cd5",
+    "source_hash": "1e5188b1570c0b60",
     "index_schema_version": 5,
-    "generated_at": "2026-12-22T00:05:08.786Z",
-    "total_submissions": 285,
+    "generated_at": "2026-12-26T17:07:22.307Z",
+    "total_submissions": 286,
     "by_status": {
       "approved": 91,
       "rejected": 43,
       "withdrawn": 17,
-      "pending": 37,
+      "pending": 38,
       "superseded": 3,
       "legacy": 35,
       "discussion": 59
+    }
+  },
+  "formal-withdrawal-of-mitncr-1-0-submission": {
+    "id": "formal-withdrawal-of-mitncr-1-0-submission",
+    "name": "Formal Withdrawal of MITNCR 1.0 Submission",
+    "spdx_id": "",
+    "aliases": [],
+    "status": "pending",
+    "submitter": "Hunluanzhizhu",
+    "stats": {
+      "total_messages": 1,
+      "duration_days": 0,
+      "date_range": [
+        "2026-12-22",
+        "2026-12-22"
+      ]
+    },
+    "has_vote": false,
+    "has_timeline": true,
+    "review_dates": {
+      "first_submitted": "2026-12-22",
+      "decision": "",
+      "decision_status": ""
+    },
+    "text_meta": {
+      "count": 0,
+      "linked_count": 0,
+      "duplicate_count": 0,
+      "diff_count": 0,
+      "series": [],
+      "latest_text_date": ""
+    },
+    "timeline_meta": {
+      "count": 1,
+      "first": "2026-12-22",
+      "last": "2026-12-22"
+    },
+    "latest_event": {
+      "date": "2026-12-22",
+      "type": "feedback",
+      "source": "license-review",
+      "sender": "Hunluanzhizhu",
+      "subject": "[License-review] Formal Withdrawal of MITNCR 1.0 Submission",
+      "sentiment": "neutral",
+      "point": "As stated in my earlier reply to Shuji Sado, I have already\ncommunicated my decision to withdraw MITNCR 1.0 from OSI license\nreview. Since that statement may have been overlooked within the\nongoing discussion, I would like to reiterate my withdrawal explicitly\nin a separate message.\n\nMy original intention was to explore whether an independent,\nuniversally available AGPLv3 grant, combined with a conditional\npermissive grant, could satisfy the requirements for OSI approval as a\nwhole.\n\nHowever, I recognize that I did not sufficiently examine the\napplicable approval criteria, relevant precedents, or the necessity of\nseeking separate approval for such a dual-licensing arrangement before\nsubmitting the proposal.\n\nI sincerely apologize for the additional review burden caused by my\ninsufficient preparation. I should have conducted more thorough\nresearch and sought preliminary feedback before initiating a formal\nreview.\n\nI am grateful to everyone who took the time to examine the proposal,\nidentify its shortcomings, and offer constructive suggestions. Your\nfeedback has helped me better understand the Open Source Definition,\nthe purpose of the OSI approval process, and the challenges involved\nin designing reciprocal licensing mechanisms.\n\nFor the avoidance of doubt, I hereby reaffirm the withdrawal of MITNCR\n1.0 from consideration for OSI approval. No further review of this\nsubmission is requested.\n\nOnce again, I sincerely apologize for the time and effort this\nsubmission has required, and I thank the community for its patience\nand valuable feedback.",
+      "point_zh": ""
     }
   },
   "ef-nitrogen-1-0": {
@@ -22,11 +68,11 @@
     "status": "pending",
     "submitter": "Canonique Licensing",
     "stats": {
-      "total_messages": 2,
-      "duration_days": 1,
+      "total_messages": 8,
+      "duration_days": 2,
       "date_range": [
         "2026-12-20",
-        "2026-12-21"
+        "2026-12-22"
       ]
     },
     "has_vote": false,
@@ -45,18 +91,18 @@
       "latest_text_date": "2026-12-20"
     },
     "timeline_meta": {
-      "count": 2,
+      "count": 8,
       "first": "2026-12-20",
-      "last": "2026-12-21"
+      "last": "2026-12-22"
     },
     "latest_event": {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "type": "feedback",
       "source": "license-review",
       "sender": "Pamela Chestek",
       "subject": "[License-review] Request for approval: EF-Nitrogen 1.0",
       "sentiment": "neutral",
-      "point": "I don't see a submission of EF-Carbon 1.0 or EF-Helium 1.0 in the\narchives - can anyone confirm whether they were received by the list?\n\nPam\n\nPamela S. Chestek\nChestek Legal\n4641 Post St.\nUnit 4316\nEl",
+      "point": "I suggest we defer discussion of any licenses until after the submitter\nhas responded to the comments on PMP-SBsSL. It seems there may not be a\nhuman in the loop.\n\nPam\n\nPamela S. Chestek\nChestek Legal",
       "point_zh": ""
     }
   },
@@ -4303,11 +4349,11 @@
     "status": "withdrawn",
     "submitter": "朱义和",
     "stats": {
-      "total_messages": 4,
-      "duration_days": 0,
+      "total_messages": 6,
+      "duration_days": 1,
       "date_range": [
         "2026-12-21",
-        "2026-12-21"
+        "2026-12-22"
       ]
     },
     "has_vote": false,
@@ -4326,19 +4372,19 @@
       "latest_text_date": "2026-12-21"
     },
     "timeline_meta": {
-      "count": 4,
+      "count": 6,
       "first": "2026-12-21",
-      "last": "2026-12-21"
+      "last": "2026-12-22"
     },
     "latest_event": {
-      "date": "2026-12-21",
-      "type": "withdrawal",
+      "date": "2026-12-22",
+      "type": "feedback",
       "source": "license-review",
-      "sender": "Hunluanzhizhu",
+      "sender": "Carlo Piana",
       "subject": "[License-review] For Approval: MITNCR 1.0 (MIT No Claude - Reciprocity Edition)",
       "sentiment": "neutral",
-      "point": "Withdraws MITNCR 1.0 from OSI review, conceding that its objectives can be achieved through ordinary dual licensing with a customized permissive license, so a separate OSI-approved license is unnecessary; suggests possibly exploring a revision allowing redistribution under standard MIT.",
-      "point_zh": "撤回 MITNCR 1.0 的 OSI 审核，承认其目标可通过普通双重许可实现，无需单独的 OSI 批准许可证；并考虑未来修订允许按标准 MIT 再分发。"
+      "point": "I have read about it on Linkedin and already opined it's not Open Source.\n\nI even wonder WHY they have even submitted it in the first place, as it's clearly a violation of OSD#5. The provided rational",
+      "point_zh": ""
     }
   },
   "ai-mit-license": {

@@ -1,25 +1,25 @@
 {
   "meta": {
-    "generated_at": "2026-12-22T00:03:42.593Z",
-    "total_submissions": 285,
+    "generated_at": "2026-12-26T17:05:03.393Z",
+    "total_submissions": 286,
     "by_status": {
       "approved": 91,
       "rejected": 43,
       "withdrawn": 17,
-      "pending": 37,
+      "pending": 38,
       "superseded": 3,
       "legacy": 35,
       "discussion": 59
     },
     "data_sources": {
       "osi_api": 126,
-      "mail_clusters": 3459,
-      "rejected_withdrawn": 74,
+      "mail_clusters": 3460,
+      "rejected_withdrawn": 75,
       "license_text_files": 541,
       "minutes_files": 227,
       "vote_blocks_extracted": 609
     },
-    "enriched_at": "2026-12-22T00:05:08.786Z",
+    "enriched_at": "2026-12-26T17:07:22.307Z",
     "coverage": {
       "submissions_with_license_text": 143,
       "submissions_with_board_vote": 90,
@@ -37,14 +37,127 @@
     },
     "status_adjudication": {
       "schema_version": 1,
-      "applied_at": "2026-12-22T00:05:09.239Z",
-      "applied": 226,
+      "applied_at": "2026-12-26T17:07:26.399Z",
+      "applied": 227,
       "missing": 0,
       "invalid": 0,
       "manual_review_blocking": 0
     }
   },
   "submissions": [
+    {
+      "id": "formal-withdrawal-of-mitncr-1-0-submission",
+      "name": "Formal Withdrawal of MITNCR 1.0 Submission",
+      "aliases": [],
+      "spdx_id": "",
+      "status": "pending",
+      "source_status": "pending",
+      "rule_status": "pending",
+      "status_candidates": [
+        {
+          "status": "pending",
+          "source": "source-status",
+          "confidence": 0.6,
+          "evidence_ids": [
+            "curated_rwp"
+          ]
+        }
+      ],
+      "status_evidence": {
+        "osi_api": {
+          "present": false
+        },
+        "curated_rwp": {
+          "present": true,
+          "status": "pending",
+          "rejection_reason": null
+        },
+        "timeline_summary": {
+          "has_submission": false,
+          "has_withdrawal": false,
+          "has_board_decision": false,
+          "latest_event_date": "2026-12-22"
+        },
+        "board_vote": {
+          "present": false
+        }
+      },
+      "submitter": {
+        "name": "Hunluanzhizhu"
+      },
+      "participants": [
+        {
+          "name": "Hunluanzhizhu",
+          "role": "submitter",
+          "message_count": 1
+        }
+      ],
+      "license_texts": [],
+      "license_text_diffs": [],
+      "timeline": [
+        {
+          "date": "2026-12-22",
+          "type": "feedback",
+          "url": "https://lists.opensource.org/pipermail/license-review_lists.opensource.org/2026-December/006324.html",
+          "sender": "Hunluanzhizhu",
+          "snippet": "As stated in my earlier reply to Shuji Sado, I have already communicated my decision to withdraw MITNCR 1.0 from OSI license review. Since that statement may have been overlooked within the ongoing discussion, I would like to reiterate my withdrawal explicitly in a separate message. My original intention was to explore whether an independent, universally available AGPLv3 grant, combined with a conditional permissive grant, could satisfy the requirements for OSI approval as a whole. However, I recognize that I did not sufficiently examine the applicable approval criteria, relevant precedents, or the necessity of seeking separate approval for such a dual-licensing arrangement before submitting the proposal. I sincerely apologize for the additional review burden caused by my insufficient preparation. I should have conducted more thorough research and sought preliminary feedback before initiating a formal review. I am grateful to everyone who took the time to examine the proposal, identify its shortcomings, and offer constructive suggestions. Your feedback has helped me better understand the Open Source Definition, the purpose of the OSI approval process, and the challenges involved in designing reciprocal licensing mechanisms. For the avoidance of doubt, I hereby reaffirm the withdrawal of MITNCR 1.0 from consideration for OSI approval. No further review of this submission is requested. Once again, I sincerely apologize for the time and effort this submission has required, and I thank the community for its patience and valuable feedback.",
+          "subject": "[License-review] Formal Withdrawal of MITNCR 1.0 Submission",
+          "source": "license-review",
+          "position": "neutral",
+          "point": "As stated in my earlier reply to Shuji Sado, I have already\ncommunicated my decision to withdraw MITNCR 1.0 from OSI license\nreview. Since that statement may have been overlooked within the\nongoing discussion, I would like to reiterate my withdrawal explicitly\nin a separate message.\n\nMy original intention was to explore whether an independent,\nuniversally available AGPLv3 grant, combined with a conditional\npermissive grant, could satisfy the requirements for OSI approval as a\nwhole.\n\nHowever, I recognize that I did not sufficiently examine the\napplicable approval criteria, relevant precedents, or the necessity of\nseeking separate approval for such a dual-licensing arrangement before\nsubmitting the proposal.\n\nI sincerely apologize for the additional review burden caused by my\ninsufficient preparation. I should have conducted more thorough\nresearch and sought preliminary feedback before initiating a formal\nreview.\n\nI am grateful to everyone who took the time to examine the proposal,\nidentify its shortcomings, and offer constructive suggestions. Your\nfeedback has helped me better understand the Open Source Definition,\nthe purpose of the OSI approval process, and the challenges involved\nin designing reciprocal licensing mechanisms.\n\nFor the avoidance of doubt, I hereby reaffirm the withdrawal of MITNCR\n1.0 from consideration for OSI approval. No further review of this\nsubmission is requested.\n\nOnce again, I sincerely apologize for the time and effort this\nsubmission has required, and I thank the community for its patience\nand valuable feedback.",
+          "point_zh": null,
+          "sentiment": "neutral"
+        }
+      ],
+      "board_vote": null,
+      "rejection_reason": "",
+      "osi_api_data": null,
+      "stats": {
+        "total_messages": 1,
+        "date_range": [
+          "2026-12-22",
+          "2026-12-22"
+        ],
+        "duration_days": 0,
+        "unique_participants": [
+          "Hunluanzhizhu"
+        ]
+      },
+      "status_review": {
+        "schema_version": 1,
+        "reviewer": {
+          "type": "agent",
+          "name": "osi-status-adjudicator"
+        },
+        "final_status": "pending",
+        "confidence": 0.75,
+        "requires_manual_review": false,
+        "manual_review_reason": null,
+        "rationale": "[conservative fallback] contradictory/low-confidence LLM reading; kept rule status (pending). The submitter's message explicitly and formally reiterates withdrawal of MITNCR 1.0 from OSI license review in a dedicated separate post titled 'Formal Withdrawal of MITNCR 1.0 Submission'. This directly supports withdrawn; the curated pending status is stale.",
+        "evidence_refs": [
+          {
+            "evidence_id": "timeline:formal-withdrawal-of-mitncr-1-0-submission#0",
+            "supports": "withdrawn",
+            "quote": "Since that statement may have been overlooked within the ongoing discussion, I would like to reiterate my withdrawal explicitly in a separate message."
+          },
+          {
+            "evidence_id": "curated_rwp:formal-withdrawal-of-mitncr-1-0-submission",
+            "supports": "pending",
+            "quote": null
+          }
+        ],
+        "conflicts": [
+          {
+            "source": "curated_rwp",
+            "observed_status": "pending",
+            "explanation": "Curated entry lists pending, but the submitter's formal withdrawal message on the license-review list confirms withdrawal; the curated status appears stale."
+          }
+        ],
+        "input_hash": "sha256:54b17654906eafba5408ded543d10f6146892313bf60446a98f13d767b67bb31",
+        "prompt_version": "osi-status-adjudicator-v1",
+        "source_file": "batch-207-status-free-hash.out.jsonl"
+      }
+    },
     {
       "id": "ef-nitrogen-1-0",
       "name": "Ef-Nitrogen 1.0",
@@ -72,7 +185,7 @@
           "has_submission": true,
           "has_withdrawal": false,
           "has_board_decision": false,
-          "latest_event_date": "2026-12-21"
+          "latest_event_date": "2026-12-22"
         },
         "board_vote": {
           "present": false
@@ -83,12 +196,32 @@
       },
       "participants": [
         {
+          "name": "Pamela Chestek",
+          "role": "board_member",
+          "message_count": 2
+        },
+        {
+          "name": "McCoy Smith",
+          "role": "board_member",
+          "message_count": 2
+        },
+        {
           "name": "Canonique Licensing",
           "role": "submitter",
           "message_count": 1
         },
         {
-          "name": "Pamela Chestek",
+          "name": "Shuji Sado",
+          "role": "reviewer",
+          "message_count": 1
+        },
+        {
+          "name": "Nick Vidal",
+          "role": "reviewer",
+          "message_count": 1
+        },
+        {
+          "name": "Simon Phipps",
           "role": "board_member",
           "message_count": 1
         }
@@ -236,21 +369,103 @@
           "source": "license-review",
           "position": "neutral",
           "point": "I don't see a submission of EF-Carbon 1.0 or EF-Helium 1.0 in the\narchives - can anyone confirm whether they were received by the list?\n\nPam\n\nPamela S. Chestek\nChestek Legal\n4641 Post St.\nUnit 4316\nEl"
+        },
+        {
+          "date": "2026-12-22",
+          "type": "feedback",
+          "subject": "[License-review] Request for approval: EF-Nitrogen 1.0",
+          "url": "https://lists.opensource.org/pipermail/license-review_lists.opensource.org/2026-December/006319.html",
+          "sender": "McCoy Smith",
+          "snippet": "they aren't in the archives.",
+          "point_zh": "确认邮件列表归档中没有 EF-Carbon 1.0 和 EF-Helium 1.0 的提交记录。",
+          "sentiment": "neutral",
+          "source": "license-review",
+          "position": "neutral",
+          "point": "Confirms that the EF-Carbon 1.0 and EF-Helium 1.0 submissions do not appear in the mailing list archives."
+        },
+        {
+          "date": "2026-12-22",
+          "type": "feedback",
+          "subject": "[License-review] Request for approval: EF-Nitrogen 1.0",
+          "url": "https://lists.opensource.org/pipermail/license-review_lists.opensource.org/2026-December/006321.html",
+          "sender": "Shuji Sado",
+          "snippet": "Although the email addresses differ, the name given in both submissions is the same, so I assume that EF-Nitrogen and PMP-SBsSL were submitted by the same person. I have not received the submissions f",
+          "point_zh": null,
+          "sentiment": "neutral",
+          "source": "license-review",
+          "position": "neutral",
+          "point": "Although the email addresses differ, the name given in both submissions is\nthe same, so I assume that EF-Nitrogen and PMP-SBsSL were submitted by the\nsame person. I have not received the submissions f"
+        },
+        {
+          "date": "2026-12-22",
+          "type": "feedback",
+          "subject": "[License-review] Request for approval: EF-Nitrogen 1.0",
+          "url": "https://lists.opensource.org/pipermail/license-review_lists.opensource.org/2026-December/006323.html",
+          "sender": "Nick Vidal",
+          "snippet": "Besides EF-Nitrogen 1.0, it appears the submitter has sent various other licenses in sequence, including EF-Silicon 1.0, EF-Helium 1.0, EF-Carbon 1.0, in addition to PMP-SBsSL (as pointed out by Shuji",
+          "point_zh": null,
+          "sentiment": "neutral",
+          "source": "license-review",
+          "position": "neutral",
+          "point": "Besides EF-Nitrogen 1.0, it appears the submitter has sent various other\nlicenses in sequence, including EF-Silicon 1.0, EF-Helium 1.0, EF-Carbon\n1.0, in addition to PMP-SBsSL (as pointed out by Shuji"
+        },
+        {
+          "date": "2026-12-22",
+          "type": "feedback",
+          "subject": "[License-review] Request for approval: EF-Nitrogen 1.0",
+          "url": "https://lists.opensource.org/pipermail/license-review_lists.opensource.org/2026-December/006325.html",
+          "sender": "McCoy Smith",
+          "snippet": "Many of the other licenses return a 404 on Github. It's very difficult to discern the differences between all of these licenses (I haven't done the compare between them) or how they differ substantiv",
+          "point_zh": null,
+          "sentiment": "neutral",
+          "source": "license-review",
+          "position": "neutral",
+          "point": "Many of the other licenses return a 404 on Github.\n\nIt's very difficult to discern the differences between all of these\nlicenses (I haven't done the compare between them) or how they differ\nsubstantiv"
+        },
+        {
+          "date": "2026-12-22",
+          "type": "feedback",
+          "subject": "[License-review] Request for approval: EF-Nitrogen 1.0",
+          "url": "https://lists.opensource.org/pipermail/license-review_lists.opensource.org/2026-December/006326.html",
+          "sender": "Simon Phipps",
+          "snippet": "I suggest the submitter withdraw all submissions and send an overview of their project to license-discuss and not attempt review until the discussion has reached a point where that is appropriate. Si",
+          "point_zh": null,
+          "sentiment": "neutral",
+          "source": "license-review",
+          "position": "neutral",
+          "point": "I suggest the submitter withdraw all submissions and send an overview of\ntheir project to license-discuss and not attempt review until the\ndiscussion has reached a point where that is appropriate.\n\nSi"
+        },
+        {
+          "date": "2026-12-22",
+          "type": "feedback",
+          "subject": "[License-review] Request for approval: EF-Nitrogen 1.0",
+          "url": "https://lists.opensource.org/pipermail/license-review_lists.opensource.org/2026-December/006327.html",
+          "sender": "Pamela Chestek",
+          "snippet": "I suggest we defer discussion of any licenses until after the submitter has responded to the comments on PMP-SBsSL. It seems there may not be a human in the loop. Pam Pamela S. Chestek Chestek Legal",
+          "point_zh": null,
+          "sentiment": "neutral",
+          "source": "license-review",
+          "position": "neutral",
+          "point": "I suggest we defer discussion of any licenses until after the submitter\nhas responded to the comments on PMP-SBsSL. It seems there may not be a\nhuman in the loop.\n\nPam\n\nPamela S. Chestek\nChestek Legal"
         }
       ],
       "board_vote": null,
       "rejection_reason": "",
       "osi_api_data": null,
       "stats": {
-        "total_messages": 2,
+        "total_messages": 8,
         "date_range": [
           "2026-12-20",
-          "2026-12-21"
+          "2026-12-22"
         ],
-        "duration_days": 1,
+        "duration_days": 2,
         "unique_participants": [
           "Canonique Licensing",
-          "Pamela Chestek"
+          "Pamela Chestek",
+          "McCoy Smith",
+          "Shuji Sado",
+          "Nick Vidal",
+          "Simon Phipps"
         ]
       },
       "status_review": {
@@ -263,7 +478,7 @@
         "confidence": 0.9,
         "requires_manual_review": false,
         "manual_review_reason": null,
-        "rationale": "Evidence shows only a submission (2026-12-20) and early discussion (2026-12-21). No board decision, vote, withdrawal, or supersession evidence exists, so the review remains undecided. Pending is the faithful status.",
+        "rationale": "The review was submitted on 2026-12-20 and discussion followed, but there is no board decision, vote, approval, rejection, or withdrawal evidence. Suggestions by reviewers (e.g., Simon Phipps suggesting the submitter withdraw) are not an actual withdrawal by the submitter nor a board decision. No OSI API, curated RWP, or board vote evidence exists. Pending is the faithful terminal-free state.",
         "evidence_refs": [
           {
             "evidence_id": "timeline:ef-nitrogen-1-0#0",
@@ -271,15 +486,20 @@
             "quote": "I am submitting the Elemental Formation Nitrogen License, Version 1.0 (EF-Nitrogen 1.0), for review as a new license."
           },
           {
-            "evidence_id": "timeline:ef-nitrogen-1-0#1",
+            "evidence_id": "timeline:ef-nitrogen-1-0#6",
             "supports": "pending",
-            "quote": "I don't see a submission of EF-Carbon 1.0 or EF-Helium 1.0 in the archives - can anyone confirm whether they were received by the list?"
+            "quote": "I suggest the submitter withdraw all submissions and send an overview of their project to license-discuss and not attempt review until the discussion has reached a point where that is appropriate."
+          },
+          {
+            "evidence_id": "timeline:ef-nitrogen-1-0#7",
+            "supports": "pending",
+            "quote": "I suggest we defer discussion of any licenses until after the submitter has responded to the comments on PMP-SBsSL."
           }
         ],
         "conflicts": [],
-        "input_hash": "sha256:114a1833dba3e1c42de3adabe80c74513b528739a9c512491a3671bb81fec75b",
-        "prompt_version": "osi-status-adjudicator-v1",
-        "source_file": "batch-207-status-free-hash.out.jsonl"
+        "input_hash": "sha256:0a1314424aa6b9028879f9c8d5851f3719db8d213c7b2e9e08c0b61c5dec21a4",
+        "prompt_version": "osi-status-adjudicator-v2",
+        "source_file": "batch-001.out.jsonl"
       }
     },
     {
@@ -71116,7 +71336,7 @@
           "has_submission": true,
           "has_withdrawal": true,
           "has_board_decision": false,
-          "latest_event_date": "2026-12-21"
+          "latest_event_date": "2026-12-22"
         },
         "board_vote": {
           "present": false
@@ -71144,6 +71364,16 @@
         {
           "name": "Hunluanzhizhu",
           "role": "reviewer",
+          "message_count": 1
+        },
+        {
+          "name": "Moming Duan",
+          "role": "reviewer",
+          "message_count": 1
+        },
+        {
+          "name": "Carlo Piana",
+          "role": "board_member",
           "message_count": 1
         }
       ],
@@ -71231,23 +71461,51 @@
           "source": "license-review",
           "position": "support",
           "point": "Withdraws MITNCR 1.0 from OSI review, conceding that its objectives can be achieved through ordinary dual licensing with a customized permissive license, so a separate OSI-approved license is unnecessary; suggests possibly exploring a revision allowing redistribution under standard MIT."
+        },
+        {
+          "date": "2026-12-22",
+          "type": "feedback",
+          "subject": "[License-review] For Approval: MITNCR 1.0 (MIT No Claude - Reciprocity Edition)",
+          "url": "https://lists.opensource.org/pipermail/license-review_lists.opensource.org/2026-December/006320.html",
+          "sender": "Moming Duan",
+          "snippet": "Thanks for submitting this license. I think the AI community is gradually realizing how important a reciprocal model license is for open source AI. As Pam said, under the current OSD, a license that",
+          "point_zh": null,
+          "sentiment": "neutral",
+          "source": "license-review",
+          "position": "oppose",
+          "point": "Thanks for submitting this license. I think the AI community is gradually\nrealizing how important a reciprocal model license is for open source AI.\n\nAs Pam said, under the current OSD, a license that "
+        },
+        {
+          "date": "2026-12-22",
+          "type": "feedback",
+          "subject": "[License-review] For Approval: MITNCR 1.0 (MIT No Claude - Reciprocity Edition)",
+          "url": "https://lists.opensource.org/pipermail/license-review_lists.opensource.org/2026-December/006322.html",
+          "sender": "Carlo Piana",
+          "snippet": "I have read about it on Linkedin and already opined it's not Open Source. I even wonder WHY they have even submitted it in the first place, as it's clearly a violation of OSD#5. The provided rational",
+          "point_zh": null,
+          "sentiment": "neutral",
+          "source": "license-review",
+          "position": "oppose",
+          "point": "I have read about it on Linkedin and already opined it's not Open Source.\n\nI even wonder WHY they have even submitted it in the first place, as it's clearly a violation of OSD#5. The provided rational"
         }
       ],
       "board_vote": null,
       "rejection_reason": "",
       "osi_api_data": null,
       "stats": {
-        "total_messages": 4,
+        "total_messages": 6,
         "date_range": [
           "2026-12-21",
-          "2026-12-21"
+          "2026-12-22"
         ],
-        "duration_days": 0,
+        "duration_days": 1,
         "unique_participants": [
           "朱义和",
           "Shuji Sado",
           "Pamela Chestek",
-          "Hunluanzhizhu"
+          "Hunluanzhizhu",
+          "Moming Duan",
+          "Carlo Piana"
         ]
       },
       "status_review": {
@@ -71260,7 +71518,7 @@
         "confidence": 0.75,
         "requires_manual_review": false,
         "manual_review_reason": null,
-        "rationale": "[conservative fallback] contradictory/low-confidence LLM reading; kept rule status (withdrawn). The submitter explicitly withdrew MITNCR 1.0 from OSI review on the license-review list, conceding its objectives could be achieved via ordinary dual licensing. The curated RWP entry still shows pending, but the direct withdrawal message from the submitter is authoritative for withdrawal.",
+        "rationale": "[conservative fallback] contradictory/low-confidence LLM reading; kept rule status (withdrawn). The submitter explicitly withdrew MITNCR 1.0 from OSI review on the license-review list, and reiterated the withdrawal formally in a separate message. The curated pending status is stale; timeline evidence of withdrawal is authoritative for this submission's review status.",
         "evidence_refs": [
           {
             "evidence_id": "timeline:mitncr-1-0#3",
@@ -71270,22 +71528,17 @@
           {
             "evidence_id": "curated_rwp:mitncr-1-0",
             "supports": "pending",
-            "quote": "curated_rwp entry status: pending"
-          },
-          {
-            "evidence_id": "timeline:mitncr-1-0#0",
-            "supports": "pending",
-            "quote": "Submitting MITNCR 1.0 (MIT No Claude - Reciprocity Edition) for OSI approval as a new license"
+            "quote": null
           }
         ],
         "conflicts": [
           {
             "source": "curated_rwp",
             "observed_status": "pending",
-            "explanation": "Curated RWP shows pending, but a direct withdrawal message from the submitter on license-review supersedes it."
+            "explanation": "Curated entry lists pending despite explicit submitter withdrawal on the license-review list; curated status appears stale."
           }
         ],
-        "input_hash": "sha256:a5f0db4bc4a8eec96119137d6e25836e60e29f6a166901aca5a267ba31641589",
+        "input_hash": "sha256:4183f904d93e1cfd9ca992c195ecc0db2a8a708e01604fcf5bdea3c65dba3016",
         "prompt_version": "osi-status-adjudicator-v1",
         "source_file": "batch-207-status-free-hash.out.jsonl"
       }
