@@ -27,6 +27,7 @@ export function sentimentLabel(sentiment: string | undefined | null, t: (key: st
 const ROLE_CLASS: Record<string, string> = {
   submitter: "bg-emerald-100 text-emerald-700 dark:bg-emerald-900/40 dark:text-emerald-300",
   board_member: "bg-sky-100 text-sky-700 dark:bg-sky-900/40 dark:text-sky-300",
+  community_manager: "bg-amber-100 text-amber-800 dark:bg-amber-900/40 dark:text-amber-300",
   reviewer: "bg-zinc-100 text-zinc-600 dark:bg-zinc-800 dark:text-zinc-300",
   participant: "bg-zinc-50 text-zinc-400 dark:bg-zinc-800/60",
 };

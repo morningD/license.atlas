@@ -110,7 +110,7 @@ export interface TrackerTimelineEvent {
 
 export interface TrackerParticipant {
   name: string;
-  role: "submitter" | "board_member" | "reviewer" | "participant";
+  role: "submitter" | "board_member" | "community_manager" | "reviewer" | "participant";
   message_count: number;
   affiliation?: string;
 }
