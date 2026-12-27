@@ -1,8 +1,8 @@
 {
   "_meta": {
-    "source_hash": "797e6d14a11af005",
-    "index_schema_version": 5,
-    "generated_at": "2026-12-27T02:55:43.297Z",
+    "source_hash": "ab7e77d11be9ec34",
+    "index_schema_version": 6,
+    "generated_at": "2026-12-27T03:09:21.330Z",
     "total_submissions": 285,
     "by_status": {
       "approved": 91,
@@ -102,8 +102,8 @@
       "sender": "Shuji Sado",
       "subject": "[License-review] Request for approval: PMP-SBsSL 1.1",
       "sentiment": "neutral",
-      "point": "Looking more closely at this license, despite its name, the non-endorsement\nclause appears to be its only distinctly BSD-like element. I can certainly\nunderstand Richard-san's concern about the name.\n",
-      "point_zh": ""
+      "point": "Identifies provisions drawn from Apache, MIT, Creative Commons, BSD and GPL licenses. Warns that combining them without accounting for their original contexts may introduce ambiguities.",
+      "point_zh": "指出条款分别借鉴了 Apache、MIT、Creative Commons、BSD 和 GPL，并提醒脱离原有语境拼接这些条款可能引入歧义。"
     }
   },
   "aidl-1-0-1-0": {
@@ -630,8 +630,8 @@
       "sender": "Barksdale, Marvin",
       "subject": "[License-review] Request for approval of the resubmitted new \"MGB 1.0\"",
       "sentiment": "neutral",
-      "point": "Continued thanks for the notes, suggestions, and discussion. Many of the notes added perspective to concerns via suggestions that I believe we will be able to implement through a resubmitted license, ",
-      "point_zh": ""
+      "point": "Explains that MGB 1.0 intends to limit its patent grant to claims embodied in the licensed software, rather than reserving claims against that software. Plans to address feedback in a resubmission.",
+      "point_zh": "说明 MGB 1.0 的专利授权旨在限于获许可软件所体现的权利要求，而非保留针对该软件主张专利权的空间，并计划在重新提交时处理反馈。"
     }
   },
   "of-the-resubmitted-new-mgb-1-0-license": {
@@ -1570,8 +1570,8 @@
       "sender": "Clark C. Evans",
       "subject": "[License-review] For Approval - \"Forget Me Not\"",
       "sentiment": "neutral",
-      "point": "This _miscellaneous_ license is intended to be a short, reusable,\npermissive license requiring commensurate attribution for applications\nhaving user interfaces that display attributions or copyright n",
-      "point_zh": ""
+      "point": "Proposes an MIT-derived license requiring commensurate credit when a user interface already displays attribution or legal notices. Seeks a reusable permissive license compatible with GPLv3 section 7(b).",
+      "point_zh": "提出一份源自 MIT 的许可证，要求已显示署名或法律声明的界面给予相称署名，目标是可复用并与 GPLv3 第 7(b) 条兼容。"
     }
   },
   "chicken-dance-license": {
@@ -1662,8 +1662,8 @@
       "sender": "Joel Rees",
       "subject": "For approval, by license steward, a license recognizing public domain derivation",
       "sentiment": "neutral",
-      "point": "I am using this license in distributing an implementation of FORTH\nderived mostly from the public domain fig-FORTH models.\n\nThe repository is at\n\nhttp://bif-c.svn.sourceforge.net/viewvc/bif-c/\n\nBecaus",
-      "point_zh": ""
+      "point": "Proposes a permissive license for a FORTH implementation that requires retaining existing notices and clarifies that claims of authorship do not extend to material derived from the public domain.",
+      "point_zh": "为一个 FORTH 实现提出宽松许可证，要求保留既有声明，并说明作者权利主张不延伸至源自公有领域的材料。"
     }
   },
   "tva-open-source-license": {
@@ -1892,8 +1892,8 @@
       "sender": "Brendan Scott",
       "subject": "Request For Approval:  Iggy Wanna Licence - Legal Analysis",
       "sentiment": "neutral",
-      "point": "Re: Request for Approval of Iggy Wanna Licence - Legal Analysis\n\nThis email contains the available legal analysis of the Iggy Wanna licence as foreshadowed in the email requesting approval of the lice",
-      "point_zh": ""
+      "point": "Shares a legal analysis comparing Iggy Wanna Licence with Sleepycat, including its requirement that accompanying software use an OSI-approved license.",
+      "point_zh": "分享 Iggy Wanna Licence 与 Sleepycat 的法律对比分析，其中包括附带软件必须采用 OSI 批准许可证的要求。"
     }
   },
   "anonymous-hero-public-license": {
@@ -4334,7 +4334,7 @@
       "date": "2026-12-22",
       "type": "withdrawal",
       "source": "license-review",
-      "sender": "Hunluanzhizhu",
+      "sender": "朱义和",
       "subject": "[License-review] Formal Withdrawal of MITNCR 1.0 Submission",
       "sentiment": "neutral",
       "point": "Reaffirms the withdrawal of MITNCR 1.0 from OSI approval and requests that the review end. Acknowledges that the proposal was submitted before adequately examining the approval criteria and whether the dual license needed separate approval.",
@@ -7208,7 +7208,7 @@
       "sender": "Luciano Girotti",
       "subject": "[License-review] Submission of Forever Free & Open License (FFOL) for OSI Approval",
       "sentiment": "neutral",
-      "point": "An HTML attachment was scrubbed...",
+      "point": "",
       "point_zh": ""
     }
   },
@@ -7256,7 +7256,7 @@
       "sender": "Luciano Girotti",
       "subject": "[License-review] Submission of Forever Free & Open License (FFOL) for OSI Approval",
       "sentiment": "neutral",
-      "point": "An HTML attachment was scrubbed...",
+      "point": "",
       "point_zh": ""
     }
   },
@@ -14258,7 +14258,7 @@
       "sender": "Michael St . Hippolyte",
       "subject": "License Submission",
       "sentiment": "neutral",
-      "point": " Greetings, I would like to submit a license for approval on behalf of bentodev.org, a community of developers implementing a new non-proprietary web development language called Be",
+      "point": "",
       "point_zh": ""
     }
   },
@@ -14450,7 +14450,7 @@
       "sender": "Chris Zumbrunn",
       "subject": "Copyback license (for discussion)",
       "sentiment": "neutral",
-      "point": " Since I posted an earlier draft of the Copyback license, I've incorporated feedback, improved the language of the license to avoid using the same words with different meaning and ",
+      "point": "",
       "point_zh": ""
     }
   },
@@ -14642,7 +14642,7 @@
       "sender": "Charles W. Swiger",
       "subject": "ENRL, was: For approval: ENCUL",
       "sentiment": "neutral",
-      "point": " Based on the feedback I've received, here is an updated version. HTML version is available at http://www.pkix.net/~chuck/Licenses/ENRL.html. /* * Expiring No-Resale License, Versi",
+      "point": "",
       "point_zh": ""
     }
   },
@@ -14835,7 +14835,7 @@
       "sender": "Staff di Filosofiateoretica.it",
       "subject": "For Approval: HAL, Hermes Attribution License (revisited)",
       "sentiment": "neutral",
-      "point": " Thank you for your suggests, we have a problem with OSL because it seems not to consider totally the content of the products developed: our software (and so many others) will be d",
+      "point": "",
       "point_zh": ""
     }
   },
@@ -14883,7 +14883,7 @@
       "sender": "Forrest J. Cavalier III",
       "subject": "New license: Integrity Open Source License",
       "sentiment": "neutral",
-      "point": " Of the popular OSD compliant licenses, I like the MIT style license, but I wanted something that goes a little bit further in protecting the author's name and integrity of origina",
+      "point": "",
       "point_zh": ""
     }
   },
@@ -15270,7 +15270,7 @@
       "sender": "Bernhard Fastenrath",
       "subject": "for discussion: Mixed Pickles License 1.0",
       "sentiment": "neutral",
-      "point": " Rational: This license tries to make it easy to distribute source trees based on different open source licensing schemes. Since the number of receivers of such a source tree who n",
+      "point": "",
       "point_zh": ""
     }
   },
@@ -15848,7 +15848,7 @@
       "sender": "mirabilos {Thorsten Glaser}",
       "subject": "Q: Comments on this draft",
       "sentiment": "neutral",
-      "point": " Hello, I would like to hear any comments on this draft which I have reworked several times in order to remove flaws I could find. Purpose: - small (2k, not 24k) - similar to LGPL ",
+      "point": "",
       "point_zh": ""
     }
   },

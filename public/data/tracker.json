@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-27T02:54:07.025Z",
+    "generated_at": "2026-12-27T03:07:46.313Z",
     "total_submissions": 285,
     "by_status": {
       "approved": 91,
@@ -19,7 +19,7 @@
       "minutes_files": 227,
       "vote_blocks_extracted": 609
     },
-    "enriched_at": "2026-12-27T02:55:43.297Z",
+    "enriched_at": "2026-12-27T03:09:21.330Z",
     "coverage": {
       "submissions_with_license_text": 143,
       "submissions_with_board_vote": 90,
@@ -37,7 +37,7 @@
     },
     "status_adjudication": {
       "schema_version": 1,
-      "applied_at": "2026-12-27T02:55:49.229Z",
+      "applied_at": "2026-12-27T03:09:31.677Z",
       "applied": 226,
       "missing": 0,
       "invalid": 0,
@@ -234,11 +234,11 @@
           "url": "https://lists.opensource.org/pipermail/license-review_lists.opensource.org/2026-December/006313.html",
           "sender": "Canonique Licensing",
           "snippet": "I am submitting the Elemental Formation Nitrogen License, Version 1.0 (EF-Nitrogen 1.0), for review as a new license. Submitter: Maximilian Wolff, for Canonique, the license steward of the Elemental",
-          "point_zh": null,
+          "point_zh": "提交 EF-Nitrogen 1.0 供 OSI 审查。该文件级弱 copyleft 许可证要求提供修改和新增文件的源代码，修改版通过网络提供时也会触发该义务。",
           "sentiment": "neutral",
           "source": "license-review",
           "position": "oppose",
-          "point": "I am submitting the Elemental Formation Nitrogen License, Version 1.0\n(EF-Nitrogen 1.0), for review as a new license.\n\nSubmitter: Maximilian Wolff, for Canonique, the license steward of the\nElemental ",
+          "point": "Submits EF-Nitrogen 1.0 for OSI review as a file-level weak copyleft license. Its source-sharing requirements apply to changed and added files, including when a modified version is made available over a network.",
           "text_ids": [
             "ef-nitrogen-1-0--license-review-request-for-approval-ef-nitrogen-10-part-2-54--549768bba7",
             "ef-nitrogen-1-0--request-for-approval-ef-nitrogen-10txt--dafffc3484"
@@ -365,12 +365,12 @@
         "confidence": 0.85,
         "requires_manual_review": false,
         "manual_review_reason": null,
-        "rationale": "The review thread shows a submission followed only by discussion feedback (questions, moderation issues, and a personal suggestion to withdraw). There is no withdrawal by the submitter, no board decision, no vote, and no API/curated evidence of a terminal outcome. Although Simon Phipps suggested withdrawing, that was advice, not an actual withdrawal. The safe faithful status is pending.",
+        "rationale": "The evidence shows a submission (2026-12-20) followed by discussion, questions, and a personal recommendation from Simon Phipps to withdraw, but no actual withdrawal by the submitter, no board vote, and no board decision. Despite skepticism in the thread, no rejection or approval is recorded. Pending is the faithful status; a recommendation to withdraw is not a withdrawal.",
         "evidence_refs": [
           {
             "evidence_id": "timeline:ef-nitrogen-1-0#0",
             "supports": "pending",
-            "quote": "I am submitting the Elemental Formation Nitrogen License, Version 1.0 (EF-Nitrogen 1.0), for review as a new license."
+            "quote": "Submits EF-Nitrogen 1.0 for OSI review as a file-level weak copyleft license."
           },
           {
             "evidence_id": "timeline:ef-nitrogen-1-0#6",
@@ -383,8 +383,14 @@
             "quote": "Recommends deferring discussion of the licenses until the submitter responds to the PMP-SBsSL feedback"
           }
         ],
-        "conflicts": [],
-        "input_hash": "sha256:3ef45128ced62d01de2bca364aeb1b12a175971ed559f2fbc81f94a2ef4502ea",
+        "conflicts": [
+          {
+            "source": "timeline:ef-nitrogen-1-0#6",
+            "observed_status": "withdrawal recommended",
+            "explanation": "A reviewer personally recommended withdrawal, but no submitter withdrawal is recorded in the timeline (has_withdrawal=false), so this does not support a terminal withdrawn status."
+          }
+        ],
+        "input_hash": "sha256:77f73b3b089be4377658ed53b3445bfad8e8c6e178bf0f6d6bf2dc174f305186",
         "prompt_version": "osi-status-adjudicator-v2",
         "source_file": "batch-001.out.jsonl"
       }
@@ -598,11 +604,11 @@
           "url": "https://lists.opensource.org/pipermail/license-review_lists.opensource.org/2026-December/006303.html",
           "sender": "Shuji Sado",
           "snippet": "Since moral rights have come up, let me briefly add an Asian perspective. As I have often pointed out, my position is that under Japanese copyright law, moral rights can neither be waived nor assigne",
-          "point_zh": null,
+          "point_zh": "指出日本版权法下作者不能放弃或转让精神权利，软件源代码也适用，并提到韩国和台湾有相近的原则。",
           "sentiment": "neutral",
           "source": "license-review",
           "position": "neutral",
-          "point": "Since moral rights have come up, let me briefly add an Asian perspective.\n\nAs I have often pointed out, my position is that under Japanese copyright\nlaw, moral rights can neither be waived nor assigne"
+          "point": "Notes that Japanese copyright law does not allow authors to waive or assign moral rights, including for software source code, and points to similar principles in South Korea and Taiwan."
         },
         {
           "date": "2026-12-17",
@@ -611,11 +617,11 @@
           "url": "https://lists.opensource.org/pipermail/license-review_lists.opensource.org/2026-December/006304.html",
           "sender": "Pamela Chestek",
           "snippet": "While in some countries they are not assignable or waivable, are the licensable, as this license does? Is there any reason that there shouldn't be a license provision that waives them where possible?",
-          "point_zh": null,
-          "sentiment": "neutral",
+          "point_zh": "询问在精神权利不可转让或放弃的地区能否授权他人行使，以及仅在法律允许时适用的放弃条款会否在其他地区造成问题。",
+          "sentiment": "question",
           "source": "license-review",
           "position": "neutral",
-          "point": "While in some countries they are not assignable or waivable, are the\nlicensable, as this license does? Is there any reason that there\nshouldn't be a license provision that waives them where possible? "
+          "point": "Asks whether authors can license moral rights where they cannot assign or waive them, and whether a waiver limited to jurisdictions that allow it causes any harm elsewhere."
         },
         {
           "date": "2026-12-17",
@@ -624,11 +630,11 @@
           "url": "https://lists.opensource.org/pipermail/license-review_lists.opensource.org/2026-December/006305.html",
           "sender": "Rob Landley",
           "snippet": "I suspect the analogous concept in the USA is plagiarism, which is not a question of copyright. You can plagiarize public domain material, and get expelled from university for it. Presenting someone e",
-          "point_zh": null,
+          "point_zh": "以美国的剽窃问题类比署名，并指出版权许可证无法改变作品原作者的身份。",
           "sentiment": "neutral",
           "source": "license-review",
           "position": "question",
-          "point": "I suspect the analogous concept in the USA is plagiarism, which is not a\nquestion of copyright. You can plagiarize public domain material, and\nget expelled from university for it. Presenting someone e"
+          "point": "Compares attribution to plagiarism in the United States and argues that a copyright license cannot change the identity of a work’s original author."
         },
         {
           "date": "2026-12-17",
@@ -637,11 +643,11 @@
           "url": "https://lists.opensource.org/pipermail/license-review_lists.opensource.org/2026-December/006306.html",
           "sender": "McCoy Smith",
           "snippet": "I agree with Richard. This should not be called a \"BSD-style\" license as its terms and conditions aren't really anywhere near the format or scope of the Ts&Cs of BSD (I assume 3-clause, as this one ha",
-          "point_zh": null,
+          "point_zh": "认为该许可证条款与 BSD 差异显著，建议采用更简短且不含管理方品牌的名称，并质疑降低许可证可复用性的品牌绑定措辞。",
           "sentiment": "neutral",
           "source": "license-review",
           "position": "support",
-          "point": "I agree with Richard. This should not be called a \"BSD-style\" license as\nits terms and conditions aren't really anywhere near the format or scope\nof the Ts&Cs of BSD (I assume 3-clause, as this one ha"
+          "point": "Argues that the license differs substantially from BSD and recommends a shorter name without the steward’s brand. Also questions brand-specific language that makes a license harder to reuse."
         },
         {
           "date": "2026-12-17",
@@ -650,11 +656,11 @@
           "url": "https://lists.opensource.org/pipermail/license-review_lists.opensource.org/2026-December/006307.html",
           "sender": "McCoy Smith",
           "snippet": "TBH I think there is one purpose for the distinguishing, as it allows distribution in either form (a feature also in BSD), but there is a problem with the drafting here that might (or likely does) mak",
-          "point_zh": null,
-          "sentiment": "neutral",
+          "point_zh": "认为「软件」的定义明确允许以目标代码形式按该许可证分发，因此违反 OSD 第 2 条，并将其与 BSD 式的下游再分发区分开。",
+          "sentiment": "oppose",
           "source": "license-review",
           "position": "oppose",
-          "point": "TBH I think there is one purpose for the distinguishing, as it allows\ndistribution in either form (a feature also in BSD), but there is a\nproblem with the drafting here that might (or likely does) mak"
+          "point": "Argues that the definition of Software expressly allows distribution under the license in object-code form and therefore fails OSD 2, distinguishing it from BSD-style downstream redistribution."
         },
         {
           "date": "2026-12-17",
@@ -663,11 +669,11 @@
           "url": "https://lists.opensource.org/pipermail/license-review_lists.opensource.org/2026-December/006308.html",
           "sender": "Richard Fontana",
           "snippet": "I think I may be misunderstanding your point, but I would not read any of the classical BSD licenses as not \"allow[ing] for the software to be licensed in Object code form under their terms\". I believ",
-          "point_zh": null,
+          "point_zh": "指出 BSD 条款也可用于二进制文件，认为 OSD 第 2 条关注实际分发时是否提供源代码，而非要求许可证包含特定条款。",
           "sentiment": "neutral",
           "source": "license-review",
           "position": "neutral",
-          "point": "I think I may be misunderstanding your point, but I would not read any\nof the classical BSD licenses as not \"allow[ing] for the software to\nbe licensed in Object code form under their terms\". I believ"
+          "point": "Notes that BSD terms can cover binaries and argues that OSD 2 concerns whether source code is made available in actual distribution, rather than requiring a particular license clause."
         },
         {
           "date": "2026-12-17",
@@ -676,11 +682,11 @@
           "url": "https://lists.opensource.org/pipermail/license-review_lists.opensource.org/2026-December/006309.html",
           "sender": "McCoy Smith",
           "snippet": "It's a bit of a subtle difference. BSD, by it's terms, doesn't specify that you may use it for object/binary distribution (clause 2 imposes other conditions on binary distribution, but does not say t",
-          "point_zh": null,
-          "sentiment": "neutral",
+          "point_zh": "区分 BSD 对仅分发二进制的默许与 PMP-SBsSL 明确提供的目标代码选项，认为后者违反 OSD 第 2 条，建议删去「软件」定义中的源码和目标代码之分。",
+          "sentiment": "oppose",
           "source": "license-review",
           "position": "oppose",
-          "point": "It's a bit of a subtle difference.\n\nBSD, by it's terms, doesn't specify that you may use it for\nobject/binary distribution (clause 2 imposes other conditions on binary\ndistribution, but does not say t"
+          "point": "Distinguishes BSD’s silence about binary-only licensing from PMP-SBsSL’s express object-code option, which in his view fails OSD 2. Proposes removing the source/object distinction from the Software definition."
         },
         {
           "date": "2026-12-18",
@@ -689,11 +695,11 @@
           "url": "https://lists.opensource.org/pipermail/license-review_lists.opensource.org/2026-December/006310.html",
           "sender": "Shuji Sado",
           "snippet": "Under Japanese law, my understanding is that moral rights themselves cannot be licensed, but an author can consent to particular uses of a work or agree not to exercise their moral rights. Take the M",
-          "point_zh": null,
+          "point_zh": "解释日本作者虽不能许可他人行使精神权利，但可以同意特定用途或约定不主张相关权利，并质疑另行授权他人行使是否必要。",
           "sentiment": "neutral",
           "source": "license-review",
           "position": "support",
-          "point": "Under Japanese law, my understanding is that moral rights themselves cannot\nbe licensed, but an author can consent to particular uses of a work or\nagree not to exercise their moral rights.\n\nTake the M"
+          "point": "Explains that Japanese authors can consent to particular uses or agree not to assert moral rights even though those rights cannot be licensed. Questions the need for a provision authorizing others to exercise them."
         },
         {
           "date": "2026-12-18",
@@ -702,11 +708,11 @@
           "url": "https://lists.opensource.org/pipermail/license-review_lists.opensource.org/2026-December/006311.html",
           "sender": "Pamela Chestek",
           "snippet": "Why do you say the BSD doesn't contemplate being used for binary form? \"Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following condi",
-          "point_zh": null,
+          "point_zh": "认为 BSD 授权涵盖二进制使用，OSD 第 2 条关注实际分发时是否提供源代码；草案中目标代码的定义并未排除提供源代码。",
           "sentiment": "neutral",
           "source": "license-review",
           "position": "neutral",
-          "point": "Why do you say the BSD doesn't contemplate being used for binary form?\n\"Redistribution and use in source and binary forms, with or without\nmodification, are permitted provided that the following condi"
+          "point": "Reads the BSD grant as covering binary use and argues that source availability is a matter of actual distribution under OSD 2. The draft’s definition of object code does not rule out providing source."
         },
         {
           "date": "2026-12-19",
@@ -715,11 +721,11 @@
           "url": "https://lists.opensource.org/pipermail/license-review_lists.opensource.org/2026-December/006312.html",
           "sender": "Shuji Sado",
           "snippet": "Looking more closely at this license, despite its name, the non-endorsement clause appears to be its only distinctly BSD-like element. I can certainly understand Richard-san's concern about the name.",
-          "point_zh": null,
+          "point_zh": "指出条款分别借鉴了 Apache、MIT、Creative Commons、BSD 和 GPL，并提醒脱离原有语境拼接这些条款可能引入歧义。",
           "sentiment": "neutral",
           "source": "license-review",
           "position": "oppose",
-          "point": "Looking more closely at this license, despite its name, the non-endorsement\nclause appears to be its only distinctly BSD-like element. I can certainly\nunderstand Richard-san's concern about the name.\n"
+          "point": "Identifies provisions drawn from Apache, MIT, Creative Commons, BSD and GPL licenses. Warns that combining them without accounting for their original contexts may introduce ambiguities."
         }
       ],
       "board_vote": null,
@@ -753,7 +759,7 @@
         "confidence": 0.85,
         "requires_manual_review": false,
         "manual_review_reason": null,
-        "rationale": "The review was submitted 2026-12-15 and the thread contains only discussion/feedback with no withdrawal, board vote, or decision; no OSI API or curated approval/rejection record exists. No terminal status is supported, so the safe faithful state is pending.",
+        "rationale": "A submission on 2026-12-15 followed by active technical debate (including OSD 2 concerns raised by McCoy Smith), but no board vote, decision, withdrawal, or later superseding submission appears in the evidence. Opposition in discussion is not a rejection; the review remains undecided.",
         "evidence_refs": [
           {
             "evidence_id": "timeline:pmp-sbssl-1-1#0",
@@ -761,15 +767,20 @@
             "quote": "Submits the Progmasoft Public Simplified BSD-style Source License 1.1 ... for OSI review"
           },
           {
+            "evidence_id": "timeline:pmp-sbssl-1-1#11",
+            "supports": "pending",
+            "quote": "Argues that the definition of Software expressly allows distribution under the license in object-code form and therefore fails OSD 2"
+          },
+          {
             "evidence_id": "timeline:pmp-sbssl-1-1#16",
             "supports": "pending",
-            "quote": "Looking more closely at this license, despite its name, the non-endorsement clause appears to be its only distinctly BSD-like element."
+            "quote": "Warns that combining them without accounting for their original contexts may introduce ambiguities."
           }
         ],
         "conflicts": [],
-        "input_hash": "sha256:f49322eb42f94fd8102f686868b210b37aa9052efcae6e94688126e0d98b3c30",
-        "prompt_version": "osi-status-adjudicator-v1",
-        "source_file": "batch-207-status-free-hash.out.jsonl"
+        "input_hash": "sha256:63a662e0bf5016a8f99bcd99d17a5fc8db822687cda923a8542570ac235842a8",
+        "prompt_version": "osi-status-adjudicator-v2",
+        "source_file": "batch-001.out.jsonl"
       }
     },
     {
@@ -7758,11 +7769,11 @@
           "url": "https://lists.opensource.org/pipermail/license-review_lists.opensource.org/2025-February/005697.html",
           "sender": "Barksdale, Marvin",
           "snippet": "Continued thanks for the notes, suggestions, and discussion. Many of the notes added perspective to concerns via suggestions that I believe we will be able to implement through a resubmitted license,",
-          "point_zh": null,
+          "point_zh": "说明 MGB 1.0 的专利授权旨在限于获许可软件所体现的权利要求，而非保留针对该软件主张专利权的空间，并计划在重新提交时处理反馈。",
           "sentiment": "neutral",
           "source": "license-review",
           "position": "oppose",
-          "point": "Continued thanks for the notes, suggestions, and discussion. Many of the notes added perspective to concerns via suggestions that I believe we will be able to implement through a resubmitted license, "
+          "point": "Explains that MGB 1.0 intends to limit its patent grant to claims embodied in the licensed software, rather than reserving claims against that software. Plans to address feedback in a resubmission."
         }
       ],
       "board_vote": null,
@@ -7786,21 +7797,27 @@
           "name": "osi-status-adjudicator"
         },
         "final_status": "pending",
-        "confidence": 0.85,
+        "confidence": 0.8,
         "requires_manual_review": false,
         "manual_review_reason": null,
-        "rationale": "The only available evidence is the 2025-02-27 license-review submission request for the resubmitted 'MGB 1.0', in which the submitter acknowledges discussion and suggests changes would be implemented via a resubmitted license. There is no OSI API record, no curated review data, no board vote, no board decision, and no withdrawal in the timeline. Nothing supports a terminal status (approved, rejected, withdrawn, superseded, or legacy), and no contradictory evidence exists. Per the conservative fallback, the review remains pending: the submission is under discussion with no final decision recorded.",
+        "rationale": "Only one event is available: a submission-thread message (2025-02-27) indicating the submitter planned a resubmission addressing feedback. No board decision, withdrawal, or confirmation of an actual later resubmission replacing this review is present in the evidence, so neither pending-after-decision nor superseded is supported; pending is the safe fallback.",
         "evidence_refs": [
           {
             "evidence_id": "timeline:of-the-resubmitted-new-mgb-1-0#0",
             "supports": "pending",
-            "quote": "Continued thanks for the notes, suggestions, and discussion. Many of the notes added perspective to concerns via suggestions that I believe we will be able to implement through a resubmitted license,"
+            "quote": "Plans to address feedback in a resubmission."
           }
         ],
-        "conflicts": [],
-        "input_hash": "sha256:40efc2ed5dd72d712ac4b6c977e57bb969bdace33a0e027464f48b16ff3e42cf",
-        "prompt_version": "osi-status-adjudicator-v1",
-        "source_file": "batch-207-status-free-hash.out.jsonl"
+        "conflicts": [
+          {
+            "source": "timeline:of-the-resubmitted-new-mgb-1-0#0",
+            "observed_status": "possible supersession",
+            "explanation": "The submitter mentions planning a resubmission, but the evidence contains no later submission record that would establish this review was superseded."
+          }
+        ],
+        "input_hash": "sha256:1430b35740892039a2c9a0accc93e1f4867af2839413e2130493d5fc0826145e",
+        "prompt_version": "osi-status-adjudicator-v2",
+        "source_file": "batch-001.out.jsonl"
       }
     },
     {
@@ -28557,11 +28574,11 @@
           "url": "https://lists.opensource.org/pipermail/license-review_lists.opensource.org/2012-January/001406.html",
           "sender": "Clark C. Evans",
           "snippet": "This _miscellaneous_ license is intended to be a short, reusable, permissive license requiring commensurate attribution for applications having user interfaces that display attributions or copyright n",
-          "point_zh": null,
+          "point_zh": "提出一份源自 MIT 的许可证，要求已显示署名或法律声明的界面给予相称署名，目标是可复用并与 GPLv3 第 7(b) 条兼容。",
           "sentiment": "neutral",
           "source": "license-review",
           "position": "neutral",
-          "point": "This _miscellaneous_ license is intended to be a short, reusable,\npermissive license requiring commensurate attribution for applications\nhaving user interfaces that display attributions or copyright n"
+          "point": "Proposes an MIT-derived license requiring commensurate credit when a user interface already displays attribution or legal notices. Seeks a reusable permissive license compatible with GPLv3 section 7(b)."
         }
       ],
       "board_vote": null,
@@ -28585,21 +28602,21 @@
           "name": "osi-status-adjudicator"
         },
         "final_status": "pending",
-        "confidence": 0.85,
+        "confidence": 0.78,
         "requires_manual_review": false,
         "manual_review_reason": null,
-        "rationale": "Only a 2012 submission email exists; no board decision, withdrawal, approval, or supersession evidence is present. Fallback to pending is the faithful state.",
+        "rationale": "The only evidence is the 2012-01-21 submission post; no discussion outcome, board vote, decision, withdrawal, or OSI API/curated-list evidence is present. Although the thread is old, absence of decision evidence means a terminal status (including legacy, which requires approval evidence) is unsupported; pending is the conservative fallback.",
         "evidence_refs": [
           {
             "evidence_id": "timeline:forget-me-not#0",
             "supports": "pending",
-            "quote": "[License-review] For Approval - \"Forget Me Not\""
+            "quote": "Proposes an MIT-derived license requiring commensurate credit ... Seeks a reusable permissive license compatible with GPLv3 section 7(b)."
           }
         ],
         "conflicts": [],
-        "input_hash": "sha256:915d0df09c41cc1f1ee08c8e2369e2bf21dc3fe1c18db9d1ec9dc70965b7dfec",
-        "prompt_version": "osi-status-adjudicator-v1",
-        "source_file": "batch-207-status-free-hash.out.jsonl"
+        "input_hash": "sha256:244f88c293591a4866891caf42b0983ade1f2d30623ba9ec33bb61de24af1cce",
+        "prompt_version": "osi-status-adjudicator-v2",
+        "source_file": "batch-001.out.jsonl"
       }
     },
     {
@@ -28780,7 +28797,7 @@
           "sentiment": "neutral",
           "source": "license-review",
           "position": "neutral",
-          "point": "I love you."
+          "point": null
         },
         {
           "date": "2011-03-26",
@@ -28909,11 +28926,11 @@
           "url": "https://lists.opensource.org/pipermail/license-review_lists.opensource.org/2010-April/001004.html",
           "sender": "Joel Rees",
           "snippet": "I am using this license in distributing an implementation of FORTH derived mostly from the public domain fig-FORTH models. The repository is at http://bif-c.svn.sourceforge.net/viewvc/bif-c/ Becaus",
-          "point_zh": null,
+          "point_zh": "为一个 FORTH 实现提出宽松许可证，要求保留既有声明，并说明作者权利主张不延伸至源自公有领域的材料。",
           "sentiment": "neutral",
           "source": "license-review",
           "position": "neutral",
-          "point": "I am using this license in distributing an implementation of FORTH\nderived mostly from the public domain fig-FORTH models.\n\nThe repository is at\n\nhttp://bif-c.svn.sourceforge.net/viewvc/bif-c/\n\nBecaus"
+          "point": "Proposes a permissive license for a FORTH implementation that requires retaining existing notices and clarifies that claims of authorship do not extend to material derived from the public domain."
         }
       ],
       "board_vote": null,
@@ -28937,21 +28954,21 @@
           "name": "osi-status-adjudicator"
         },
         "final_status": "pending",
-        "confidence": 0.85,
+        "confidence": 0.8,
         "requires_manual_review": false,
         "manual_review_reason": null,
-        "rationale": "Only the 2010 submission email is available; no approval, rejection, withdrawal, or supersession evidence exists. Falls back to pending.",
+        "rationale": "Only a 2010 submission exists; no withdrawal, board decision, approval, or supersession evidence is present. Pending is the faithful state for an undecided review.",
         "evidence_refs": [
           {
             "evidence_id": "timeline:by-license-steward-a-license-recognizing-public-domain-derivation#0",
             "supports": "pending",
-            "quote": "For approval, by license steward, a license recognizing public domain derivation"
+            "quote": "Proposes a permissive license for a FORTH implementation that requires retaining existing notices and clarifies that claims of authorship do not extend to material derived from the public domain."
           }
         ],
         "conflicts": [],
-        "input_hash": "sha256:69e4aef5ec27c5c97d2c36bbeaeaf85105c452078d536be2b026f4e802ae0d14",
-        "prompt_version": "osi-status-adjudicator-v1",
-        "source_file": "batch-207-status-free-hash.out.jsonl"
+        "input_hash": "sha256:038cb9e10a3e77bef66aca86f4604b775cd33844919e82b3588f49fd19349a52",
+        "prompt_version": "osi-status-adjudicator-v2",
+        "source_file": "batch-001.out.jsonl"
       }
     },
     {
@@ -30309,11 +30326,11 @@
           "url": "https://lists.opensource.org/pipermail/license-review_lists.opensource.org/2008-May/000234.html",
           "sender": "Brendan Scott",
           "snippet": "Re: Request for Approval of Iggy Wanna Licence - Legal Analysis This email contains the available legal analysis of the Iggy Wanna licence as foreshadowed in the email requesting approval of the lice",
-          "point_zh": null,
+          "point_zh": "分享 Iggy Wanna Licence 与 Sleepycat 的法律对比分析，其中包括附带软件必须采用 OSI 批准许可证的要求。",
           "sentiment": "neutral",
           "source": "license-review",
           "position": "oppose",
-          "point": "Re: Request for Approval of Iggy Wanna Licence - Legal Analysis\n\nThis email contains the available legal analysis of the Iggy Wanna licence as foreshadowed in the email requesting approval of the lice"
+          "point": "Shares a legal analysis comparing Iggy Wanna Licence with Sleepycat, including its requirement that accompanying software use an OSI-approved license."
         }
       ],
       "board_vote": null,
@@ -30340,18 +30357,18 @@
         "confidence": 0.8,
         "requires_manual_review": false,
         "manual_review_reason": null,
-        "rationale": "This is the accompanying legal-analysis submission for the Iggy Wanna Licence, posted 2008-05-26. No board decision, approval, rejection, withdrawal, or supersession evidence exists for it; the only evidence is the submission email itself. Pending is the safe fallback.",
+        "rationale": "Only the 2008 submission/analysis thread exists; no board decision, rejection, withdrawal, or supersession evidence supports any terminal status. Fallback to pending.",
         "evidence_refs": [
           {
             "evidence_id": "timeline:iggy-wanna-licence-legal-analysis#0",
             "supports": "pending",
-            "quote": "This email contains the available legal analysis of the Iggy Wanna licence as foreshadowed in the email requesting approval of the lice..."
+            "quote": "Shares a legal analysis comparing Iggy Wanna Licence with Sleepycat, including its requirement that accompanying software use an OSI-approved license."
           }
         ],
         "conflicts": [],
-        "input_hash": "sha256:5edd2fc9df0e2f3da84bf0f3b164cbda9f4be170b957b33129ba379319fcc160",
-        "prompt_version": "osi-status-adjudicator-v1",
-        "source_file": "batch-207-status-free-hash.out.jsonl"
+        "input_hash": "sha256:a0a72929abd1f51272b0c3a6bea3f7ba619c48a7e29e527f28a490b17623bf05",
+        "prompt_version": "osi-status-adjudicator-v2",
+        "source_file": "batch-001.out.jsonl"
       }
     },
     {
@@ -71234,14 +71251,9 @@
       },
       "participants": [
         {
-          "name": "Hunluanzhizhu",
-          "role": "reviewer",
-          "message_count": 2
-        },
-        {
           "name": "朱义和",
           "role": "submitter",
-          "message_count": 1
+          "message_count": 3
         },
         {
           "name": "Shuji Sado",
@@ -71341,7 +71353,7 @@
           "type": "withdrawal",
           "subject": "[License-review] For Approval: MITNCR 1.0 (MIT No Claude - Reciprocity Edition)",
           "url": "https://lists.opensource.org/pipermail/license-review_lists.opensource.org/2026-December/006317.html",
-          "sender": "Hunluanzhizhu",
+          "sender": "朱义和",
           "snippet": "Withdraws MITNCR 1.0 from OSI review, conceding that its objectives can be achieved through ordinary dual licensing with a customized permissive license, so a separate OSI-approved license is unnecessary; suggests possibly exploring a revision allowing redistribution under standard MIT.",
           "point_zh": "撤回 MITNCR 1.0 的 OSI 审核，承认其目标可通过普通双重许可实现，无需单独的 OSI 批准许可证；并考虑未来修订允许按标准 MIT 再分发。",
           "sentiment": "neutral",
@@ -71380,7 +71392,7 @@
           "type": "withdrawal",
           "subject": "[License-review] Formal Withdrawal of MITNCR 1.0 Submission",
           "url": "https://lists.opensource.org/pipermail/license-review_lists.opensource.org/2026-December/006324.html",
-          "sender": "Hunluanzhizhu",
+          "sender": "朱义和",
           "snippet": "Reaffirms the withdrawal of MITNCR 1.0 from OSI approval and requests that the review end. Acknowledges that the proposal was submitted before adequately examining the approval criteria and whether the dual license needed separate approval.",
           "point_zh": "再次确认撤回 MITNCR 1.0 的 OSI 审批申请，并请求结束审查。承认提交前未充分研究审批标准，也未充分评估这套双重许可是否需要单独获批。",
           "sentiment": "neutral",
@@ -71403,7 +71415,6 @@
           "朱义和",
           "Shuji Sado",
           "Pamela Chestek",
-          "Hunluanzhizhu",
           "Moming Duan",
           "Carlo Piana"
         ]
@@ -71418,7 +71429,7 @@
         "confidence": 0.75,
         "requires_manual_review": false,
         "manual_review_reason": null,
-        "rationale": "[conservative fallback] contradictory/low-confidence LLM reading; kept rule status (withdrawn). The submitter explicitly withdrew MITNCR 1.0 from OSI review and then reaffirmed the withdrawal in a formal withdrawal message requesting the review end. This direct submitter withdrawal evidence outweighs the stale curated pending status, which is recorded as a conflict.",
+        "rationale": "[conservative fallback] contradictory/low-confidence LLM reading; kept rule status (withdrawn). The submitter twice withdrew the MITNCR 1.0 submission from OSI review (2026-12-21 and a formal withdrawal on 2026-12-22), and the timeline confirms has_withdrawal=true. The curated RWP 'pending' status is stale and contradicted by these direct withdrawal messages from the submitter; the withdrawal evidence is authoritative and strong.",
         "evidence_refs": [
           {
             "evidence_id": "timeline:mitncr-1-0#3",
@@ -71440,10 +71451,10 @@
           {
             "source": "curated_rwp",
             "observed_status": "pending",
-            "explanation": "Curated RWP entry still lists the license as pending despite the submitter's explicit and reaffirmed withdrawal in the review thread."
+            "explanation": "Curated RWP entry still shows pending, but the submitter's explicit withdrawal messages on 2026-12-21 and 2026-12-22 supersede the stale curated status."
           }
         ],
-        "input_hash": "sha256:c304a2e50363f2f35733325ea47756158c99d4ec7654b8870436695471c74763",
+        "input_hash": "sha256:4aa7182cb2c3473fecd65bd1b3b367d6d2d9f21b2de3fed32d5675b0c141db8d",
         "prompt_version": "osi-status-adjudicator-v2",
         "source_file": "batch-001.out.jsonl"
       }
@@ -121817,11 +121828,11 @@
           "url": "https://lists.opensource.org/pipermail/license-review_lists.opensource.org/2016-November/002898.html",
           "sender": "Jim Jagielski",
           "snippet": "Huh?",
-          "point_zh": null,
+          "point_zh": "仅回复“Huh?”，对前文讨论表示困惑，未表明立场。",
           "sentiment": "neutral",
           "source": "license-review",
           "position": "neutral",
-          "point": "Huh?"
+          "point": "Replies only 'Huh?', expressing confusion about the preceding discussion without stating a position."
         },
         {
           "date": "2016-11-30",
@@ -124082,7 +124093,7 @@
           "sentiment": "neutral",
           "source": "license-review",
           "position": "neutral",
-          "point": "An HTML attachment was scrubbed..."
+          "point": null
         },
         {
           "date": "2024-10-15",
@@ -124108,7 +124119,7 @@
           "sentiment": "neutral",
           "source": "license-review",
           "position": "neutral",
-          "point": "An HTML attachment was scrubbed..."
+          "point": null
         }
       ],
       "board_vote": {
@@ -125884,7 +125895,7 @@
           "sentiment": "neutral",
           "source": "license-review",
           "position": "neutral",
-          "point": "An HTML attachment was scrubbed..."
+          "point": null
         },
         {
           "date": "2015-09-06",
@@ -125910,7 +125921,7 @@
           "sentiment": "neutral",
           "source": "license-review",
           "position": "neutral",
-          "point": "An HTML attachment was scrubbed..."
+          "point": null
         },
         {
           "date": "2015-09-07",
@@ -127310,11 +127321,11 @@
           "url": "https://lists.opensource.org/pipermail/license-review_lists.opensource.org/2014-April/002124.html",
           "sender": "Kuno Woudt",
           "snippet": "Markdown. -- Kuno.",
-          "point_zh": null,
+          "point_zh": "仅回复一个词：“Markdown”。",
           "sentiment": "neutral",
           "source": "license-review",
           "position": "neutral",
-          "point": "Markdown.\n\n-- Kuno."
+          "point": "Replies with a single word: 'Markdown'."
         },
         {
           "date": "2014-04-14",
@@ -127535,7 +127546,7 @@
           "sentiment": "neutral",
           "source": "license-review",
           "position": "neutral",
-          "point": "Regards,\nJim"
+          "point": null
         },
         {
           "date": "2014-04-15",
@@ -128324,11 +128335,11 @@
           "url": "https://lists.opensource.org/pipermail/license-review_lists.opensource.org/2014-September/002236.html",
           "sender": "Lawrence Rosen",
           "snippet": "Responses inline. /Larry",
-          "point_zh": null,
+          "point_zh": "说明针对前述各点的回复已内联给出。",
           "sentiment": "neutral",
           "source": "license-review",
           "position": "neutral",
-          "point": "Responses inline. /Larry"
+          "point": "Indicates that responses to the prior points are provided inline."
         },
         {
           "date": "2014-09-12",
@@ -128376,11 +128387,11 @@
           "url": "https://lists.opensource.org/pipermail/license-review_lists.opensource.org/2014-September/002242.html",
           "sender": "Lawrence Rosen",
           "snippet": "John, my responses are inline. This has become a fun hypothetical for a Friday afternoon. /Larry",
-          "point_zh": null,
+          "point_zh": "说明对 John 的回复已内联给出，并称这场讨论成了周五下午的有趣假设。",
           "sentiment": "neutral",
           "source": "license-review",
           "position": "neutral",
-          "point": "John, my responses are inline. This has become a fun hypothetical for a\nFriday afternoon.\n\n/Larry"
+          "point": "Indicates responses to John are provided inline, remarking that the discussion has become a fun hypothetical for a Friday afternoon."
         },
         {
           "date": "2014-09-13",
@@ -159502,7 +159513,7 @@
           "sentiment": "neutral",
           "source": "license-review",
           "position": "neutral",
-          "point": "Some answers below."
+          "point": null
         },
         {
           "date": "2008-03-17",
@@ -168494,7 +168505,7 @@
           "sentiment": "neutral",
           "source": "license-review",
           "position": "neutral",
-          "point": "Please see below for my comments.\n\nBryan A. Geurts\nChief Patent Counsel\nNASA Goddard Space Flight Center\nCode 140.1, 8800 Greenbelt Road\nGreenbelt, MD 20771\nPhone:  301-286-7352\nFax:  310-286-9502\n\nTh"
+          "point": null
         },
         {
           "date": "2013-07-11",
@@ -177524,7 +177535,7 @@
           "sender": "Michael St . Hippolyte",
           "snippet": "Greetings, I would like to submit a license for approval on behalf of bentodev.org, a community of developers implementing a new non-proprietary web development language called Be",
           "source": "license-discuss",
-          "point": " Greetings, I would like to submit a license for approval on behalf of bentodev.org, a community of developers implementing a new non-proprietary web development language called Be",
+          "point": null,
           "point_zh": null,
           "sentiment": "neutral"
         }
@@ -177915,7 +177926,7 @@
           "sender": "Chris Zumbrunn",
           "snippet": "Since I posted an earlier draft of the Copyback license, I've incorporated feedback, improved the language of the license to avoid using the same words with different meaning and",
           "source": "license-discuss",
-          "point": " Since I posted an earlier draft of the Copyback license, I've incorporated feedback, improved the language of the license to avoid using the same words with different meaning and ",
+          "point": null,
           "point_zh": null,
           "sentiment": "neutral"
         }
@@ -178836,7 +178847,7 @@
           "sender": "Charles W. Swiger",
           "snippet": "Based on the feedback I've received, here is an updated version. HTML version is available at http://www.pkix.net/~chuck/Licenses/ENRL.html. /* * Expiring No-Resale License, Versi",
           "source": "license-discuss",
-          "point": " Based on the feedback I've received, here is an updated version. HTML version is available at http://www.pkix.net/~chuck/Licenses/ENRL.html. /* * Expiring No-Resale License, Versi",
+          "point": null,
           "point_zh": null,
           "sentiment": "neutral",
           "text_ids": [
@@ -180305,7 +180316,7 @@
           "sender": "Dusch, Christiane",
           "snippet": "> For Approval: > > Dear Members of the license-discuss-list, > > this Email was prepared in satisfaction of OSI Certification Process > Step 4. for OSI certification of the Germa",
           "source": "license-discuss",
-          "point": " > For Approval: > > Dear Members of the license-discuss-list, > > this Email was prepared in satisfaction of OSI Certification Process > Step 4. for OSI certification of the Germa",
+          "point": null,
           "point_zh": null,
           "sentiment": "neutral"
         },
@@ -180935,7 +180946,7 @@
           "sender": "Staff di Filosofiateoretica.it",
           "snippet": "Thank you for your suggests, we have a problem with OSL because it seems not to consider totally the content of the products developed: our software (and so many others) will be d",
           "source": "license-discuss",
-          "point": " Thank you for your suggests, we have a problem with OSL because it seems not to consider totally the content of the products developed: our software (and so many others) will be d",
+          "point": null,
           "point_zh": null,
           "sentiment": "neutral",
           "text_ids": [
@@ -181028,7 +181039,7 @@
           "sender": "Forrest J. Cavalier III",
           "snippet": "Of the popular OSD compliant licenses, I like the MIT style license, but I wanted something that goes a little bit further in protecting the author's name and integrity of origina",
           "source": "license-discuss",
-          "point": " Of the popular OSD compliant licenses, I like the MIT style license, but I wanted something that goes a little bit further in protecting the author's name and integrity of origina",
+          "point": null,
           "point_zh": null,
           "sentiment": "neutral",
           "text_ids": [
@@ -182213,7 +182224,7 @@
           "sender": "Bernhard Fastenrath",
           "snippet": "Rational: This license tries to make it easy to distribute source trees based on different open source licensing schemes. Since the number of receivers of such a source tree who n",
           "source": "license-discuss",
-          "point": " Rational: This license tries to make it easy to distribute source trees based on different open source licensing schemes. Since the number of receivers of such a source tree who n",
+          "point": null,
           "point_zh": null,
           "sentiment": "neutral",
           "text_ids": [
@@ -185796,7 +185807,7 @@
           "sender": "mirabilos {Thorsten Glaser}",
           "snippet": "Hello, I would like to hear any comments on this draft which I have reworked several times in order to remove flaws I could find. Purpose: - small (2k, not 24k) - similar to LGPL",
           "source": "license-discuss",
-          "point": " Hello, I would like to hear any comments on this draft which I have reworked several times in order to remove flaws I could find. Purpose: - small (2k, not 24k) - similar to LGPL ",
+          "point": null,
           "point_zh": null,
           "sentiment": "neutral"
         }
