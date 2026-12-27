@@ -207,7 +207,7 @@ export function TimelineFullView({
               <p className="mb-2 shrink-0 text-xs font-semibold text-zinc-500 dark:text-zinc-400">{selBody?.subject || selEvent.subject}</p>
               <div className="pane-scroll lg:min-h-0 lg:flex-1 lg:overflow-auto">
                 {selBody ? (
-                  <MailBody body={selBody.body} />
+                  <MailBody body={selBody.body} emptyMessage={t("tracker.fullQuotedOnly")} />
                 ) : (
                   <div>
                     <p className="mb-2 inline-block rounded border border-dashed border-zinc-300 px-1.5 py-0.5 text-[10px] text-zinc-400 dark:border-zinc-700">{t("tracker.fullNoBody")}</p>

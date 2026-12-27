@@ -3,7 +3,7 @@
 "use client";
 
 // Renders a plain-text mailing-list message, preserving Pipermail archive
-// fidelity while adding reader affordances:
+// formatting while omitting repeated reply history:
 //   - "> " quoting → nested blockquote-style indented blocks with the
 //     "On ... wrote:" attribution line kept as the block's muted header
 //   - URLs (single-line) → links; "user at host" obfuscated addresses →
@@ -13,6 +13,7 @@
 //     which stay verbatim)
 //   - "-- \n" signature separator → muted remainder
 import { Fragment, type ReactNode } from "react";
+import { omitQuotedMailHistory, QUOTE_PREFIX } from "@/lib/tracker-mail-quotes";
 
 const URL_RE = /\b(?:https?:\/\/|www\.)[^\s<>"')\]]+[^\s<>"')\].,;:!?]/g;
 const MAIL_AT_RE = /\b([A-Za-z0-9._%+-]+) at ([A-Za-z0-9.-]+\.[A-Za-z]{2,})\b/g;
@@ -77,7 +78,7 @@ function parseBlocks(body: string): Block[] {
   for (const line of rawLines) {
     // Leading whitespace before ">" is allowed, but only the leading markers
     // count toward depth. An explicit quote also ends the sender's signature.
-    const quoteMatch = line.match(/^[ \t]*((?:>[ \t]?)+)(.*)$/);
+    const quoteMatch = line.match(QUOTE_PREFIX);
     if (inSignature && quoteMatch) {
       flush();
       inSignature = false;
@@ -109,11 +110,8 @@ function parseBlocks(body: string): Block[] {
         cur = { kind: "quote", depth: level, header, lines: [quoteMatch[2]] };
       }
     } else {
-      // A non-blank line directly after a quote line is usually the quote's
-      // own wrapped continuation (clients drop ">" when re-wrapping); fold
-      // it into the open quote instead of shattering the block. A blank
-      // line ends the quote.
-      if (cur.kind === "quote" && line.trim() === "") flush();
+      // Unprefixed text can be the author's inline reply.
+      if (cur.kind === "quote") flush();
       cur.lines.push(line);
     }
   }
@@ -166,8 +164,13 @@ function parseQuoteLines(lines: string[], depth: number): ReactNode {
   return <>{out}</>;
 }
 
-export function MailBody({ body }: { body: string }) {
-  const blocks = parseBlocks(body);
+type MailBodyProps = { body: string; emptyMessage?: string };
+
+export function MailBody({ body, emptyMessage }: MailBodyProps) {
+  const visible = omitQuotedMailHistory(body);
+  if (!visible) return <p className="text-sm text-zinc-400">{emptyMessage}</p>;
+
+  const blocks = parseBlocks(visible);
   return (
     <div className="space-y-3 text-sm leading-relaxed text-zinc-700 dark:text-zinc-300">
       {blocks.map((b, i) =>
@@ -186,6 +189,6 @@ export function MailBody({ body }: { body: string }) {
 }
 
 // Framer-free helper export for consumers wanting plain fragments.
-export function MailBodyFragment(props: { body: string }) {
+export function MailBodyFragment(props: MailBodyProps) {
   return <Fragment><MailBody {...props} /></Fragment>;
 }
