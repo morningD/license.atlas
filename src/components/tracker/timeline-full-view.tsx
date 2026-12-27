@@ -10,7 +10,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import type { TrackerParticipant, TrackerTimelineEvent, TrackerSubmission } from "@/lib/types";
 import { useLang } from "@/lib/i18n";
-import { cleanTrackerPoint } from "@/lib/tracker-point";
+import { trackerPoint } from "@/lib/tracker-point";
 import { MailBody } from "./mail-body";
 import { rolePillClass, roleKey, roleLabel, sentimentPill, sentimentLabel, normSender } from "./tracker-pills";
 
@@ -82,6 +82,8 @@ export function TimelineFullView({
     );
   }
 
+  const displaySender = (ev: TrackerTimelineEvent, archivedName?: string) =>
+    ev.sender && ev.sender !== "Unknown" ? ev.sender : archivedName || "";
   const goPrev = selPos > 0 ? () => setSelected(origIndexes[selPos - 1]) : null;
   const goNext = selPos >= 0 && selPos < events.length - 1 ? () => setSelected(origIndexes[selPos + 1]) : null;
 
@@ -124,10 +126,10 @@ export function TimelineFullView({
                   </div>
                   <div className="flex items-center gap-1.5">
                     <span className="truncate text-sm font-medium text-zinc-700 dark:text-zinc-200">
-                      {nav?.from || ev.sender || "—"}
+                      {displaySender(ev, nav?.from) || "—"}
                     </span>
                     {(() => {
-                      const role = senderRole(nav?.from || ev.sender);
+                      const role = senderRole(displaySender(ev, nav?.from));
                       // only badge meaningful roles, not plain participants
                       if (!role || role === "participant") return null;
                       return (
@@ -148,7 +150,7 @@ export function TimelineFullView({
                     )}
                   </div>
                   <div className={`truncate text-xs ${hasBody ? "text-zinc-500 dark:text-zinc-400" : "text-zinc-400/70 dark:text-zinc-500"}`}>
-                    {nav?.subject || ev.subject || ev.point || ev.snippet}
+                    {nav?.subject || ev.subject || trackerPoint(ev, lang)}
                   </div>
                   {!hasBody && (
                     <div className="mt-1 text-[9px] uppercase tracking-wide text-zinc-400/80 dark:text-zinc-500">{t("tracker.fullNoBody")}</div>
@@ -167,9 +169,9 @@ export function TimelineFullView({
               <div className="mb-2 flex shrink-0 flex-wrap items-center gap-x-2 gap-y-1 border-b border-zinc-100 pb-2 text-xs dark:border-zinc-800/70">
                 <span className="font-mono text-zinc-400">#{selIdx! + 1}</span>
                 <span className="text-zinc-400">{selEvent.date}</span>
-                <span className="font-semibold text-zinc-700 dark:text-zinc-200">{selBody?.from || selEvent.sender || "—"}</span>
+                <span className="font-semibold text-zinc-700 dark:text-zinc-200">{displaySender(selEvent, selBody?.from) || "—"}</span>
                 {(() => {
-                  const role = senderRole(selBody?.from || selEvent.sender);
+                  const role = senderRole(displaySender(selEvent, selBody?.from));
                   if (!role || role === "participant") return null;
                   return (
                     <span className={`rounded-full px-1.5 py-0.5 text-[9px] font-semibold ${rolePillClass(role)}`}>
@@ -209,7 +211,7 @@ export function TimelineFullView({
                 ) : (
                   <div>
                     <p className="mb-2 inline-block rounded border border-dashed border-zinc-300 px-1.5 py-0.5 text-[10px] text-zinc-400 dark:border-zinc-700">{t("tracker.fullNoBody")}</p>
-                    <p className="whitespace-pre-wrap text-sm text-zinc-600 dark:text-zinc-300">{cleanTrackerPoint((lang === "zh" ? selEvent.point_zh || selEvent.point : selEvent.point) || selEvent.snippet)}</p>
+                    <p className="whitespace-pre-wrap text-sm text-zinc-600 dark:text-zinc-300">{trackerPoint(selEvent, lang) || t("tracker.pointUnavailable")}</p>
                   </div>
                 )}
               </div>

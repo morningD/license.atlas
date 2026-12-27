@@ -1,9 +1,11 @@
 // SPDX-License-Identifier: MulanPSL-2.0
 
-// LLM-extracted points are single-sentence summaries. When extraction lags or
-// is blocked (e.g. provider content filter), the build falls back to a raw
-// clean_body slice that can carry hard newlines — normalize them so timeline
-// tooltips and event lists never render broken multi-line text.
-export function cleanTrackerPoint(s: string | null | undefined): string {
-  return (s || "").replace(/\s*\n+\s*/g, " ").trim();
+export function trackerPoint(
+  event: { point?: string | null; point_zh?: string | null },
+  lang: "en" | "zh",
+): string {
+  const original = event.point?.trim();
+  const translated = event.point_zh?.trim();
+  const summary = lang === "zh" ? translated || original : original || translated;
+  return summary?.replace(/\s*\n+\s*/g, " ") || "";
 }

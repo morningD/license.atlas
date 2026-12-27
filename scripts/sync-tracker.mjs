@@ -32,7 +32,7 @@ const KB_V2 = resolve(KB_ROOT, "data", "osi", "license-review-tracker-v2.json");
 const ATLAS_FULL = resolve(ROOT, "public", "data", "tracker.json");
 const ATLAS_INDEX = resolve(ROOT, "src", "data", "tracker-index.json");
 const ATLAS_META = resolve(ROOT, "src", "data", "tracker-meta.json");
-const INDEX_SCHEMA_VERSION = 5; // v5: index entries carry aliases for search ranking
+const INDEX_SCHEMA_VERSION = 6; // v6: latest_event.point only contains a summary
 
 if (!existsSync(KB_V2)) {
   if (existsSync(ATLAS_FULL) && existsSync(ATLAS_INDEX)) {
@@ -176,7 +176,7 @@ for (const s of kbData.submissions) {
       sender: latest.sender || "",
       subject: latest.subject || "",
       sentiment: latest.sentiment || "",
-      point: latest.point || latest.snippet || "",
+      point: latest.point || "",
       point_zh: latest.point_zh || "",
     } : null,
   };
