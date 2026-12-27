@@ -75,6 +75,13 @@ function parseBlocks(body: string): Block[] {
     cur = { kind: "text", lines: [] };
   };
   for (const line of rawLines) {
+    // Leading whitespace before ">" is allowed, but only the leading markers
+    // count toward depth. An explicit quote also ends the sender's signature.
+    const quoteMatch = line.match(/^[ \t]*((?:>[ \t]?)+)(.*)$/);
+    if (inSignature && quoteMatch) {
+      flush();
+      inSignature = false;
+    }
     if (!inSignature && line.trimEnd() === "--") {
       flush();
       inSignature = true;
@@ -82,32 +89,24 @@ function parseBlocks(body: string): Block[] {
       continue;
     }
     if (inSignature) {
-      (cur as { lines: string[] }).lines.push(line);
+      cur.lines.push(line);
       continue;
     }
-    // Leading whitespace before ">" happens in the wild (client re-wraps,
-    // hand-typed " >> " quotes); it must not disqualify the line from being
-    // a quote. The depth comes from the ">" run itself — counting ">" across
-    // the whole line would let body text like "a > b" inflate the level.
-    const quoteMatch = line.match(/^[ \t]*((?:>[ \t]?)+)(.*)$/);
     if (quoteMatch) {
       const level = (quoteMatch[1].match(/>/g) || []).length;
       if (cur.kind === "quote" && cur.depth === level) {
-        // The "On ... wrote:" line directly above a quote is its header.
-        if (!cur.header) {
-          const lastText = blocks.at(-1);
-          if (lastText?.kind === "text" && lastText.lines.length) {
-            const lastLine = lastText.lines[lastText.lines.length - 1] || "";
-            if (/^on .*(wrote|said|schrieb)/i.test(lastLine.trim()) && lastLine.trim().length < 200) {
-              lastText.lines.pop();
-              cur.header = lastLine;
-            }
-          }
-        }
         cur.lines.push(quoteMatch[2]);
       } else {
         flush();
-        cur = { kind: "quote", depth: level, header: null, lines: [quoteMatch[2]] };
+        let header: string | null = null;
+        const previous = blocks.at(-1);
+        if (previous?.kind === "text") {
+          const lastLine = previous.lines.at(-1)?.trim();
+          if (lastLine && lastLine.length < 200 && /^on .*(wrote|said|schrieb)/i.test(lastLine)) {
+            header = previous.lines.pop() || null;
+          }
+        }
+        cur = { kind: "quote", depth: level, header, lines: [quoteMatch[2]] };
       }
     } else {
       // A non-blank line directly after a quote line is usually the quote's
