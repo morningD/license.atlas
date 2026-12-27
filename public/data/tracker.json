@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-27T03:07:46.313Z",
+    "generated_at": "2026-12-27T03:40:33.037Z",
     "total_submissions": 285,
     "by_status": {
       "approved": 91,
@@ -19,7 +19,7 @@
       "minutes_files": 227,
       "vote_blocks_extracted": 609
     },
-    "enriched_at": "2026-12-27T03:09:21.330Z",
+    "enriched_at": "2026-12-27T03:42:01.922Z",
     "coverage": {
       "submissions_with_license_text": 143,
       "submissions_with_board_vote": 90,
@@ -37,7 +37,7 @@
     },
     "status_adjudication": {
       "schema_version": 1,
-      "applied_at": "2026-12-27T03:09:31.677Z",
+      "applied_at": "2026-12-27T03:42:02.458Z",
       "applied": 226,
       "missing": 0,
       "invalid": 0,
@@ -104,7 +104,7 @@
         },
         {
           "name": "Nick Vidal",
-          "role": "reviewer",
+          "role": "community_manager",
           "message_count": 1
         },
         {
@@ -391,8 +391,8 @@
           }
         ],
         "input_hash": "sha256:77f73b3b089be4377658ed53b3445bfad8e8c6e178bf0f6d6bf2dc174f305186",
-        "prompt_version": "osi-status-adjudicator-v2",
-        "source_file": "batch-001.out.jsonl"
+        "prompt_version": "osi-status-adjudicator-v1",
+        "source_file": "batch-207-status-free-hash.out.jsonl"
       }
     },
     {
@@ -779,8 +779,8 @@
         ],
         "conflicts": [],
         "input_hash": "sha256:63a662e0bf5016a8f99bcd99d17a5fc8db822687cda923a8542570ac235842a8",
-        "prompt_version": "osi-status-adjudicator-v2",
-        "source_file": "batch-001.out.jsonl"
+        "prompt_version": "osi-status-adjudicator-v1",
+        "source_file": "batch-207-status-free-hash.out.jsonl"
       }
     },
     {
@@ -1412,7 +1412,7 @@
         },
         {
           "name": "Nick Vidal",
-          "role": "reviewer",
+          "role": "community_manager",
           "message_count": 1
         }
       ],
@@ -4399,7 +4399,7 @@
         },
         {
           "name": "Nick Vidal",
-          "role": "reviewer",
+          "role": "community_manager",
           "message_count": 1
         }
       ],
@@ -7816,8 +7816,8 @@
           }
         ],
         "input_hash": "sha256:1430b35740892039a2c9a0accc93e1f4867af2839413e2130493d5fc0826145e",
-        "prompt_version": "osi-status-adjudicator-v2",
-        "source_file": "batch-001.out.jsonl"
+        "prompt_version": "osi-status-adjudicator-v1",
+        "source_file": "batch-207-status-free-hash.out.jsonl"
       }
     },
     {
@@ -28615,8 +28615,8 @@
         ],
         "conflicts": [],
         "input_hash": "sha256:244f88c293591a4866891caf42b0983ade1f2d30623ba9ec33bb61de24af1cce",
-        "prompt_version": "osi-status-adjudicator-v2",
-        "source_file": "batch-001.out.jsonl"
+        "prompt_version": "osi-status-adjudicator-v1",
+        "source_file": "batch-207-status-free-hash.out.jsonl"
       }
     },
     {
@@ -28967,8 +28967,8 @@
         ],
         "conflicts": [],
         "input_hash": "sha256:038cb9e10a3e77bef66aca86f4604b775cd33844919e82b3588f49fd19349a52",
-        "prompt_version": "osi-status-adjudicator-v2",
-        "source_file": "batch-001.out.jsonl"
+        "prompt_version": "osi-status-adjudicator-v1",
+        "source_file": "batch-207-status-free-hash.out.jsonl"
       }
     },
     {
@@ -30367,8 +30367,8 @@
         ],
         "conflicts": [],
         "input_hash": "sha256:a0a72929abd1f51272b0c3a6bea3f7ba619c48a7e29e527f28a490b17623bf05",
-        "prompt_version": "osi-status-adjudicator-v2",
-        "source_file": "batch-001.out.jsonl"
+        "prompt_version": "osi-status-adjudicator-v1",
+        "source_file": "batch-207-status-free-hash.out.jsonl"
       }
     },
     {
@@ -34304,7 +34304,7 @@
         },
         {
           "name": "Nick Vidal",
-          "role": "reviewer",
+          "role": "community_manager",
           "message_count": 1
         }
       ],
@@ -71455,8 +71455,8 @@
           }
         ],
         "input_hash": "sha256:4aa7182cb2c3473fecd65bd1b3b367d6d2d9f21b2de3fed32d5675b0c141db8d",
-        "prompt_version": "osi-status-adjudicator-v2",
-        "source_file": "batch-001.out.jsonl"
+        "prompt_version": "osi-status-adjudicator-v1",
+        "source_file": "batch-207-status-free-hash.out.jsonl"
       }
     },
     {
@@ -91364,7 +91364,7 @@
         },
         {
           "name": "Nick Vidal",
-          "role": "reviewer",
+          "role": "community_manager",
           "message_count": 1
         }
       ],
@@ -159509,11 +159509,11 @@
           "url": "https://lists.opensource.org/pipermail/license-review_lists.opensource.org/2008-March/000138.html",
           "sender": "Schmitz, Patrice-Emmanuel",
           "snippet": "Some answers below.",
-          "point_zh": null,
+          "point_zh": "对讨论中先前的要点提供了部分回答。",
           "sentiment": "neutral",
           "source": "license-review",
           "position": "neutral",
-          "point": null
+          "point": "Provides some answers to earlier points in the discussion."
         },
         {
           "date": "2008-03-17",
