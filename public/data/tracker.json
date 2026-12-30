@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-27T03:40:33.037Z",
+    "generated_at": "2026-12-30T14:28:19.463Z",
     "total_submissions": 285,
     "by_status": {
       "approved": 91,
@@ -13,13 +13,13 @@
     },
     "data_sources": {
       "osi_api": 126,
-      "mail_clusters": 3460,
+      "mail_clusters": 3461,
       "rejected_withdrawn": 74,
-      "license_text_files": 541,
+      "license_text_files": 543,
       "minutes_files": 227,
       "vote_blocks_extracted": 609
     },
-    "enriched_at": "2026-12-27T03:42:01.922Z",
+    "enriched_at": "2026-12-30T14:29:52.653Z",
     "coverage": {
       "submissions_with_license_text": 143,
       "submissions_with_board_vote": 90,
@@ -37,7 +37,7 @@
     },
     "status_adjudication": {
       "schema_version": 1,
-      "applied_at": "2026-12-27T03:42:02.458Z",
+      "applied_at": "2026-12-30T14:29:57.935Z",
       "applied": 226,
       "missing": 0,
       "invalid": 0,
@@ -72,7 +72,7 @@
           "has_submission": true,
           "has_withdrawal": false,
           "has_board_decision": false,
-          "latest_event_date": "2026-12-22"
+          "latest_event_date": "2026-12-26"
         },
         "board_vote": {
           "present": false
@@ -83,6 +83,11 @@
       },
       "participants": [
         {
+          "name": "Canonique Licensing",
+          "role": "submitter",
+          "message_count": 2
+        },
+        {
           "name": "Pamela Chestek",
           "role": "board_member",
           "message_count": 2
@@ -91,11 +96,6 @@
           "name": "McCoy Smith",
           "role": "board_member",
           "message_count": 2
-        },
-        {
-          "name": "Canonique Licensing",
-          "role": "submitter",
-          "message_count": 1
         },
         {
           "name": "Shuji Sado",
@@ -334,18 +334,31 @@
           "source": "license-review",
           "position": "neutral",
           "point": "Recommends deferring discussion of the licenses until the submitter responds to the PMP-SBsSL feedback and raises concern about whether a person is overseeing the submissions."
+        },
+        {
+          "date": "2026-12-26",
+          "type": "submission",
+          "subject": "[License-review] Request for approval: EF-Nitrogen 1.0",
+          "url": "https://lists.opensource.org/pipermail/license-review_lists.opensource.org/2026-December/006329.html",
+          "sender": "Canonique Licensing",
+          "snippet": "This is not a submission. It withdraws every open submission of ours, and it replies to the messages of December 21 and 22. WITHDRAWAL. Canonique withdraws EF-Carbon 1.0, EF-Helium 1.0, EF-Nitrogen 1",
+          "point_zh": "撤回 EF-Carbon 1.0、EF-Helium 1.0、EF-Nitrogen 1.0 和 EF-Silicon 1.0 的 OSI 审查，声明 Canonique 不再提交；接受对提交数量的批评，称其回复被审核队列延误，并询问何种标准使 AI 创作具有相关性。",
+          "sentiment": "neutral",
+          "source": "license-review",
+          "position": "oppose",
+          "point": "Withdraws EF-Carbon 1.0, EF-Helium 1.0, EF-Nitrogen 1.0 and EF-Silicon 1.0 from OSI review with immediate effect, stating Canonique will not submit to the OSI again. Accepts the criticism on submission volume, argues its replies were lost in the moderation queue, and asks what criterion makes AI authorship relevant."
         }
       ],
       "board_vote": null,
       "rejection_reason": "",
       "osi_api_data": null,
       "stats": {
-        "total_messages": 8,
+        "total_messages": 9,
         "date_range": [
           "2026-12-20",
-          "2026-12-22"
+          "2026-12-26"
         ],
-        "duration_days": 2,
+        "duration_days": 6,
         "unique_participants": [
           "Canonique Licensing",
           "Pamela Chestek",
@@ -362,11 +375,16 @@
           "name": "osi-status-adjudicator"
         },
         "final_status": "pending",
-        "confidence": 0.85,
+        "confidence": 0.75,
         "requires_manual_review": false,
         "manual_review_reason": null,
-        "rationale": "The evidence shows a submission (2026-12-20) followed by discussion, questions, and a personal recommendation from Simon Phipps to withdraw, but no actual withdrawal by the submitter, no board vote, and no board decision. Despite skepticism in the thread, no rejection or approval is recorded. Pending is the faithful status; a recommendation to withdraw is not a withdrawal.",
+        "rationale": "[conservative fallback] contradictory/low-confidence LLM reading; kept rule status (pending). The submitter (Canonique Licensing) explicitly withdrew EF-Nitrogen 1.0 from OSI review with immediate effect in a message to the license-review list dated 2026-12-26, which explicitly names EF-Nitrogen 1.0 among the withdrawn submissions. This is direct, unambiguous evidence of withdrawal by the submitter, which is terminal. Note the timeline_summary flag has_withdrawal=false contradicts this evidence, but per policy evidence is authoritative over derived summaries; the contradiction is recorded. No approval, rejection, or supersession evidence exists.",
         "evidence_refs": [
+          {
+            "evidence_id": "timeline:ef-nitrogen-1-0#8",
+            "supports": "withdrawn",
+            "quote": "Withdraws EF-Carbon 1.0, EF-Helium 1.0, EF-Nitrogen 1.0 and EF-Silicon 1.0 from OSI review with immediate effect, stating Canonique will not submit to the OSI again."
+          },
           {
             "evidence_id": "timeline:ef-nitrogen-1-0#0",
             "supports": "pending",
@@ -376,23 +394,18 @@
             "evidence_id": "timeline:ef-nitrogen-1-0#6",
             "supports": "pending",
             "quote": "Personally recommends withdrawing the submissions, sharing an overview on license-discuss, and waiting until that discussion supports resuming formal review."
-          },
-          {
-            "evidence_id": "timeline:ef-nitrogen-1-0#7",
-            "supports": "pending",
-            "quote": "Recommends deferring discussion of the licenses until the submitter responds to the PMP-SBsSL feedback"
           }
         ],
         "conflicts": [
           {
-            "source": "timeline:ef-nitrogen-1-0#6",
-            "observed_status": "withdrawal recommended",
-            "explanation": "A reviewer personally recommended withdrawal, but no submitter withdrawal is recorded in the timeline (has_withdrawal=false), so this does not support a terminal withdrawn status."
+            "source": "timeline_summary",
+            "observed_status": "pending (has_withdrawal=false)",
+            "explanation": "The derived timeline summary indicates no withdrawal, but the mail evidence (timeline:ef-nitrogen-1-0#8) explicitly withdraws EF-Nitrogen 1.0 from OSI review; evidence takes precedence."
           }
         ],
-        "input_hash": "sha256:77f73b3b089be4377658ed53b3445bfad8e8c6e178bf0f6d6bf2dc174f305186",
-        "prompt_version": "osi-status-adjudicator-v1",
-        "source_file": "batch-207-status-free-hash.out.jsonl"
+        "input_hash": "sha256:2d747318f90169f714ec54393b086eed2086d6c7f56878197c1d54fe9a2687b8",
+        "prompt_version": "osi-status-adjudicator-v2",
+        "source_file": "batch-001.out.jsonl"
       }
     },
     {

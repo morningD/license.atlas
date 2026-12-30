@@ -1,8 +1,8 @@
 {
   "_meta": {
-    "source_hash": "6d5c4dcedbccf98f",
+    "source_hash": "e2919d3566773753",
     "index_schema_version": 6,
-    "generated_at": "2026-12-27T03:42:01.922Z",
+    "generated_at": "2026-12-30T14:29:52.653Z",
     "total_submissions": 285,
     "by_status": {
       "approved": 91,
@@ -22,11 +22,11 @@
     "status": "pending",
     "submitter": "Canonique Licensing",
     "stats": {
-      "total_messages": 8,
-      "duration_days": 2,
+      "total_messages": 9,
+      "duration_days": 6,
       "date_range": [
         "2026-12-20",
-        "2026-12-22"
+        "2026-12-26"
       ]
     },
     "has_vote": false,
@@ -45,19 +45,19 @@
       "latest_text_date": "2026-12-20"
     },
     "timeline_meta": {
-      "count": 8,
+      "count": 9,
       "first": "2026-12-20",
-      "last": "2026-12-22"
+      "last": "2026-12-26"
     },
     "latest_event": {
-      "date": "2026-12-22",
-      "type": "feedback",
+      "date": "2026-12-26",
+      "type": "submission",
       "source": "license-review",
-      "sender": "Pamela Chestek",
+      "sender": "Canonique Licensing",
       "subject": "[License-review] Request for approval: EF-Nitrogen 1.0",
       "sentiment": "neutral",
-      "point": "Recommends deferring discussion of the licenses until the submitter responds to the PMP-SBsSL feedback and raises concern about whether a person is overseeing the submissions.",
-      "point_zh": "建议等提交者回应 PMP-SBsSL 的反馈后再讨论这些许可证，并对提交过程是否有人监督表示担忧。"
+      "point": "Withdraws EF-Carbon 1.0, EF-Helium 1.0, EF-Nitrogen 1.0 and EF-Silicon 1.0 from OSI review with immediate effect, stating Canonique will not submit to the OSI again. Accepts the criticism on submission volume, argues its replies were lost in the moderation queue, and asks what criterion makes AI authorship relevant.",
+      "point_zh": "撤回 EF-Carbon 1.0、EF-Helium 1.0、EF-Nitrogen 1.0 和 EF-Silicon 1.0 的 OSI 审查，声明 Canonique 不再提交；接受对提交数量的批评，称其回复被审核队列延误，并询问何种标准使 AI 创作具有相关性。"
     }
   },
   "pmp-sbssl-1-1": {
